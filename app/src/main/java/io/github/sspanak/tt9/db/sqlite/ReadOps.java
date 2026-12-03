@@ -13,6 +13,7 @@ import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
 
 import java.util.ArrayList;
+import java.util.Collection;
 import java.util.HashSet;
 import java.util.Set;
 import java.util.concurrent.ConcurrentHashMap;
@@ -26,6 +27,7 @@ import io.github.sspanak.tt9.db.words.SlowQueryStats;
 import io.github.sspanak.tt9.languages.Language;
 import io.github.sspanak.tt9.preferences.settings.SettingsStore;
 import io.github.sspanak.tt9.util.Logger;
+import io.github.sspanak.tt9.util.TypoTools;
 
 public class ReadOps {
 	private final String LOG_TAG = "ReadOperations";
@@ -422,6 +424,109 @@ public class ReadOps {
 		String wordsSql = sql.toString();
 		Logger.v(LOG_TAG, "Words SQL: " + wordsSql);
 		return wordsSql;
+	}
+
+
+	/**
+	 * Returns the length of the longest beginning of the given sequence that matches at least one
+	 * dictionary or custom word. For example, for "43557" ("hellp"), it returns 4, because "4355"
+	 * matches "hell", "hello", etc. Used for guessing where a typo is.
+	 */
+	public synchronized int getLongestValidPrefixLength(@NonNull SQLiteDatabase db, @NonNull Language language, @NonNull String sequence) {
+		if (!sequence.matches("\\d+")) {
+			return -1;
+		}
+
+		final String factorySql = "SELECT COUNT(*) FROM (SELECT 1 FROM " + Tables.getWordPositions(language.getId()) + " WHERE sequence >= ? AND sequence < ? LIMIT 1)";
+		final String customSql = "SELECT COUNT(*) FROM (SELECT 1 FROM " + Tables.CUSTOM_WORDS + " WHERE langId = ? AND sequence >= ? AND sequence < ? LIMIT 1)";
+
+		try {
+			SQLiteStatement factoryQuery = CompiledQueryCache.get(db, factorySql);
+			SQLiteStatement customQuery = CompiledQueryCache.get(db, customSql);
+
+			for (int length = sequence.length(); length > 0; length--) {
+				final String prefix = sequence.substring(0, length);
+				final String prefixEnd = prefix + ":"; // ':' comes right after '9'
+
+				factoryQuery.bindString(1, prefix);
+				factoryQuery.bindString(2, prefixEnd);
+				if (factoryQuery.simpleQueryForLong() > 0) {
+					return length;
+				}
+
+				customQuery.bindLong(1, language.getId());
+				customQuery.bindString(2, prefix);
+				customQuery.bindString(3, prefixEnd);
+				if (customQuery.simpleQueryForLong() > 0) {
+					return length;
+				}
+			}
+		} catch (Exception e) {
+			Logger.w(LOG_TAG, "Failed finding the longest valid prefix of: " + sequence + ". " + e.getMessage());
+			return -1;
+		}
+
+		return 0;
+	}
+
+
+	/**
+	 * Gets the dictionary and custom words for many digit sequences at once, ordered by frequency.
+	 * Used for typo correction. The sequences must contain only digits.
+	 */
+	@NonNull
+	public ArrayList<TypoTools.Candidate> getWordsForSequences(@NonNull SQLiteDatabase db, @Nullable CancellationSignal cancel, @NonNull Language language, @NonNull Collection<String> sequences, int limit) {
+		ArrayList<TypoTools.Candidate> candidates = new ArrayList<>();
+		if (sequences.isEmpty() || limit <= 0) {
+			return candidates;
+		}
+
+		StringBuilder inList = new StringBuilder();
+		for (String sequence : sequences) {
+			if (!sequence.matches("\\d+")) {
+				continue;
+			}
+			if (inList.length() > 0) {
+				inList.append(',');
+			}
+			inList.append('\'').append(sequence).append('\'');
+		}
+
+		if (inList.length() == 0) {
+			return candidates;
+		}
+
+		String customSql = "SELECT sequence, word FROM " + Tables.CUSTOM_WORDS +
+			" WHERE langId = " + language.getId() + " AND sequence IN(" + inList + ")" +
+			" LIMIT " + limit;
+
+		String factorySql = "SELECT wp.sequence, w.word, w.frequency" +
+			" FROM " + Tables.getWordPositions(language.getId()) + " AS wp" +
+			" JOIN " + Tables.getWords(language.getId()) + " AS w ON w.position >= wp.start AND w.position <= wp.`end`" +
+			" WHERE wp.sequence IN(" + inList + ")" +
+			" ORDER BY w.frequency DESC" +
+			" LIMIT " + limit;
+
+		try {
+			// the user's own words come first, they are likely what the user meant
+			try (Cursor cursor = db.rawQuery(customSql, null, cancel)) {
+				while (cursor.moveToNext()) {
+					candidates.add(new TypoTools.Candidate(cursor.getString(1), cursor.getString(0), SettingsStore.WORD_FREQUENCY_MAX));
+				}
+			}
+
+			try (Cursor cursor = db.rawQuery(factorySql, null, cancel)) {
+				while (cursor.moveToNext()) {
+					candidates.add(new TypoTools.Candidate(cursor.getString(1), cursor.getString(0), cursor.getInt(2)));
+				}
+			}
+		} catch (OperationCanceledException e) {
+			Logger.d(LOG_TAG, "Typo correction query cancelled.");
+		} catch (Exception e) {
+			Logger.w(LOG_TAG, "Typo correction query failed. " + e.getMessage());
+		}
+
+		return candidates;
 	}
 
 

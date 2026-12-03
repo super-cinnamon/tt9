@@ -378,7 +378,9 @@ static def extractSoundFromLine(String line) {
 
 
 static def isLayoutLine(String line) {
-	return line.matches('\\s+- \\[.*?\\].*') && !line.find('\\d+]')
+	// Sound lines look like: "- [Yae,1221]". Layout lines may also contain digits as letters
+	// (e.g. Darija/Arabizi: "- [d, e, f, 3]"), so we only exclude the exact "[sound,digits]" form.
+	return line.matches('\\s+- \\[.*?\\].*') && !line.matches('\\s+- \\[[^,\\]]+,\\s*\\d+\\].*')
 }
 
 //////////////////// VALIDATION ////////////////////
@@ -444,7 +446,8 @@ static def validateWord(String word, String validCharacters, boolean isAlphabeti
 	int errorCount = 0
 	def errors = ''
 
-	if (word.matches("(\\d.+?|.+?\\d|\\d)")) {
+	// digits are allowed only when the language uses them as letters (e.g. Arabizi: "3lach", "7na")
+	if (word.matches("(\\d.+?|.+?\\d|\\d)") && !word.matches(validCharacters)) {
 		errorCount++
 		errors += "${errorMsgPrefix}. Found numbers on line ${lineNumber}. Remove all numbers.\n"
 	}

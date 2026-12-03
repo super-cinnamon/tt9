@@ -166,6 +166,34 @@ public class DataStore {
 	}
 
 
+	/**
+	 * Synchronous. Must be called from a background thread, such as the getWords() data handler.
+	 */
+	@NonNull
+	public static ArrayList<String> getCorrectionsSync(@NonNull Language language, @NonNull String sequence, int maxWords) {
+		try {
+			return words.getCorrections(getWordsCancellationSignal, language, sequence, maxWords);
+		} catch (Exception e) {
+			Logger.e(LOG_TAG, "Error fetching typo corrections: " + e.getMessage());
+			return new ArrayList<>();
+		}
+	}
+
+
+	/**
+	 * Synchronous, but fast enough to be called when the user presses Space.
+	 */
+	@Nullable
+	public static String getAutoCorrection(@NonNull Language language, @NonNull String typedWord, boolean lettersAreAccurate) {
+		try {
+			return words.getAutoCorrection(language, typedWord, lettersAreAccurate);
+		} catch (Exception e) {
+			Logger.e(LOG_TAG, "Error getting auto-correction: " + e.getMessage());
+			return null;
+		}
+	}
+
+
 	@Nullable
 	public static String getWord(@NonNull Language language, @NonNull String word, @NonNull String sequence) {
 		return words.getWord(language, word, sequence);

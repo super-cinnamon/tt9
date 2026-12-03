@@ -1,0 +1,16 @@
+locale: ary-MA # ary = Moroccan Arabic (Darija), written in Latin letters (Arabizi)
+name: Darija
+dictionaryFile: ary-latn-utf8.csv # source: Darija Open Dataset (DODa), CC BY-NC 4.0
+iconABC: ic_lang_latin
+iconT9: ic_lang_da
+layout:
+  - [SPECIAL] # 0
+  - [PUNCTUATION] # 1
+  - [a, b, c, 2] # 2 (2 = hamza)
+  - [d, e, f, 3] # 3 (3 = ع)
+  - [g, h, i] # 4
+  - [j, k, l, 5] # 5 (5 = خ)
+  - [m, n, o] # 6
+  - [p, q, r, s, 7] # 7 (7 = ح)
+  - [t, u, v, 8] # 8 (8 = غ)
+  - [w, x, y, z, 9] # 9 (9 = ق)

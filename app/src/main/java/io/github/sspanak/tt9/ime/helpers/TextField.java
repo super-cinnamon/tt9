@@ -236,6 +236,31 @@ public class TextField extends InputField {
 	}
 
 
+	/**
+	 * Replaces "expected" with "replacement", if "expected" is right before the cursor. Returns
+	 * "true" on success. Used for typo auto-correction and undoing it.
+	 */
+	public boolean replaceBeforeCursor(@NonNull String expected, @NonNull String replacement) {
+		InputConnection connection = getConnection();
+		if (connection == null || expected.isEmpty() || isNonText) {
+			return false;
+		}
+
+		connection.beginBatchEdit();
+		String beforeText = getStringBeforeCursor(expected.length());
+		if (!beforeText.equals(expected)) {
+			connection.endBatchEdit();
+			return false;
+		}
+
+		boolean success = connection.deleteSurroundingText(expected.length(), 0) && connection.commitText(replacement, 1);
+		connection.endBatchEdit();
+		composingText = "";
+
+		return success;
+	}
+
+
 	public void disableComposing() {
 		isComposingSupported = false;
 	}

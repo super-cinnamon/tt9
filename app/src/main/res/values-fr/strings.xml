@@ -41,6 +41,9 @@
 	<string name="pref_numpad_width">Largeur</string>
 	<string name="pref_one_key_emoji_simple">Liste courte</string>
 	<string name="pref_predict_top_words_summary">Mémorise les mots les plus utilisés pour améliorer la précision des suggestions.</string>
+	<string name="pref_autocorrect">Correction automatique</string>
+	<string name="pref_autocorrect_predictive_summary">Suggérer les mots avec une touche erronée, inversée, en trop ou manquante. Corriger les mots inconnus avec Espace. Retour arrière annule la correction.</string>
+	<string name="pref_autocorrect_abc_summary">Corriger les fautes avec Espace ou la ponctuation. Retour arrière annule la correction.</string>
 	<string name="pref_predict_word_pairs">Mémoriser les paires de mots</string>
 	<string name="pref_predict_word_pairs_summary">Apprendre des phrases couramment utilisées pour améliorer les suggestions.</string>
 	<string name="pref_predictive_auto_accept">Sélection automatique des mots</string>

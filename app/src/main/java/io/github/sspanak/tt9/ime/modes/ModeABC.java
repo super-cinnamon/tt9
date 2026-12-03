@@ -104,7 +104,10 @@ class ModeABC extends InputMode {
 			shouldSelectNextLetter = false;
 
 			ArrayList<String> newSuggestions = new ArrayList<>(KEY_CHARACTERS.size() > number ? KEY_CHARACTERS.get(number) : settings.getOrderedKeyChars(language, number));
-			newSuggestions.add(language.getKeyNumeral(number));
+			// some languages use digits as letters (e.g. Arabizi), so do not display the digit twice
+			if (!newSuggestions.contains(language.getKeyNumeral(number))) {
+				newSuggestions.add(language.getKeyNumeral(number));
+			}
 			suggestions = newSuggestions;
 		}
 

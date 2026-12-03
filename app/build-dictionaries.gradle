@@ -110,6 +110,11 @@ static byte[] compressDictionaryLine(String digitSequence, List<String> words, b
 		}
 	}
 
+	// Digits are the sequence delimiters in the compressed format, so if a language uses digits as
+	// letters (e.g. Arabizi: "3lach"), we encode them as Private Use characters (U+E000 + digit).
+	// WordFile.getNextWords() decodes them back.
+	words = words.collect { word -> word.replaceAll("[0-9]") { d -> String.valueOf((char) (0xE000 + ((String) d).toInteger())) } }
+
 	return (
 		digitSequence +
 		(shouldSeparateWords && noSyllables ? ' ' : '') + // if the language definition has sounds (aka the characters are syllables), we separate the words for sure, so the initial hint is not needed
@@ -147,7 +152,8 @@ static LinkedHashMap<String, ArrayList<String>> sortDictionary(LinkedHashMap<Str
 	// sort the words for each sequence in descending order of frequency
 	sortedDictionary.forEach { _, words -> {
 		Collections.sort(words, Collections.reverseOrder())
-		words.replaceAll { word -> word.replaceFirst("^\\d+", "") }
+		// the frequency prefix is always 4 digits. Do not strip more, because some languages use digits as letters.
+		words.replaceAll { word -> word.replaceFirst("^\\d{4}", "") }
 	}}
 
 	return sortedDictionary

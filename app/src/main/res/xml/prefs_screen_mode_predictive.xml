@@ -43,6 +43,13 @@
 	<SwitchPreferenceCompat
 		android:defaultValue="true"
 		android:dependency="pref_predictive_mode"
+		android:key="pref_autocorrect_predictive"
+		android:summary="@string/pref_autocorrect_predictive_summary"
+		android:title="@string/pref_autocorrect" />
+
+	<SwitchPreferenceCompat
+		android:defaultValue="true"
+		android:dependency="pref_predictive_mode"
 		android:key="backspace_recomposing"
 		android:summary="@string/pref_backspace_recomposing_summary"
 		android:title="@string/pref_backspace_recomposing" />

@@ -11,9 +11,11 @@ import io.github.sspanak.tt9.languages.LanguageKind;
 import io.github.sspanak.tt9.preferences.settings.SettingsStore;
 import io.github.sspanak.tt9.util.Text;
 import io.github.sspanak.tt9.util.TextTools;
+import io.github.sspanak.tt9.util.TypoTools;
 import io.github.sspanak.tt9.util.chars.Characters;
 
 public class WordPredictions extends Predictions {
+	private static final int MAX_TYPO_CORRECTIONS = 3;
 	@NonNull private String lastAcceptedWord = "";
 
 	private LocaleWordsSorter localeWordsSorter;
@@ -120,9 +122,40 @@ public class WordPredictions extends Predictions {
 		if (digitSequence.length() == 1 && digitSequence.charAt(0) >= '2' && digitSequence.charAt(0) <= '9') {
 			suggestMissingWords(settings.getOrderedKeyChars(language, digitSequence.charAt(0) - '0'), newWords);
 		}
+		if (isRetryAllowed) {
+			suggestTypoCorrections(dbWords, newWords);
+		}
 		words = insertPunctuationCompletions(newWords);
 
 		onWordsChanged.run();
+	}
+
+
+	/**
+	 * suggestTypoCorrections
+	 * When none of the dictionary words matches the exact number of pressed keys, the user has
+	 * probably pressed a wrong key, an extra key or missed a key. In this case, append the words
+	 * that are one key mistake away, so they can be selected without retyping the whole word.
+	 */
+	private void suggestTypoCorrections(@NonNull ArrayList<String> dbWords, @NonNull ArrayList<String> newWords) {
+		if (
+			!settings.getAutoCorrectPredictive()
+			|| !stem.isEmpty()
+			|| language.isTranscribed()
+			|| !language.hasSpaceBetweenWords()
+			|| !TypoTools.canCorrect(digitSequence)
+		) {
+			return;
+		}
+
+		final int length = digitSequence.length();
+		for (String w : dbWords) {
+			if (w.length() == length) {
+				return; // there is an exact match, the user is probably typing correctly
+			}
+		}
+
+		suggestMissingWords(DataStore.getCorrectionsSync(language, digitSequence, MAX_TYPO_CORRECTIONS), newWords);
 	}
 
 
@@ -162,7 +195,12 @@ public class WordPredictions extends Predictions {
 		// append all letters for the last digit in the sequence (the last pressed key)
 		int lastSequenceDigit = digitSequence.charAt(digitSequence.length() - 1) - '0';
 		for (String keyLetter : settings.getOrderedKeyChars(language, lastSequenceDigit)) {
-			if (Character.isAlphabetic(keyLetter.charAt(0)) || Characters.isCombiningPunctuation(language, keyLetter.charAt(0)) || TextTools.isCombining(keyLetter)) {
+			if (
+				Character.isAlphabetic(keyLetter.charAt(0))
+				|| Characters.isCombiningPunctuation(language, keyLetter.charAt(0))
+				|| TextTools.isCombining(keyLetter)
+				|| (Character.isDigit(keyLetter.charAt(0)) && language.getKeyCharacters(lastSequenceDigit).contains(keyLetter)) // e.g. Arabizi: "3", "7"
+			) {
 				generatedWords.add(baseWord + keyLetter);
 			}
 		}

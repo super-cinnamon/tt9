@@ -95,6 +95,14 @@ class SettingsTyping extends SettingsMindReading {
 		return prefs.getBoolean("pref_predict_top_words", true);
 	}
 
+	public boolean getAutoCorrectPredictive() {
+		return getPredictiveMode() && prefs.getBoolean("pref_autocorrect_predictive", true);
+	}
+
+	public boolean getAutoCorrectAbc() {
+		return prefs.getBoolean("pref_autocorrect_abc", true);
+	}
+
 	public boolean getPredictWordPairs() {
 		return getPredictTopWords() && prefs.getBoolean("pref_predict_word_pairs", true);
 	}

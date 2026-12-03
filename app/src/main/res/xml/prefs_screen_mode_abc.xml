@@ -25,5 +25,11 @@
 		android:summary="@string/pref_show_suggestions_abc_summary"
 		android:title="@string/pref_show_suggestions_abc" />
 
+	<SwitchPreferenceCompat
+		android:defaultValue="true"
+		android:key="pref_autocorrect_abc"
+		android:summary="@string/pref_autocorrect_abc_summary"
+		android:title="@string/pref_autocorrect" />
+
 	<io.github.sspanak.tt9.preferences.screens.modeAbc.DropDownAbcAutoAcceptTime android:title="@string/pref_abc_auto_accept" />
 </androidx.preference.PreferenceScreen>

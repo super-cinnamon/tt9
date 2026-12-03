@@ -202,7 +202,7 @@ public class WordFile extends RemoteAssetFile {
 		}
 		// use the last char from getNextSequence() if it's a letter
 		else if (!Character.isDigit(lastCharCode)) {
-			word.append((char) lastCharCode);
+			word.append(decodeChar(lastCharCode));
 		}
 
 		int sequenceLength = digitSequence.length();
@@ -217,7 +217,7 @@ public class WordFile extends RemoteAssetFile {
 			if (lastCharCode == ' ') {
 				areWordsSeparated = true;
 			} else {
-				word.append((char) lastCharCode);
+				word.append(decodeChar(lastCharCode));
 				wordLength++;
 			}
 
@@ -239,6 +239,16 @@ public class WordFile extends RemoteAssetFile {
 		}
 
 		return words;
+	}
+
+
+	/**
+	 * Some languages use digits as letters (e.g. Arabizi: "3lach"). Since digits delimit the sequences
+	 * in the dictionary files, they are stored as Private Use characters U+E000-U+E009. Here, we
+	 * convert them back to normal digits.
+	 */
+	private static char decodeChar(int charCode) {
+		return (charCode >= 0xE000 && charCode <= 0xE009) ? (char) ('0' + (charCode - 0xE000)) : (char) charCode;
 	}
 
 

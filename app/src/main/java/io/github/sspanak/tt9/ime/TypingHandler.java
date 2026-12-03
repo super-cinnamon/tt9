@@ -10,10 +10,12 @@ import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
 
 import java.util.ArrayList;
+import java.util.HashSet;
 
 import io.github.sspanak.tt9.commands.CmdSuggestionNext;
 import io.github.sspanak.tt9.commands.CmdSuggestionPrevious;
 import io.github.sspanak.tt9.commands.Command;
+import io.github.sspanak.tt9.db.DataStore;
 import io.github.sspanak.tt9.db.words.DictionaryLoader;
 import io.github.sspanak.tt9.hacks.InputType;
 import io.github.sspanak.tt9.ime.helpers.CursorOps;
@@ -44,6 +46,12 @@ public abstract class TypingHandler extends KeyPadHandler {
 	@NonNull protected CmdSuggestionPrevious cmdPreviousSuggestion = new CmdSuggestionPrevious();
 
 	@Nullable private Handler shiftStateDebounceHandler;
+
+	// typo auto-correction
+	private static final int AUTO_CORRECT_MAX_WORD_LENGTH = 30;
+	@Nullable private String autoCorrectionOriginal = null;
+	@Nullable private String autoCorrectionReplacement = null;
+	@NonNull private final HashSet<String> rejectedAutoCorrections = new HashSet<>();
 
 	// input
 	@NonNull protected ArrayList<Integer> allowedInputModes = new ArrayList<>();
@@ -182,6 +190,11 @@ public abstract class TypingHandler extends KeyPadHandler {
 		suggestionOps.cancelDelayedAccept();
 		resetKeyRepeat();
 
+		if (repeat == 0 && undoAutoCorrection()) {
+			return true;
+		}
+		clearAutoCorrectionUndo();
+
 		if (settings.getBackspaceAcceleration() && repeat > 0 && repeat % SettingsStore.BACKSPACE_ACCELERATION_REPEAT_DEBOUNCE != 0) {
 			return true;
 		}
@@ -234,6 +247,12 @@ public abstract class TypingHandler extends KeyPadHandler {
 			mindReader.setContext(mInputMode, mLanguage, surroundingChars, lastWord);
 		}
 
+		// Fix the previous word when the user presses Space or punctuation.
+		clearAutoCorrectionUndo();
+		if ((key == 0 || key == 1) && !hold && repeat == 0) {
+			surroundingChars = autoCorrectPreviousWord(lastWord, surroundingChars);
+		}
+
 		// Auto-adjust the text case before each word/char, if the InputMode supports it.
 		mInputMode.determineNextWordTextCase(surroundingChars[0], key);
 
@@ -266,6 +285,7 @@ public abstract class TypingHandler extends KeyPadHandler {
 		}
 
 		suggestionOps.cancelDelayedAccept();
+		clearAutoCorrectionUndo();
 
 		String[] surroundingChars;
 
@@ -335,6 +355,143 @@ public abstract class TypingHandler extends KeyPadHandler {
 		}
 
 		return new String[] { previousChars, nextChars };
+	}
+
+
+	/**
+	 * When the user finishes a word (presses Space or punctuation), check if it is in the dictionary.
+	 * If not, and it is one key mistake away from a known word, replace it. Backspace right after
+	 * that restores the original word. In Predictive mode, we only correct words that were just
+	 * accepted. In ABC mode, we correct the word right before the cursor.
+	 */
+	@NonNull
+	private String[] autoCorrectPreviousWord(@Nullable String acceptedWord, @NonNull String[] surroundingChars) {
+		final boolean isABC = InputModeKind.isABC(mInputMode);
+		final boolean isPredictive = InputModeKind.isPredictive(mInputMode) && mInputMode.getId() == InputMode.MODE_PREDICTIVE;
+
+		if (
+			(isABC && !settings.getAutoCorrectAbc())
+			|| (isPredictive && !settings.getAutoCorrectPredictive())
+			|| (!isABC && !isPredictive)
+			|| (isPredictive && (acceptedWord == null || acceptedWord.isEmpty()))
+			|| mLanguage == null
+			|| mLanguage.isTranscribed()
+			|| !mLanguage.hasSpaceBetweenWords()
+			|| inputType.isEmail()
+			|| inputType.isPassword()
+			|| inputType.isSpecialized()
+			|| !textSelection.isEmpty()
+			|| DictionaryLoader.isRunning()
+		) {
+			return surroundingChars;
+		}
+
+		final String before = textField.getStringBeforeCursor(AUTO_CORRECT_MAX_WORD_LENGTH + 2);
+		if (before.equals(InputConnectionAsync.TIMEOUT_SENTINEL)) {
+			return surroundingChars;
+		}
+
+		// allow a single trailing space, in case it was added automatically
+		final String suffix = before.endsWith(" ") ? " " : "";
+		final String beforeSuffix = before.substring(0, before.length() - suffix.length());
+
+		int start = beforeSuffix.length();
+		while (start > 0) {
+			final char c = beforeSuffix.charAt(start - 1);
+			if (Character.isLetter(c) || Character.isDigit(c) || Character.getType(c) == Character.NON_SPACING_MARK) {
+				start--;
+			} else {
+				break;
+			}
+		}
+
+		// the word must be preceded by something (or be at the beginning of the text), not cut in half
+		if (start == 0 && before.length() >= AUTO_CORRECT_MAX_WORD_LENGTH + 2) {
+			return surroundingChars;
+		}
+
+		final String typed = beforeSuffix.substring(start);
+		if (typed.length() < 3 || !typed.matches(".*\\p{L}.*") || !mLanguage.isValidWord(typed)) {
+			return surroundingChars;
+		}
+
+		if (isPredictive && !typed.equalsIgnoreCase(acceptedWord.trim())) {
+			return surroundingChars;
+		}
+
+		if (rejectedAutoCorrections.contains(typed.toLowerCase(mLanguage.getLocale()))) {
+			return surroundingChars;
+		}
+
+		final String correction = DataStore.getAutoCorrection(mLanguage, typed, isABC);
+		if (correction == null || correction.equals(typed)) {
+			return surroundingChars;
+		}
+
+		if (!textField.replaceBeforeCursor(typed + suffix, correction + suffix)) {
+			return surroundingChars;
+		}
+
+		autoCorrectionOriginal = typed;
+		autoCorrectionReplacement = correction + suffix;
+
+		String previousChars = surroundingChars[0];
+		if (previousChars.endsWith(typed + suffix)) {
+			previousChars = previousChars.substring(0, previousChars.length() - typed.length() - suffix.length()) + correction + suffix;
+		}
+
+		return new String[] { previousChars, surroundingChars[1] };
+	}
+
+
+	/**
+	 * If the last word was auto-corrected, restore what the user typed and remember not to correct
+	 * it again. Returns "true" if the backspace was consumed.
+	 */
+	private boolean undoAutoCorrection() {
+		final String original = autoCorrectionOriginal;
+		final String replacement = autoCorrectionReplacement;
+		clearAutoCorrectionUndo();
+
+		if (original == null || replacement == null || !textSelection.isEmpty()) {
+			return false;
+		}
+
+		// After Space in ABC mode, the space is still pending (composing), so it must be discarded.
+		final String pending = suggestionOps.isEmpty() ? "" : suggestionOps.getCurrent();
+		final String before = textField.getStringBeforeCursor(replacement.length() + pending.length() + 2);
+
+		final String target;
+		boolean discardPending = false;
+		if (!pending.isEmpty() && before.endsWith(replacement + pending)) {
+			target = replacement;
+			discardPending = true;
+		} else if (before.endsWith(replacement + " ")) {
+			target = replacement + " "; // the space after the word was already typed
+		} else if (before.endsWith(replacement)) {
+			target = replacement;
+		} else {
+			return false;
+		}
+
+		if (discardPending) {
+			suggestionOps.clear();
+		}
+		mInputMode.reset();
+
+		if (!textField.replaceBeforeCursor(target, original)) {
+			return false;
+		}
+
+		rejectedAutoCorrections.add(original.toLowerCase(mLanguage.getLocale()));
+		updateShiftStateDebounced(null, true, false);
+		return true;
+	}
+
+
+	private void clearAutoCorrectionUndo() {
+		autoCorrectionOriginal = null;
+		autoCorrectionReplacement = null;
 	}
 
 

@@ -7,6 +7,7 @@ import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
 
 import java.util.ArrayList;
+import java.util.LinkedHashMap;
 
 import io.github.sspanak.tt9.db.BaseSyncStore;
 import io.github.sspanak.tt9.db.entities.AddWordResult;
@@ -26,10 +27,12 @@ import io.github.sspanak.tt9.util.Logger;
 import io.github.sspanak.tt9.util.Text;
 import io.github.sspanak.tt9.util.TextTools;
 import io.github.sspanak.tt9.util.Timer;
+import io.github.sspanak.tt9.util.TypoTools;
 
 
 public class WordStore extends BaseSyncStore {
 	private final String LOG_TAG = "sqlite.WordStore";
+	private static final int CORRECTION_CANDIDATES_LIMIT = 80;
 	private final ReadOps readOps;
 
 
@@ -119,6 +122,91 @@ public class WordStore extends BaseSyncStore {
 		}
 
 		return words;
+	}
+
+
+	/**
+	 * Returns dictionary words whose digit sequence is one key mistake away from the given one
+	 * (wrong, swapped, extra or missing key), best first. Used to display corrections in the
+	 * suggestion list.
+	 */
+	@NonNull
+	public ArrayList<String> getCorrections(@Nullable CancellationSignal cancel, @NonNull Language language, @NonNull String sequence, int maxWords) {
+		ArrayList<String> corrections = new ArrayList<>();
+		if (maxWords <= 0 || language instanceof NullLanguage || !TypoTools.canCorrect(sequence) || !checkOrNotify()) {
+			return corrections;
+		}
+
+		Timer.start("typo_corrections");
+		final int validPrefixLength = readOps.getLongestValidPrefixLength(sqlite.getDb(), language, sequence);
+		LinkedHashMap<String, Integer> variants = TypoTools.sequenceVariants(sequence, validPrefixLength);
+		ArrayList<TypoTools.Candidate> candidates = readOps.getWordsForSequences(sqlite.getDb(), cancel, language, variants.keySet(), CORRECTION_CANDIDATES_LIMIT);
+		for (TypoTools.Candidate c : TypoTools.rankByKeys(candidates, variants, language.getLocale())) {
+			// do not offer corrections with a different length when the user has typed only a few keys,
+			// they are most likely the beginning of a longer word and not a typo
+			if (sequence.length() < 4 && c.sequence.length() != sequence.length()) {
+				continue;
+			}
+			corrections.add(c.word);
+			if (corrections.size() >= maxWords) {
+				break;
+			}
+		}
+		Logger.d(LOG_TAG, "Typo corrections for: " + sequence + ": " + corrections + ". Time: " + Timer.stop("typo_corrections") + " ms");
+
+		return corrections;
+	}
+
+
+	/**
+	 * Returns a replacement for the given word, if it is not in the dictionary and there is a
+	 * confident correction. Otherwise, returns null.
+	 * When "lettersAreAccurate" is TRUE (ABC mode), the user chose each letter, so the correction
+	 * with the closest spelling wins. Otherwise (Predictive mode), the letters were guessed from
+	 * the keys, so only the key mistakes matter.
+	 */
+	@Nullable
+	public String getAutoCorrection(@NonNull Language language, @NonNull String typedWord, boolean lettersAreAccurate) {
+		if (language instanceof NullLanguage || typedWord.isEmpty() || !checkOrNotify()) {
+			return null;
+		}
+
+		final String sequence;
+		try {
+			sequence = language.getDigitSequenceForWord(typedWord);
+		} catch (Exception e) {
+			return null;
+		}
+
+		if (!TypoTools.canCorrect(sequence) || readOps.exists(sqlite.getDb(), language, typedWord, sequence)) {
+			return null;
+		}
+
+		Timer.start("typo_auto_correction");
+		// In ABC mode, the spelling tells us where the mistake is. In Predictive mode, the dictionary does.
+		final int validPrefixLength = lettersAreAccurate ? -1 : readOps.getLongestValidPrefixLength(sqlite.getDb(), language, sequence);
+		LinkedHashMap<String, Integer> variants = TypoTools.sequenceVariants(sequence, validPrefixLength);
+		if (lettersAreAccurate) {
+			variants.put(sequence, TypoTools.COST_EXACT); // e.g. "bst" -> "bat", wrong letter on the right key
+		}
+
+		ArrayList<TypoTools.Candidate> candidates = readOps.getWordsForSequences(sqlite.getDb(), null, language, variants.keySet(), CORRECTION_CANDIDATES_LIMIT);
+
+		String correction = null;
+		if (lettersAreAccurate) {
+			ArrayList<TypoTools.Candidate> ranked = TypoTools.rankByLetters(candidates, typedWord, variants, language.getLocale());
+			if (!ranked.isEmpty() && TypoTools.isConfidentLetterCorrection(ranked.get(0), typedWord.length())) {
+				correction = ranked.get(0).word;
+			}
+		} else {
+			ArrayList<TypoTools.Candidate> ranked = TypoTools.rankByKeys(candidates, variants, language.getLocale());
+			if (!ranked.isEmpty() && TypoTools.isConfidentKeyCorrection(ranked.get(0), sequence.length())) {
+				correction = ranked.get(0).word;
+			}
+		}
+
+		Logger.d(LOG_TAG, "Auto-correction: " + typedWord + " -> " + correction + ". Time: " + Timer.stop("typo_auto_correction") + " ms");
+		return correction == null ? null : TypoTools.matchCase(typedWord, correction, language.getLocale());
 	}
 
 
