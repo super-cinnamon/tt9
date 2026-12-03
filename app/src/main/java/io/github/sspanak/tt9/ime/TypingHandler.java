@@ -415,6 +415,14 @@ public abstract class TypingHandler extends KeyPadHandler {
 			return surroundingChars;
 		}
 
+		// digits are part of words only in some languages (e.g. Arabizi: "3lach"), elsewhere they are numbers
+		for (int i = 0; i < typed.length(); i++) {
+			final char c = typed.charAt(i);
+			if (c >= '0' && c <= '9' && !mLanguage.getKeyCharacters(c - '0').contains(String.valueOf(c))) {
+				return surroundingChars;
+			}
+		}
+
 		if (isPredictive && !typed.equalsIgnoreCase(acceptedWord.trim())) {
 			return surroundingChars;
 		}
