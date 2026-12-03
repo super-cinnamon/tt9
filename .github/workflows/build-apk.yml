@@ -1,0 +1,57 @@
+name: Build installable APK
+
+on:
+  push:
+    branches:
+      - "**"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  apk:
+    runs-on: ubuntu-latest
+    steps:
+    - name: Checkout project sources
+      uses: actions/checkout@v5
+    - name: Setup Java
+      uses: actions/setup-java@v5
+      with:
+        distribution: temurin
+        java-version: 21
+    - name: Setup Gradle
+      uses: gradle/gradle-build-action@v3
+
+    - name: Generate Documents
+      run: ./gradlew generateDocs
+    - name: Validate Dictionaries
+      run: ./gradlew validateLanguages
+    - name: Build Languages
+      run: ./gradlew buildDefinition buildDictionaryDownloads
+    - name: Copy Downloads
+      run: ./gradlew copyDownloadsToAssets
+    - name: Build the 'Full' APK (debug-signed, installable)
+      run: ./gradlew assembleFullDebug
+
+    - name: Rename the APK
+      run: |
+        mkdir -p out
+        cp app/build/outputs/apk/full/debug/*.apk "out/TT9-Darija-${GITHUB_SHA::7}.apk"
+        ls -la out
+
+    - name: Upload the APK as a build artifact
+      uses: actions/upload-artifact@v4
+      with:
+        name: TT9-Darija-apk
+        path: out/*.apk
+
+    - name: Publish the APK as a release (direct download link)
+      uses: softprops/action-gh-release@v2
+      with:
+        tag_name: darija-${{ github.run_number }}
+        name: TT9 Darija build ${{ github.run_number }}
+        body: |
+          Traditional T9 with autocorrect and Darija (Arabizi).
+          Install the .apk below. It installs next to the official TT9, as "TT9 Darija".
+        files: out/*.apk

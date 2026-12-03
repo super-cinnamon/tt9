@@ -177,6 +177,8 @@ android {
 	buildTypes {
 		debug {
 			buildConfigField 'String', 'VERSION_FULL', "\"${getVersionString('debug')}\""
+			// installs next to the official TT9, so both can be used
+			applicationIdSuffix = ".darija"
 		}
 		release {
 			buildConfigField 'String', 'VERSION_FULL', "\"${getVersionString('release')}\""
