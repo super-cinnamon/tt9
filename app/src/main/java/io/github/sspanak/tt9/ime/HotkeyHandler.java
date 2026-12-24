@@ -13,6 +13,7 @@ import io.github.sspanak.tt9.ime.helpers.InputConnectionAsync;
 import io.github.sspanak.tt9.ime.helpers.Key;
 import io.github.sspanak.tt9.ime.helpers.TextField;
 import io.github.sspanak.tt9.ime.modes.InputModeKind;
+import io.github.sspanak.tt9.ime.modes.ModeEmojiSearch;
 import io.github.sspanak.tt9.util.Ternary;
 import io.github.sspanak.tt9.util.chars.Characters;
 
@@ -78,6 +79,12 @@ public abstract class HotkeyHandler extends CommandHandler {
 	protected boolean onOK(int fromKey) {
 		suggestionOps.cancelDelayedAccept();
 		stopWaitingForSpaceTrimKey();
+
+		// OK with no emoji found closes the search, instead of sending the message
+		if (InputModeKind.isEmojiSearch(mInputMode) && suggestionOps.isEmpty()) {
+			((ModeEmojiSearch) mInputMode).finish();
+			return true;
+		}
 
 		if (suggestionOps.containsOnlyGuesses()) {
 			onAcceptSuggestionManually(suggestionOps.acceptCurrent(), fromKey);

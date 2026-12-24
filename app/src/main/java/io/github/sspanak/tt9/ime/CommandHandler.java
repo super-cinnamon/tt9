@@ -65,7 +65,7 @@ abstract public class CommandHandler extends TextEditingHandler {
 
 
 	public void setInputMode(int modeId) {
-		if (!allowedInputModes.contains(modeId) && modeId != InputMode.MODE_RECOMPOSING) {
+		if (!allowedInputModes.contains(modeId) && modeId != InputMode.MODE_RECOMPOSING && modeId != InputMode.MODE_EMOJI_SEARCH) {
 			return;
 		}
 
@@ -76,7 +76,7 @@ abstract public class CommandHandler extends TextEditingHandler {
 		mInputMode = InputMode.getInstance(settings, mLanguage, inputType, textField, modeId);
 		determineTextCase();
 
-		if (modeId != InputMode.MODE_RECOMPOSING) {
+		if (modeId != InputMode.MODE_RECOMPOSING && modeId != InputMode.MODE_EMOJI_SEARCH) {
 			settings.saveInputMode(mInputMode.getId());
 		}
 

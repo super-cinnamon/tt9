@@ -118,6 +118,7 @@ public class CommandCollection {
 			hotkeys.add(new CmdShift());
 			hotkeys.add(new CmdSpaceKorean());
 			hotkeys.add(new CmdShowEmojis());
+			hotkeys.add(new CmdEmojiSearch());
 			hotkeys.add(new CmdShowSettings());
 			hotkeys.add(new CmdTogglePredictiveMode());
 			hotkeys.add(new CmdUndo());
@@ -155,6 +156,7 @@ public class CommandCollection {
 			addPaletteCommand(new CmdUndo());
 			addPaletteCommand(new CmdEditText());
 			addPaletteCommand(new CmdRedo());
+			addPaletteCommand(new CmdEmojiSearch());
 			addPaletteCommand(new CmdSelectKeyboard());
 			addPaletteCommand(new CmdShowSettings());
 		}

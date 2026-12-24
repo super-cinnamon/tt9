@@ -1,0 +1,1924 @@
+# emoji	group	keywords	popularity. Source: emojibase-data 18 (MIT), CLDR annotations (Unicode License) + Darija keywords
+😂	0	face tears joy visage riant larmes dhk dahk mdhk hhh hhhh crying feels funny haha happy hehe hilarious laugh lmao lol rofl roflmao tear content heureux joie mdr pleurer rire sourire emoticone	0
+❤️	0	red heart coeur rouge 9alb qalb hob 7ob kanbghik habibi 7bibi emotion love amour sentiment	1
+🤣	0	rolling floor laughing se rouler terre rire dhk dahk hhh hhhh crying face funny haha happy hehe hilarious joy laugh lmao lol rofl roflmao tear content drole hilare joyeux larmes mdr pleurer tordre visage qui rit emoticone	2
+👍	1	thumbs up pouce vers haut wakha wa5a mzyan safi good hand like thumb yes ok bien compris accord genial oui super	3
+😭	0	loudly crying face visage qui pleure chaudes larmes kanbki bka 7zin bawling cry sad sob tear tears unhappy larme malheureux pleurer pleurs sangloter triste emoticone	4
+🙏	1	folded hands mains priere chokran choukran 3afak inchallah appreciate ask beg blessed bow cmon five gesture hand high please pray thanks thx demander felicitations contre autre merci prier salut se taper dans main il te plait vous tope	5
+😘	0	face blowing kiss visage envoyant bisou bousa bosa adorbs bae flirt heart ily love lover miss muah romantic smooch xoxo you amour baiser bise coeur bonjour bonne nuit embrasser je aime qui fait emoticone	6
+🥰	0	smiling face hearts visage souriant coeurs kanbghik adore crush heart ily love romance smile you je aime adorer aimer amour beguin coeur smiley sourire	7
+😍	0	smiling face heart eyes visage souriant yeux forme coeur zwin zwina kanbghik 3jbni bae eye feels hearts ily kisses love romance romantic smile xoxo amour amoureux romantique sourire emoticone oeil	8
+😊	0	smiling face eyes visage souriant yeux rieurs farhan fer7an blush eye glad satisfied smile content heureux rougir satisfait sourire qui rougit souriants emoticone oeil	9
+🎉	6	party popper cotillons mbrok mabrouk awesome birthday celebrate celebration excited hooray tada woohoo anniversaire fete super	10
+😁	0	beaming face smiling eyes visage souriant yeux rieurs eye grin grinning happy nice smile teeth content dents grand sourire heureux toutes ses super souriants emoticone	11
+💕	0	two hearts deux coeurs anniversary date dating emotion heart ily kisses love loving xoxo amour anniversaire roses petits rendez vous sentiment	12
+🥺	0	pleading face visage implorant begging big eyes mercy not please pretty puppy sad why embarrasse excuse gros yeux pardon pitie supplication supplie il te plait chiens battus	13
+😅	0	grinning face sweat visage souriant goutte sueur hhh cold dejected excited mouth nervous open smile smiling stress stressed excite froid sourire nerveux stresse sueurs froides emoticone	14
+🔥	5	fire feu nari nar wa3r wa3er af burn flame hot lit litaf tool allumer bruler chaud flamme fournaise incendie	15
+☺️	0	smiling face visage souriant happy outlined relaxed smile content decontracte detendu heureux sourire yeux fermes emoticone	16
+🤦	1	person facepalming personne paume visage yarbi again bewilder disbelief exasperation facepalm no not oh omg shock smh drame femme geste incroyable incredulite peux plus main pas possible	17
+♥️	6	heart suit coeur cartes card emotion game hearts jouer couleur jeu rouge	18
+🤷	1	person shrugging personne qui hausse epaules doubt dunno guess idk ignorance indifference knows maybe shrug whatever who aucune idee est comme ca doute femme haussement je ne sais pas peut etre que faire sait	19
+🙄	0	face rolling eyes visage roulant yeux safi eyeroll shade ugh whatever agace excede incredulite roulement qui leve ciel roule emoticone	20
+😆	0	grinning squinting face visage souriant yeux plisses closed eyes haha hahaha happy laugh lol mouth open rofl smile smiling ahah bouche content mdr rire sourire ouverte fermes emoticone	21
+🤗	0	smiling face open hands visage qui fait calin 3n9a 3naq hug hugging gentil mains emoticone	22
+😉	0	winking face visage faisant clin oeil flirt heartbreaker sexy slide tease wink winks blague flirter plaisanter emoticone	23
+🎂	4	birthday cake gateau anniversaire bday celebration dessert happy pastry sweet bougies fete gouter joyeux nourriture patisserie	24
+🤔	0	thinking face visage pleine reflexion kanfker fkr chin consider hmm ponder pondering wondering hum mediter penser reflechir emoticone	25
+👏	1	clapping hands applaudissements applause approval awesome clap congrats congratulations excited good great hand homie job nice prayed well yay bien joue bon travail bravo formidable felicitations geste mains qui applaudissent super	26
+🙂	0	slightly smiling face visage leger sourire mzyan happy smile content heureux souriant emoticone	27
+😳	0	flushed face visage qui rougit 7chma amazed awkward crazy dazed dead disbelief embarrassed geez heat hot impressed jeez what wow chaud comment gene impressionne incroyable incredule quoi rouge ebahi emoticone etonne	28
+🥳	0	partying face visage festif mbrok 3id bday birthday celebrate celebration excited happy hat hooray horn party anniversaire chapeau pointu fete heureux hourra joyeux sifflet youpi emoticone	29
+😎	0	smiling face sunglasses visage lunettes soleil wa3r awesome beach bright bro chilling cool rad relaxed shades slay smile style swag win pose tranquille	30
+👌	1	ok hand safi mzyan nadi awesome bet dope fleek fosho got gotcha legit okay pinch rad sure sweet three compris accord geste main nickel parfait super tout va bien	31
+💜	0	purple heart coeur violet bestest emotion ily love amour sentiment	32
+😔	0	pensive face visage pensif awful bored dejected died disappointed losing lost sad sucks abattu decu horrible mort perdu triste emoticone	33
+💪	1	flexed biceps contracte 9wi qwi arm beast bench bodybuilder bro curls flex gains gym jacked muscle press ripped strong weightlift bd bande dessinee bodybuilding corps culturisme entrainement exercice force halterophilie muscles soulever	34
+✨	6	sparkles etincelles magic sparkle star magie nuit etoilee scintiller etoile etoiles	35
+💖	0	sparkling heart coeur etincelant emotion excited good ily kisses morning night sparkle xoxo amour sentiment etincelles	36
+👀	1	eyes yeux body eye face googly look looking omg peep see seeing chercher corps coup oeil regarder visage voir	37
+😋	0	face savoring food miam bnin bnina delicious eat full hungry savor smile smiling tasty um yum yummy bon content delicieux faim heureux langue manger savourer sourire visage souriant qui tire emoticone	38
+😏	0	smirking face visage sourire malin boss dapper flirt homie kidding leer shade slick sly smirk smug snicker suave suspicious swag arrogant charmeur ricaner ruse suffisant suspicieux seducteur emoticone	39
+😢	0	crying face visage qui pleure 7zin hzin bka awful cry feels miss sad tear triste unhappy horrible larme larmes malheureux pleurer emoticone	40
+👉	1	backhand index pointing right main pointant droite finger hand point doigt pointe vers	41
+💗	0	growing heart coeur grandissant emotion excited heartpulse ily kisses muah nervous pulse xoxo amour battant qui bat pulsations sentiment	42
+😩	0	weary face visage epuise crying fail feels hungry mad nooo sad sleepy tired unhappy faim fatigue mecontent non pleurer sommeil triste las echec emoticone	43
+💯	0	hundred points cent mzyan true agree clearly definitely faithful fleek full keep perfect point score truth yup	44
+🌹	3	rose beauty elegant flower love plant red valentine saint valentin amour beaute fleur plante rouge	45
+💞	0	revolving hearts coeurs qui tournent adorbs anniversary emotion heart amour anniversaire deux sentiment tourbillon	46
+🎈	6	balloon ballon gonflable birthday celebrate celebration anniversaire baudruche fete	47
+💙	0	blue heart coeur bleu emotion ily love romance amour sentiment	48
+😃	0	grinning face big eyes visage souriant grands yeux awesome grin happy mouth open smile smiling teeth yay content dents formidable grand sourire heureux super tres bouche ouverte emoticone	49
+😡	0	enraged face visage boudeur m9l9 mqlq ghadab anger angry feels mad maddening pouting rage red shade unhappy upset colere exaspere furieux fache mecontent rageur rouge sourcils fronces emoticone enerve	50
+💐	3	bouquet anniversary birthday date flower love plant romance amoureux anniversaire fleur fleurs plante rendez vous roses	51
+😜	0	winking face tongue visage qui tire langue fait clin oeil crazy epic eye funny joke loopy nutty party stuck out wacky weirdo wink yolo amusant blague fou loufoque marrant rigolo emoticone	52
+🙈	0	see no evil monkey singe ne rien voir 7chma 7chouma embarrassed face forbidden forgot gesture hide omg prohibited scared secret smh watch animal cache effraye embarras geste gene interdit pas non omd oubli peur vu entendu visage yeux	53
+🤞	1	crossed fingers doigts croises cross finger hand luck bonne chance main	54
+😄	0	grinning face smiling eyes visage tres souriant yeux rieurs eye grin happy laugh lol mouth open smile content grand sourire heureux joyeux mdr rire mignon bouche ouverte souriants emoticone	55
+🤤	0	drooling face visage qui bave baver delicieux mmh emoticone	56
+🙌	1	raising hands mains levees celebration gesture hand hooray praise raised air geste hourra youpi	57
+🤪	0	zany face tete fou crazy eye eyes goofy large small grand oeil petit folle yeux fous	58
+❣️	0	heart exclamation coeur point bang heavy mark punctuation amour ponctuation	59
+😀	0	grinning face visage rieur cheerful cheery grin happy laugh nice smile smiling teeth content dents grand sourire heureux joyeux rire super tres souriant emoticone	60
+💋	0	kiss mark trace rouge levres dating emotion heart kissing lips romance sexy baiser bise bisou bouche embrasser rendez vous	61
+💀	0	skull crane body dead death face fairy fairytale lmao monster tale yolo corps fantastique je suis mort squelette tete visage	62
+👇	1	backhand index pointing down main pointant vers bas finger hand point doigt montrer	63
+💔	0	broken heart coeur brise 9alb mjrouh 7zin break crushed emotion heartbroken lonely sad amour malheureux sentiment separe triste	64
+😌	0	relieved face visage soulage calm peace relief zen calme soulagement serenite emoticone	65
+💓	0	beating heart coeur battant cardio emotion heartbeat ily love pulsating pulse amour qui bat pulsations sentiment	66
+🤩	0	star struck visage etoiles place yeux excited eyes face grinning smile starry eyed wow grand sourire heureux presse surexcite tete etoile dans	67
+🙃	0	upside down face tete envers hehe smile incroyable renversee visage emoticone	68
+😬	0	grimacing face visage grimacant awk awkward dentist grimace grinning smile smiling dents gene rien sourire emoticone	69
+😱	0	face screaming fear visage qui hurle peur nari 5ayf khayf epic fearful munch scared scream screamer shocked surprised woah choque cri effraye omd surpris terreur	70
+😴	0	sleeping face visage somnolent n3as n3ass bed bedtime good goodnight nap night sleep tired whatever yawn zzz bonne nuit coucher dormir endormi fatigue sieste sommeil emoticone	71
+🤭	0	face hand over mouth visage main bouche giggle giggling oops realization secret shock sudden surprise whoops malin oups rigole devant	72
+😐	0	neutral face visage neutre awkward blank deadpan expressionless fine jealous meh oh shade straight unamused unhappy unimpressed whatever gene ni chaud froid pas drole peu importe rester marbre sans commentaires rire expression emoticone	73
+🌞	5	sun face soleil visage beach bright day heat shine sunny sunshine weather chaleur chaud ensoleille jour lumiere meteo plage rayon eclatant	74
+😒	0	unamused face visage blase bored fine jealous jel jelly pissed smh ugh uhh unhappy weird whatever bizarre fache jaloux pas content peu importe qui ennuie emoticone enerve	75
+😇	0	smiling face halo visage souriant aureole angel angelic angels blessed fairy fairytale fantasy happy innocent peaceful smile spirit tale bible ange angelique beni heureux paix sourire spirituel emoticone	76
+🌸	3	cherry blossom fleur cerisier flower plant spring springtime bourgeon plante printemps	77
+😈	0	smiling face horns visage souriant cornes demon devil evil fairy fairytale fantasy purple shade smile tale fantastique fache sourire emoticone	78
+🎶	7	musical notes musique music note sound partition	79
+✌️	1	victory hand victoire peace ciseaux doigts main paix amour love	80
+🎊	6	confetti ball confettis celebrate celebration party woohoo anniversaire fete	81
+🥵	0	hot face visage rouge chaud dying feverish heat panting red faced stroke sweating tongue chaleur coup fievre sue suer toute transpiration trop tout	82
+😞	0	disappointed face visage decu awful blame dejected fail losing sad unhappy abattu affreux decourage malheureux tort triste emoticone	83
+💚	0	green heart coeur vert emotion ily love romantic amour sentiment	84
+☀️	5	sun soleil chms chams bright rays space sunny weather beau temps brillant espace grand meteo rayons	85
+🖤	0	black heart coeur noir evil wicked	86
+💰	7	money bag sac plein argent flous flouss bank bet billion cash cost dollar gold million moneybag paid paying pot rich win avare banque parier payer	87
+😚	0	kissing face closed eyes visage faisant bisou yeux fermes bae blush date dating eye flirt ily kisses smooches xoxo baiser bise embrasser rougir qui fait rougissant emoticone	88
+👑	7	crown couronne clothing family king medieval queen royal royalty win accessoire famille royale monarchie monarque reine roi royaute succes vetements	89
+🎁	6	wrapped gift cadeau birthday bow box celebration christmas present surprise noel anniversaire emballe fete noeud	90
+💥	0	collision explosion bomb boom collide comic explode bd bande dessinee bombe boum detonation etincelles	91
+🙋	1	person raising hand personne qui leve main gesture here know me pick question raise compte moi content femme geste ici je sais levee participer presente	92
+☹️	0	frowning face visage mecontent frown sad malheureux triste emoticone	93
+😑	0	expressionless face visage sans expression awkward dead fine inexpressive jealous meh not oh omg straight uh unhappy unimpressed whatever inexpressif mecontent neutre peu importe emoticone	94
+🥴	0	woozy face visage emeche dizzy drunk eyes intoxicated mouth tipsy uneven wavy bouche ondulee bourre bourree dans vapes hebete pas clair pompette rond saoul souler tete qui tourne	95
+👈	1	backhand index pointing left main pointant gauche finger hand point doigt pointe vers	96
+💩	0	pile poo tas crotte bs comic doo dung face fml monster poop smelly smh stink stinks stinky turd bd bande dessinee caca dessin excrement odeur popo puer sentir mauvais visage	97
+✅	8	check mark button bouton coche checked checkmark complete completed done fixed tick ok carre blanche marque oui selection termine voila	98
+👋	1	waving hand signe main salam slm bslama beslama bye cya g2g greetings gtg hello hey hi later outtie ttfn ttyl wave yo you revoir bonjour coucou il quelqu qui salue salut bientot plus tard	99
+🌷	3	tulip tulipe blossom flower growth plant bourgeon fleur plante printemps	100
+😤	0	face steam from nose visage fumee sortant narines m9l9 anger angry feels fume fuming furious fury mad triumph unhappy won colere fache mecontent triomphe victoire emoticone enerve	101
+🤍	0	white heart coeur blanc 9alb	102
+🤝	1	handshake poignee main agreement deal hand meeting shake accord mains marche conclu presentation rencontre serrer	103
+😥	0	sad but relieved face visage triste mais soulage anxious call close complicated disappointed not sweat time whew decu ouf pfiou sueur emoticone	104
+😓	0	downcast face sweat visage demoralise goutte sueur close cold feels headache nervous sad scared yikes froide mal tete migraine mince ouf peur triste sueurs froides emoticone	105
+🌙	5	crescent moon croissant lune ramadan ramdan 3id space espace nuit	106
+🍵	4	teacup without handle tasse atay ataye kas beverage cup drink oolong tea boisson sans anse	107
+☕	4	hot beverage boisson chaude 9ahwa qahwa kahwa cafe caffeine chai coffee drink morning steaming tea cafeine matin	108
+🇲🇦	9	flag morocco drapeau maroc lmghrib maghrib mghrib ma	109
+🤲	1	palms up together paume contre doigts vers haut du3a dua cupped hands pray prayer wish esperer mains paumes ensemble prier priere	110
+⚽	6	soccer ball ballon football kora futbol sport balle	111
+😪	0	sleepy face visage endormi crying good night sad sleep sleeping tired fatigue larme pleurer sommeil triste emoticone	112
+😮	0	face open mouth visage bouche ouverte believe forgot omg shocked surprised sympathy unbelievable unreal whoa wow you bee choque incroyable omd oubli surpris etonne emoticone epate	113
+😛	0	face tongue visage qui tire langue awesome cool nice party stuck out sweet genial super emoticone	114
+😝	0	squinting face tongue visage qui tire langue yeux plisses closed eye eyes gross horrible omg stuck out taste whatever yolo degoutant gout omd ne vit qu fois peu importe ferme fermes emoticone oeil	115
+🤑	0	money mouth face argent dans yeux bouche paid dollars emoticone	116
+🤐	0	zipper mouth face visage bouche fermeture eclair keep quiet secret shut zip cousue motus se taire emoticone	117
+😶	0	face without mouth visage sans bouche awkward blank expressionless mouthless mute quiet secret silence silent speechless muet ne rien dire neutre commentaires expression voix se taire sourdine emoticone	118
+😷	0	face medical mask visage masque cold dentist dermatologist doctor dr germs medicine sick bacteries dentiste docteur germes malade chirurgical medecin rhume emoticone	119
+🤒	0	face thermometer visage thermometre ill sick indispose malade	120
+🤕	0	face head bandage visage autour tete hurt injury ouch aie blessure bobo pansement emoticone	121
+🤢	0	nauseated face visage nauseeux gross nasty sick vomit degoutant malade nausee vert qui vomir ecoeure emoticone	122
+🤮	0	face vomiting visage qui vomit barf ew gross puke sick spew throw up gerbe gerber malade tete vomi vomissure	123
+🥶	0	cold face visage bleu froid blue faced freezing frostbite icicles subzero teeth gel gelure gele glacial glace glacon ca caille	124
+😵	0	face crossed out eyes visage etourdi dead dizzy feels knocked sick tired fatigue malade mort tournis emoticone	125
+🤯	0	exploding head tete qui explose blown explode mind mindblown no shocked way choc choque surpris surprise choquee	126
+🤠	0	cowboy hat face visage chapeau cowgirl	127
+😕	0	confused face visage confus befuddled confusing dunno frown hm meh not sad sorry sure desole ennuye je ne sais pas triste emoticone	128
+😟	0	worried face visage inquiet anxious butterflies nerves nervous sad stress stressed surprised worry anxieux preoccupe stresse surpris triste emoticone	129
+😲	0	astonished face visage stupefait cost no omg shocked totally way choc choque impossible incroyable omd emoticone etonne	130
+😖	0	confounded face visage deconcerte annoyed confused cringe distraught feels frustrated mad sad confus frustre fache irrite triste yeux fermes emoticone	131
+😣	0	persevering face visage perseverant concentrate concentration focus headache persevere concentre mal tete migraine emoticone	132
+😫	0	tired face visage fatigue cost feels nap sad sneeze contrarie mecontent triste emoticone	133
+🥱	0	yawning face visage baillant bedtime bored goodnight nap night sleep sleepy tired whatever yawn zzz baille bailler dormir ennui fatigant fatigue sieste emoticone	134
+😠	0	angry face visage colere anger blame feels frustrated mad maddening rage shade unhappy upset exaspere frustre fache mecontent rageur sourcils fronces emoticone	135
+🤬	0	face symbols mouth visage symboles dans bouche censor cursing cussing mad pissed swearing censure colere gros mots insulter insultes jurer juron tete	136
+👿	0	angry face horns visage colere cornes demon devil evil fairy fairytale fantasy imp mischievous purple shade tale diable diablotin fantastique malicieux mauvais emoticone	137
+👻	0	ghost fantome boo creature excited face fairy fairytale fantasy halloween haunting monster scary silly tale blague bouh effrayant fantastique hanter monstre peur visage	138
+👽	0	alien creature extraterrestrial face fairy fairytale fantasy monster space tale ufo espace extraterrestre monstre ovni science fiction visage emoticone	139
+🤖	0	robot face monster androide automate machine monstre visage	140
+😺	0	grinning cat chat qui sourit animal face mouth open smile smiling bouche ouverte sourire visage	141
+🫠	0	melting face visage qui fond disappear dissolve embarrassed haha heat hot liquid lol melt sarcasm sarcastic disparaitre fondre gene liquide liquefie sarcasme se dissoudre	-1
+🫫	0	cracking face visage craquele breaking crumbling masking resilience reveal tension transformation craquer effondrement masquer reveler	-1
+😗	0	kissing face visage faisant bisou date dating flirt ily kiss love smooch smooches xoxo you amour baiser bise embrasser je aime petit qui fait emoticone	-1
+😙	0	kissing face smiling eyes visage yeux rieurs faisant bisou closed date dating eye flirt ily kiss kisses love night smile amour baiser bise embrasser gros je aime sourire souriants qui fait fermes emoticone	-1
+🥲	0	smiling face tear visage souriant larme glad grateful happy joy pain proud relieved smile smiley touched fier heureux reconnaissant soulage touche emu	-1
+🫢	0	face open eyes hand over mouth visage yeux ouverts main bouche amazement awe disbelief embarrass gasp omg quiet scared shock surprise choque embarrasse gene impressionne stupefait surpris etonne	-1
+🫣	0	face peeking eye visage qui regarde entre ses doigts captivated embarrass hide hiding peek peep scared shy stare captive effraye fascine jeter coup oeil regarder fixement se cacher timide	-1
+🤫	0	shushing face visage doigt bouche quiet shh shush chut pas bruit silence tete qui dit	-1
+🫡	0	saluting face visage qui fait salut militaire ok good luck ma am respect salute sir troops yes armee bonne chance compris oui	-1
+🤨	0	face raised eyebrow visage sourcils releves disapproval disbelief distrust emoji hmm mild skeptic skeptical skepticism surprise what euh hein incredule mefiant pas vrai quoi sceptique tete sourcil leve	-1
+🫥	0	dotted line face visage pointilles depressed disappear hidden hide introvert invisible meh whatever wtv disparaitre deprime introverti se cacher	-1
+😶‍🌫️	0	face clouds visage dans nuages absentminded fog head brouillard distrait	-1
+😮‍💨	0	face exhaling visage expirant blow blowing exhale exhausted gasp groan relief sigh smiley smoke whisper whistle chuchoter decourage decu expiration extenue fatigue siffler souffler soulagement soupir sursaut	-1
+🤥	0	lying face visage menteur liar lie pinocchio mensonge dont nez allonge emoticone	-1
+🫨	0	shaking face visage secoue crazy daze earthquake omg panic shock surprise vibrate whoa wow choc fou ouah panique surprenant tremblement terre vibration etourdi	-1
+🙂‍↔️	0	head shaking horizontally tete secouee horizontalement no shake non secouer	-1
+🙂‍↕️	0	head shaking vertically tete secouee verticalement nod yes hochement oui	-1
+🫩	0	face bags under eyes visage valises sous yeux bored exhausted fatigued late sleepy tired weary ensommeile fatigue sommeil epuise	-1
+🤧	0	sneezing face visage qui eternue fever flu gesundheit sick sneeze atchoum fievre grippe malade mouchoir rhume se moucher tes souhaits emoticone eternuement eternuer	-1
+😵‍💫	0	face spiral eyes visage yeux spirales confused dizzy hypnotized omg smiley trouble whoa woah woozy confusion hagard malade nausee ouh tete qui tourne etourdi	-1
+🥸	0	disguised face visage deguise disguise eyebrow glasses incognito moustache mustache nose person spy tache tash deguisement espion faux nez grimer lunettes postiche smiley sourcils ebouriffes	-1
+🤓	0	nerd face visage geek brainy clever expert gifted glasses intelligent smart doue fute idiot lunettes personne premier classe ringard surdoue tronche	-1
+🧐	0	face monocle visage classy fancy rich stuffy wealthy classe collet monte fortune riche tete vieux jeu	-1
+🫤	0	face diagonal mouth visage bouche diagonale confused confusion disappointed doubt doubtful frustrated frustration meh skeptical unsure whatever wtv bof confus decu euh incertain sceptique	-1
+🙁	0	slightly frowning face visage legerement mecontent frown sad triste emoticone	-1
+😯	0	hushed face visage ebahi epic omg stunned surprised whoa woah incroyable omd sans voix stupeur stupefait surpris bouche ouverte emoticone	-1
+🫪	0	distorted face visage deforme anxiety bloated panic shocked surprised vulnerable anxiete bouffi choc gonfle panique surprise vulnerabilite	-1
+🥹	0	face holding back tears visage retenant ses larmes admiration aww cry embarrassed feelings grateful gratitude joy please proud resist sad fierte joie pleurs retenir triste emu	-1
+😦	0	frowning face open mouth visage mecontent bouche ouverte caught frown guard scared scary surprise what wow decu effraye peur pris depourvu surpris emoticone	-1
+😧	0	anguished face visage angoisse forgot scared scary stressed surprise unhappy what wow comment hein mecontent oubli peur quoi stresse surpris terrifie emoticone	-1
+😨	0	fearful face visage effraye afraid anxious blame fear scared worried anxieux apeure bleme inquiet peur terrifie emoticone	-1
+😰	0	anxious face sweat visage anxieux goutte sueur blue cold eek mouth nervous open rushed scared yikes aah bleu bouche bee effraye froid mince nerveux peur bleue sueurs froides terrifie ouverte emoticone	-1
+☠️	0	skull crossbones tete mort bone dead death face monster crane os	-1
+🤡	0	clown face visage maquillage emoticone	-1
+👹	0	ogre creature devil face fairy fairytale fantasy mask monster scary tale effrayant fantastique japonais masque monstre	-1
+👺	0	goblin monstre japonais angry creature face fairy fairytale fantasy mask mean monster tale colere fantastique farfadet masque mechant	-1
+👾	0	alien monster monstre espace creature extraterrestrial face fairy fairytale fantasy game gamer games pixelated space tale ufo envahisseur extraterrestre fantastique jeu video ovni pixels	-1
+😸	0	grinning cat smiling eyes chat qui sourit yeux rieurs animal eye face grin smile grand sourire visage souriants	-1
+😹	0	cat tears joy chat qui pleure joie animal face laugh laughing lol tear rit larmes mdr pleurer rire	-1
+😻	0	smiling cat heart eyes chat souriant yeux coeurs animal eye face love smile amour amoureux dans coeur sourire	-1
+😼	0	cat wry smile chat sourire coin animal face ironic ironique narquois tete visage	-1
+😽	0	kissing cat chat qui fait bisou animal closed eye eyes face kiss baiser bise embrasse yeux fermes embrasser tete	-1
+🙀	0	weary cat chat fatigue animal face oh surprised inquiet surpris tete bouche ouverte visage	-1
+😿	0	crying cat chat qui pleure animal cry face sad tear larme pleurer triste tete visage	-1
+😾	0	pouting cat chat qui boude animal face bouder colere desaccord ennui tete visage	-1
+🙉	0	hear no evil monkey singe ne rien entendre animal ears face forbidden gesture listen not prohibited secret shh tmi geste interdit pas non oreilles vu entendu sourd visage ecouter	-1
+🙊	0	speak no evil monkey singe ne rien dire animal face forbidden gesture not oops prohibited quiet secret stealth bouche cousue chut geste interdit motus muet non parler se taire silence visage	-1
+💌	0	love letter lettre amour heart mail romance valentine saint valentin coeur	-1
+💘	0	heart arrow coeur fleche adorbs cupid date emotion ily love romance valentine cupidon amour transperce sentiment	-1
+💝	0	heart ribbon coeur ruban anniversary emotion ily kisses valentine xoxo saint valentin amour anniversaire sentiment	-1
+💟	0	heart decoration coeur emotion hearth purple white amour blanc decore violet sentiment	-1
+❤️‍🔥	0	heart fire coeur enflamme burn love lust sacred amour desir feu passion	-1
+❤️‍🩹	0	mending heart coeur bandages healthier improving recovering recuperating well reconforter reparer soigner	-1
+🩷	0	pink heart coeur rose adorable cute emotion ily like love special sweet aimer amour jtm mignon	-1
+🧡	0	orange heart coeur	-1
+💛	0	yellow heart coeur jaune cardiac emotion ily love amour sentiment	-1
+🩵	0	light blue heart coeur bleu clair cute cyan emotion ily like love sky special teal aimer amour ciel jtm mignon	-1
+🤎	0	brown heart coeur marron brun	-1
+🩶	0	grey heart coeur gris emotion gray ily love silver slate special amour ardoise argent argente jtm	-1
+💢	0	anger symbol symbole colere angry comic mad upset bd bande dessinee dessin furieux	-1
+🫯	0	fight cloud nuage colere argument brawl debate disagreement ruckus wrestle bagarre combat discussion dispute desaccord grabuge lutte	-1
+💫	0	dizzy etourdissement comic shining shooting star stars bd bande dessinee tournis voir etoiles etincelles etoile filante	-1
+💦	0	sweat droplets gouttes sueur comic drip droplet drops splashing squirt water wet work workout bd bande dessinee eau effort entrainement eclabousser eclaboussures	-1
+💨	0	dashing away decamper cloud comic dash fart fast go gone gotta running smoke bd bande dessinee deguerpir detaler filer fumee nuage partir courant pet vent vite	-1
+🕳️	0	hole trou	-1
+💬	0	speech balloon bulle parole bubble comic dialog message sms talk text typing bd bande dessinee dialogue ecrire	-1
+👁️‍🗨️	0	eye speech bubble oeil dans bulle bd balloon witness bande dessinee temoin voir	-1
+🗨️	0	left speech bubble bulle parole gauche balloon dialog dialogue	-1
+🗯️	0	right anger bubble bulle colere droite angry balloon mad bd bande dessinee crier hurler	-1
+💭	0	thought balloon bulle pensee bubble cartoon cloud comic daydream decisions dream idea invent invention realize think thoughts wonder bd bande dessinee idee imaginer inventer penser reve rever	-1
+💤	0	zzz endormi comic good goodnight night sleep sleeping sleepy tired bd bande dessinee bonne nuit dormir fatigue ronfler	-1
+🤚	1	raised back hand dos main levee backhand	-1
+🖐️	1	hand fingers splayed main levee doigts ecartes finger raised stop paume	-1
+✋	1	raised hand main levee five high stop feuille paume tope	-1
+🖖	1	vulcan salute salut vulcain finger hand hands spock star trek doigts main	-1
+🫱	1	rightwards hand main vers droite handshake hold reach right rightward shake serrer tenir	-1
+🫲	1	leftwards hand main vers gauche handshake hold left leftward reach shake serrer tenir	-1
+🫳	1	palm down hand main paume vers bas dismiss drop dropped pick shoo up chasser choisir faire partir laisser tomber ouste rejeter	-1
+🫴	1	palm up hand main paume vers haut beckon catch come hold know lift me offer tell appeler attirer faire venir offre	-1
+🫷	1	leftwards pushing hand main qui pousse vers gauche block five halt high hold leftward pause push refuse slap stop wait arreter attendre bloquer halte pousser refuser tape cinq top	-1
+🫸	1	rightwards pushing hand main qui pousse vers droite block five halt high hold pause push refuse rightward slap stop wait arreter attendre bloquer halte pousser refuser tape cinq top	-1
+🤌	1	pinched fingers bout doigts joints gesture hand hold huh interrogation patience relax sarcastic ugh what zip agacement argumentation geste main parler mains silence	-1
+🤏	1	pinching hand pouce index rapproches amount bit fingers little small sort petit petite quantite somme peu deux doigts	-1
+🫰	1	hand index finger thumb crossed main pouce croises expensive heart love money snap amour argent cher claquer doigts coeur	-1
+🤟	1	love you gesture signe je aime ily fingers hand three amour geste main trois doigts	-1
+🤘	1	sign horns cornes doigts finger hand rock diable main roll yeah	-1
+🤙	1	call me hand signe appel telephonique doigts shaka hang loose main telephone	-1
+👆	1	backhand index pointing up main pointant vers haut finger hand point doigt montrer	-1
+🖕	1	middle finger doigt honneur hand main majeur	-1
+☝️	1	index pointing up pointant vers haut finger hand point this doigt pointe main moi	-1
+🫵	1	index pointing at viewer pointant vers utilisateur finger hand poke you pointer toi	-1
+👎	1	thumbs down pouce vers bas bad dislike good hand no nope thumb main mauvais non nul baisse	-1
+🫹	1	leftwards thumb sign pouce vers gauche grip left neutral point that this neutre poing stop ca	-1
+🫺	1	rightwards thumb sign pouce vers droite grip neutral point right that this neutre poing stop ca	-1
+✊	1	raised fist poing leve clenched hand punch solidarity main pierre serre solidarite	-1
+👊	1	oncoming fist poing face absolutely agree boom bro bruh bump clenched correct hand knuckle pound punch rock ttyl absolument battre boum coup accord main mon pote serrer	-1
+🤛	1	left facing fist poing gauche leftwards fistbump main	-1
+🤜	1	right facing fist poing droite rightwards main	-1
+🫶	1	heart hands mains qui forment coeur love you amour	-1
+👐	1	open hands mains ouvertes hand hug jazz swerve main ecartees ouvert	-1
+✍️	1	writing hand main qui ecrit write ecrire	-1
+💅	1	nail polish vernis ongles bored care cosmetics done makeup manicure whatever cosmetiques manucure maquillage peu importe ennuyer	-1
+🤳	1	selfie camera phone appareil photo telephone	-1
+🦾	1	mechanical arm bras mecanique accessibility prosthetic accessibilite robot handicap prothese	-1
+🦿	1	mechanical leg jambe mecanique accessibility prosthetic accessibilite handicap artificielle robot prothese	-1
+🦵	1	leg jambe bent foot kick knee limb coup pied cuisse genou flechi genoux membre	-1
+🦶	1	foot pied ankle feet kick stomp cheville coup pas lourd	-1
+👂	1	ear oreille body ears hear hearing listen listening sound corps entendre ouie son ecouter	-1
+🦻	1	ear hearing aid oreille appareillee accessibility hard accessibilite handicap malentendant prothese auditive sonotone sourd surdite	-1
+👃	1	nose nez body noses nosey odor smell smells corps narines odeur sentir	-1
+🧠	1	brain cerveau intelligent smart intelligente	-1
+🫀	1	anatomical heart coeur beat cardiology heartbeat organ pulse real red anatomie battement battements cardiologie organe pouls pulsation	-1
+🫁	1	lungs poumons breath breathe exhalation inhalation lung organ respiration anatomie expiration inspiration organe respirer souffle	-1
+🦷	1	tooth dent dentist pearly teeth white carie dentiste email diamant	-1
+🦴	1	bone os bones dog skeleton wishbone chien halloween squelette	-1
+👁️	1	eye oeil body one corps	-1
+👅	1	tongue langue body lick slurp corps lecher	-1
+👄	1	mouth bouche beauty body kiss kissing lips lipstick baiser beaute bise bisou corps embrasser levres rouge	-1
+🫦	1	biting lip levres qui se mordent anxious bite fear flirt flirting kiss lipstick nervous sexy uncomfortable worried worry anxieux inquiet levre mordue mal aise nerveux	-1
+👶	1	baby bebe babies children goo infant newborn pregnant young enceinte enfant nouveau ne petit emoticone	-1
+🧒	1	child enfant bright eyed grandchild kid young younger genre neutre jeune non	-1
+👦	1	boy garcon bright eyed child grandson kid son young younger enfant jeune personne emoticone	-1
+👧	1	girl fille virgo bright eyed child daughter granddaughter kid young younger zodiac couettes enfant grands yeux jeune nattes personne petite tresses vierge visage zodiaque emoticone	-1
+🧑	1	person adulte adult genre neutre non	-1
+👱	1	person blond hair personne blonde haired human cheveux garcon homme humain tete visage	-1
+👨	1	man homme adult bro ami garcon personne petit pote	-1
+🧔	1	person beard personne barbue bearded whiskers barbe barbu	-1
+🧔‍♂️	1	man beard homme barbu bearded whiskers barbe	-1
+🧔‍♀️	1	woman beard femme barbue bearded whiskers barbe	-1
+👨‍🦰	1	man red hair homme cheveux roux adult bro ami garcon personne petit pote	-1
+👨‍🦱	1	man curly hair homme cheveux boucles adult bro ami garcon personne petit pote	-1
+👨‍🦳	1	man white hair homme cheveux blancs adult bro ami garcon personne petit pote	-1
+👨‍🦲	1	man bald homme chauve adult bro ami garcon personne petit pote	-1
+👩	1	woman femme adult lady blonde coupe cheveux personne	-1
+👩‍🦰	1	woman red hair femme cheveux roux adult lady blonde coupe personne	-1
+🧑‍🦰	1	person red hair adulte cheveux roux adult genre neutre non	-1
+👩‍🦱	1	woman curly hair femme cheveux boucles adult lady blonde coupe personne	-1
+🧑‍🦱	1	person curly hair adulte cheveux boucles adult genre neutre non	-1
+👩‍🦳	1	woman white hair femme cheveux blancs adult lady blonde coupe personne	-1
+🧑‍🦳	1	person white hair adulte cheveux blancs adult genre neutre non	-1
+👩‍🦲	1	woman bald femme chauve adult lady blonde coupe cheveux personne	-1
+🧑‍🦲	1	person bald adulte chauve adult genre neutre non	-1
+👱‍♀️	1	woman blond hair femme blonde haired cheveux personne	-1
+👱‍♂️	1	man blond hair homme haired cheveux	-1
+🧓	1	older person personne agee adult elderly grandparent old wise adulte genre neutre non age	-1
+👴	1	old man homme age adult bald elderly gramps grandfather grandpa wise chauve grand pere papi personne agee sage vieux monsieur emoticone	-1
+👵	1	old woman femme agee adult elderly grandma grandmother granny lady wise blonde dame grand mere mamie personne sage emoticone	-1
+🙍	1	person frowning personne froncant sourcils annoyed disappointed disgruntled disturbed frown frustrated gesture irritated upset contrariee decue embetee femme froncer geste genee mecontente pas contente triste	-1
+🙍‍♂️	1	man frowning homme froncant sourcils annoyed disappointed disgruntled disturbed frown frustrated gesture irritated upset froncement geste mecontent renfrogne	-1
+🙍‍♀️	1	woman frowning femme froncant sourcils annoyed disappointed disgruntled disturbed frown frustrated gesture irritated upset froncement geste	-1
+🙎	1	person pouting personne qui boude disappointed downtrodden frown grimace scowl sulk upset whine bouder decue expression faire tete femme froncer sourcils fachee geste inquiete moue enervee	-1
+🙎‍♂️	1	man pouting homme qui boude disappointed downtrodden frown grimace scowl sulk upset whine bouder faire moue geste	-1
+🙎‍♀️	1	woman pouting femme qui boude disappointed downtrodden frown grimace scowl sulk upset whine geste	-1
+🙅	1	person gesturing no personne faisant geste interdiction forbidden gesture hand not prohibit aucune chance bloquer femme impossible interdit main niet non pas possible stop	-1
+🙅‍♂️	1	man gesturing no homme faisant geste interdiction forbidden gesture hand not prohibit interdit main non	-1
+🙅‍♀️	1	woman gesturing no femme faisant geste interdiction forbidden gesture hand not prohibit interdit main	-1
+🙆	1	person gesturing ok personne faisant geste acceptation exercise gesture hand omg danser accord exercice femme grandir lever bras main	-1
+🙆‍♂️	1	man gesturing ok homme faisant geste acceptation exercise gesture hand omg accord main	-1
+🙆‍♀️	1	woman gesturing ok femme faisant geste acceptation exercise gesture hand omg accord main	-1
+💁	1	person tipping hand personne paume vers haut fetch flick flip gossip sarcasm sarcastic sassy seriously whatever aide diva femme information insouciante main peu importe potins pretentieuse sarcastique sophistique	-1
+💁‍♂️	1	man tipping hand homme paume vers haut fetch flick flip gossip sarcasm sarcastic sassy seriously whatever aide apporter diva informations insolent main peu importe potins sarcastique	-1
+💁‍♀️	1	woman tipping hand femme paume vers haut fetch flick flip gossip sarcasm sarcastic sassy seriously whatever	-1
+🙋‍♂️	1	man raising hand homme qui leve main gesture here know me pick question raise geste je sais levee moi personne repondre	-1
+🙋‍♀️	1	woman raising hand femme qui leve main gesture here know me pick question raise geste levee	-1
+🧏	1	deaf person personne sourde accessibility ear gesture hear accessibilite entendre malentendant oreille sourd surdite	-1
+🧏‍♂️	1	deaf man homme sourd accessibility ear gesture hear accessibilite entendre malentendant oreille	-1
+🧏‍♀️	1	deaf woman femme sourde accessibility ear gesture hear accessibilite entendre malentendant oreille sourd	-1
+🙇	1	person bowing personne qui incline apology ask beg bow favor forgive gesture meditate meditation pity regret sorry ok confus desole excuses geste gronder ai compris pardon inclinee	-1
+🙇‍♂️	1	man bowing homme qui incline apology ask beg bow favor forgive gesture meditate meditation pity regret sorry desole geste	-1
+🙇‍♀️	1	woman bowing femme qui incline apology ask beg bow favor forgive gesture meditate meditation pity regret sorry desolee excuses se prosterne geste inclinee mediter	-1
+🤦‍♂️	1	man facepalming homme paume visage again bewilder disbelief exasperation facepalm no not oh omg shock smh encore incroyable incredulite main non oubli personne	-1
+🤦‍♀️	1	woman facepalming femme paume visage again bewilder disbelief exasperation facepalm no not oh omg shock smh encore incroyable incredulite crois pas main non oubli personne	-1
+🤷‍♂️	1	man shrugging homme qui hausse epaules doubt dunno guess idk ignorance indifference knows maybe shrug whatever who aucune idee doute haussement pas moi personne rien vu sais	-1
+🤷‍♀️	1	woman shrugging femme qui hausse epaules doubt dunno guess idk ignorance indifference knows maybe shrug whatever who aucune idee doute haussement je sais pas moi personne rien vu	-1
+🧑‍⚕️	1	health worker professionnel sante tous genres doctor healthcare nurse therapist docteur infirmier medecin therapeute	-1
+👨‍⚕️	1	man health worker professionnel sante doctor healthcare nurse therapist docteur homme profession medicale infirmier medecin metier	-1
+👩‍⚕️	1	woman health worker professionnelle sante doctor healthcare nurse therapist docteur docteure femme profession medicale infirmiere medecin metier	-1
+🧑‍🎓	1	student etudiant tous genres graduate diplome etudiante	-1
+👨‍🎓	1	man student etudiant graduate diplome homme	-1
+👩‍🎓	1	woman student etudiante graduate diplomee femme	-1
+🧑‍🏫	1	teacher personnel enseignant instructor lecturer professor enseignante formateur formatrice professeur	-1
+👨‍🏫	1	man teacher enseignant instructor lecturer professor homme instituteur instructeur metier professeur	-1
+👩‍🏫	1	woman teacher enseignante instructor lecturer professor femme institutrice instructrice professeure	-1
+🧑‍⚖️	1	judge juge justice law scales balance	-1
+👨‍⚖️	1	man judge juge homme justice law scales balance metier	-1
+👩‍⚖️	1	woman judge juge femme justice law scales balance metier	-1
+🧑‍🌾	1	farmer fermier tous genres gardener rancher fermiere jardinier jardiniere	-1
+👨‍🌾	1	man farmer fermier gardener rancher agriculteur homme jardinier metier	-1
+👩‍🌾	1	woman farmer fermiere gardener rancher agricultrice femme jardiniere metier	-1
+🧑‍🍳	1	cook cuisinier tous genres chef cuisiniere	-1
+👨‍🍳	1	man cook cuisinier chef homme metier	-1
+👩‍🍳	1	woman cook cuisiniere chef femme metier	-1
+🧑‍🔧	1	mechanic mecanicien tous genres electrician plumber tradesperson artisan mecanicienne plombier electricien electricienne	-1
+👨‍🔧	1	man mechanic mecanicien electrician plumber tradesperson homme mecanique metier ouvrier plombier electricien	-1
+👩‍🔧	1	woman mechanic mecanicienne electrician plumber tradesperson femme mecanique metier ouvriere plombier electricienne	-1
+🧑‍🏭	1	factory worker ouvrier tous genres assembly industrial assemblage industrie ouvriere usine	-1
+👨‍🏭	1	man factory worker ouvrier assembly industrial assemblage homme industrie montage metier usine	-1
+👩‍🏭	1	woman factory worker ouvriere assembly industrial assemblage femme industrie montage metier usine	-1
+🧑‍💼	1	office worker employe bureau tous genres architect business manager white collar affaires architecte employee	-1
+👨‍💼	1	man office worker employe bureau architect business manager white collar affaires architecte cadre directeur homme metier	-1
+👩‍💼	1	woman office worker employee bureau architect business manager white collar affaires architecte cadre directrice femme metier	-1
+🧑‍🔬	1	scientist scientifique biologist chemist engineer mathematician physicist chimiste	-1
+👨‍🔬	1	man scientist scientifique homme biologist chemist engineer mathematician physicist biologiste chimiste ingenieur mathematicien metier physicien	-1
+👩‍🔬	1	woman scientist scientifique femme biologist chemist engineer mathematician physicist biologiste chimiste ingenieure mathematicienne metier physicienne	-1
+🧑‍💻	1	technologist informaticien tous genres coder computer developer inventor software developpeur developpeuse informaticienne logiciels technologie	-1
+👨‍💻	1	man technologist informaticien coder computer developer inventor software codeur developpeur homme inventeur logiciels metier technologie	-1
+👩‍💻	1	woman technologist informaticienne coder computer developer inventor software codeuse developpeuse femme inventrice logiciels metier technologie	-1
+🧑‍🎤	1	singer chanteur tous genres actor entertainer rock rockstar star artiste chanteuse	-1
+👨‍🎤	1	man singer chanteur actor entertainer rock rockstar star acteur artiste homme metier rockeur	-1
+👩‍🎤	1	woman singer chanteuse actor entertainer rock rockstar star actrice artiste femme metier rockeuse	-1
+🧑‍🎨	1	artist artiste palette	-1
+👨‍🎨	1	man artist artiste homme palette metier peintre	-1
+👩‍🎨	1	woman artist artiste femme palette metier peintre	-1
+🧑‍✈️	1	pilot pilote plane avion	-1
+👨‍✈️	1	man pilot pilote homme plane avion metier	-1
+👩‍✈️	1	woman pilot pilote femme plane avion metier	-1
+🧑‍🚀	1	astronaut astronaute rocket space fusee	-1
+👨‍🚀	1	man astronaut astronaute homme rocket space casque cosmonaute espace fusee metier spationaute	-1
+👩‍🚀	1	woman astronaut astronaute femme rocket space casque cosmonaute espace fusee metier spationaute	-1
+🧑‍🚒	1	firefighter pompier fire firetruck camion pompiers	-1
+👨‍🚒	1	man firefighter pompier homme fire firetruck camion pompiers casque metier	-1
+👩‍🚒	1	woman firefighter pompier femme fire firetruck camion pompiers casque metier	-1
+👮	1	police officer officier apprehend arrest citation cop law over pulled undercover autorite flic homme loi metier personne policier tenue uniforme	-1
+👮‍♂️	1	man police officer policier apprehend arrest citation cop law over pulled undercover flic homme officier	-1
+👮‍♀️	1	woman police officer policiere apprehend arrest citation cop law over pulled undercover autorite femme flic loi metier officier personne tenue uniforme	-1
+🕵️	1	detective sleuth spy enqueteur espion homme	-1
+🕵️‍♂️	1	man detective homme sleuth spy enqueteur espion	-1
+🕵️‍♀️	1	woman detective femme sleuth spy enqueteuse enquetrice espionne	-1
+💂	1	guard garde buckingham helmet london palace londres casque homme	-1
+💂‍♂️	1	man guard garde homme buckingham helmet london palace	-1
+💂‍♀️	1	woman guard garde femme buckingham helmet london palace londres casque metier	-1
+🥷	1	ninja assassin fight fighter hidden person secret skills sly soldier stealth war combat furtif guerrier masque personne sabre soldat	-1
+👷	1	construction worker personnel batiment build fix hardhat hat man person rebuild remodel repair work btp casque chantier homme metier ouvrier personne reparer	-1
+👷‍♂️	1	man construction worker ouvrier batiment build fix hardhat hat rebuild remodel repair work homme	-1
+👷‍♀️	1	woman construction worker ouvriere batiment build fix hardhat hat man rebuild remodel repair work casque chantier femme metier ouvrier	-1
+🫅	1	person crown personne couronne monarch noble regal royal royalty monarque royaute	-1
+🤴	1	prince crown fairy fairytale fantasy king royal royalty tale couronne royaute	-1
+👸	1	princess princesse crown fairy fairytale fantasy queen royal royalty tale conte fees couronne fantastique personne reine	-1
+👳	1	person wearing turban personne homme oriental visage	-1
+👳‍♂️	1	man wearing turban homme	-1
+👳‍♀️	1	woman wearing turban femme	-1
+👲	1	person skullcap homme casquette chinoise chinese cap gua guapi hat mao pi chapeau	-1
+🧕	1	woman headscarf femme foulard bandana head hijab kerchief mantilla tichel voile	-1
+🤵	1	person tuxedo personne smoking formal wedding homme marie mariee elegant	-1
+🤵‍♂️	1	man tuxedo homme smoking formal groom wedding	-1
+🤵‍♀️	1	woman tuxedo femme smoking formal wedding	-1
+👰	1	person veil personne mariee voile wedding mariage	-1
+👰‍♂️	1	man veil homme voile wedding	-1
+👰‍♀️	1	woman veil femme voile bride wedding	-1
+🤰	1	pregnant woman femme enceinte	-1
+🫃	1	pregnant man homme enceint belly bloated full overeat enceinte grossesse personne trop mange ventre	-1
+🫄	1	pregnant person personne enceinte belly bloated full overeat stuffed grossesse trop mange ventre	-1
+🤱	1	breast feeding allaitement baby mom mother nursing woman bebe maman nourrice nourrir sein soins	-1
+👩‍🍼	1	woman feeding baby femme allaitant bebe feed mom mother nanny newborn nursing allaitement biberon maman mere nounou nouveau ne personne	-1
+👨‍🍼	1	man feeding baby homme allaitant bebe dad father feed nanny newborn nursing allaitement biberon nouveau ne papa personne pere	-1
+🧑‍🍼	1	person feeding baby personne allaitant bebe feed nanny newborn nursing parent allaitement biberon homme maman mere nounou nouveau ne papa pere	-1
+👼	1	baby angel bebe ange church face fairy fairytale fantasy tale ailes aureole fantastique visage eglise emoticone	-1
+🎅	1	santa claus pere noel christmas celebration fairy fantasy father holiday merry tale xmas bonnet fetes magie tradition	-1
+🤶	1	mrs claus mere noel christmas celebration fairy fantasy holiday merry mother santa tale xmas bonnet fetes	-1
+🧑‍🎄	1	mx claus santa christmas celebration fairy fantasy holiday merry tale xmas noel papa pere saint nicolas joyeux personne	-1
+🦸	1	superhero super heros good hero superpower bien cape force heroine personnage sauver monde pouvoir superheros superman vengeur voler	-1
+🦸‍♂️	1	man superhero super heros homme good hero superpower bien pouvoir	-1
+🦸‍♀️	1	woman superhero super heroine good hero superpower bien femme heros pouvoir	-1
+🦹	1	supervillain super vilain bad criminal evil superpower villain cape criminel diabolique deguisement mal mauvais mechant personnage pouvoir	-1
+🦹‍♂️	1	man supervillain super vilain homme bad criminal evil superpower villain criminel mal mechant pouvoir	-1
+🦹‍♀️	1	woman supervillain super vilain femme bad criminal evil superpower villain criminelle mal mechante pouvoir	-1
+🧙	1	mage fantasy magic play sorcerer sorceress sorcery spell summon witch wizard chapeau enchantement ensorceleur envoutement jeu role magicien personnage sorcier sorciere sortilege	-1
+🧙‍♂️	1	man mage homme fantasy magic play sorcerer sorceress sorcery spell summon witch wizard magicien sorcier	-1
+🧙‍♀️	1	woman mage femme fantasy magic play sorcerer sorceress sorcery spell summon witch wizard ensorceleuse sorciere	-1
+🧚	1	fairy personnage feerique fairytale fantasy myth person pixie tale wings fee clochette oberon puck titania ailes deguisement feerie magie voler	-1
+🧚‍♂️	1	man fairy feetaud oberon puck fairytale fantasy myth person pixie tale wings	-1
+🧚‍♀️	1	woman fairy fee titania fairytale fantasy myth person pixie tale wings	-1
+🧛	1	vampire dracula blood fangs halloween scary supernatural teeth undead canines cape conte dents deguisement mort vivant personnage sang	-1
+🧛‍♂️	1	man vampire homme blood fangs halloween scary supernatural teeth undead dracula mort vivant	-1
+🧛‍♀️	1	woman vampire femme blood fangs halloween scary supernatural teeth undead morte vivante	-1
+🧜	1	merperson creature aquatique fairytale folklore ocean sea siren trident ariel mer personnage petite sirene queue poisson triton	-1
+🧜‍♂️	1	merman triton neptune poseidon creature fairytale folklore ocean sea siren trident	-1
+🧜‍♀️	1	mermaid sirene creature fairytale folklore merwoman ocean sea siren trident	-1
+🧝	1	elf elfe elves enchantment fantasy folklore magic magical myth conte seigneur anneaux legolas magique oreilles personnage	-1
+🧝‍♂️	1	man elf elfe homme elves enchantment fantasy folklore magic magical myth magique	-1
+🧝‍♀️	1	woman elf elfe femme elves enchantment fantasy folklore magic magical myth magique	-1
+🧞	1	genie djinn fantasy jinn lamp myth rub wishes aladin homme lampe magique magie personnage souhait voeu	-1
+🧞‍♂️	1	man genie homme djinn fantasy jinn lamp myth rub wishes	-1
+🧞‍♀️	1	woman genie femme djinn fantasy jinn lamp myth rub wishes	-1
+🧟	1	zombie apocalypse dead halloween horror scary undead walking effrayant flippant horreur mort vivant personnage peur	-1
+🧟‍♂️	1	man zombie homme apocalypse dead halloween horror scary undead walking mort vivant	-1
+🧟‍♀️	1	woman zombie femme apocalypse dead halloween horror scary undead walking morte vivante	-1
+🧌	1	troll fairy fantasy monster tale trolling conte fees legende monstre mythe troller	-1
+🫈	1	hairy creature velue bigfoot cryptid forest giant sasquatch woodwose yeti cryptide foret geant homme sauvage poilu	-1
+💆	1	person getting massage personne qui se fait masser face headache relax relaxing salon soothe spa tension therapy treatment detente femme fermer yeux relaxation repos therapie tete visage zen	-1
+💆‍♂️	1	man getting massage homme qui se fait masser face headache relax relaxing salon soothe spa tension therapy treatment apaiser visage mal tete migraine relaxation	-1
+💆‍♀️	1	woman getting massage femme qui se fait masser face headache relax relaxing salon soothe spa tension therapy treatment visage	-1
+💇	1	person getting haircut personne qui se fait couper cheveux barber beauty chop cosmetology cut groom hair parlor shears style barbier beaute ciseaux coiffure coupe femme salon	-1
+💇‍♂️	1	man getting haircut homme qui se fait couper cheveux barber beauty chop cosmetology cut groom hair parlor person shears style coiffeur coiffure coupe chez salon	-1
+💇‍♀️	1	woman getting haircut femme qui se fait couper cheveux barber beauty chop cosmetology cut groom hair parlor person shears style coiffure	-1
+🚶	1	person walking personne qui marche amble gait hike man pace pedestrian stride stroll walk balade route flaner homme marcher nonchalant pieton promenade se balader	-1
+🚶‍♂️	1	man walking homme qui marche amble gait hike pace pedestrian stride stroll walk pieton	-1
+🚶‍♀️	1	woman walking femme qui marche amble gait hike man pace pedestrian stride stroll walk marcher pietonne randonneuse	-1
+🚶‍➡️	1	person walking facing right personne qui marche vers droite amble gait hike man pace pedestrian stride stroll walk balade route flaner homme marcher nonchalant pieton promenade se balader	-1
+🚶‍♀️‍➡️	1	woman walking facing right femme qui marche vers droite amble gait hike man pace pedestrian stride stroll walk marcher pietonne randonneuse	-1
+🚶‍♂️‍➡️	1	man walking facing right homme qui marche vers droite amble gait hike pace pedestrian stride stroll walk pieton	-1
+🧍	1	person standing personne debout stand	-1
+🧍‍♂️	1	man standing homme debout stand	-1
+🧍‍♀️	1	woman standing femme debout stand	-1
+🧎	1	person kneeling personne genoux kneel knees priere religion	-1
+🧎‍♂️	1	man kneeling homme genoux kneel knees	-1
+🧎‍♀️	1	woman kneeling femme genoux kneel knees	-1
+🧎‍➡️	1	person kneeling facing right personne genoux vers droite kneel knees priere religion	-1
+🧎‍♀️‍➡️	1	woman kneeling facing right femme genoux vers droite kneel knees	-1
+🧎‍♂️‍➡️	1	man kneeling facing right homme genoux vers droite kneel knees	-1
+🧑‍🦯	1	person white cane personne canne blanche accessibility blind probing accessibilite aveugle	-1
+🧑‍🦯‍➡️	1	person white cane facing right personne canne blanche vers droite accessibility blind probing accessibilite aveugle	-1
+👨‍🦯	1	man white cane homme canne blanche accessibility blind probing accessibilite aveugle deficient visuel handicap malvoyant	-1
+👨‍🦯‍➡️	1	man white cane facing right homme canne blanche vers droite accessibility blind probing accessibilite aveugle deficient visuel handicap malvoyant	-1
+👩‍🦯	1	woman white cane femme canne blanche accessibility blind probing accessibilite aveugle deficiente visuelle handicap malvoyante	-1
+👩‍🦯‍➡️	1	woman white cane facing right femme canne blanche vers droite accessibility blind probing accessibilite aveugle deficiente visuelle handicap malvoyante	-1
+🧑‍🦼	1	person motorized wheelchair personne fauteuil motorise accessibility accessibilite roulant	-1
+🧑‍🦼‍➡️	1	person motorized wheelchair facing right personne fauteuil motorise vers droite accessibility accessibilite roulant	-1
+👨‍🦼	1	man motorized wheelchair homme fauteuil motorise accessibility accessibilite roulant handicap	-1
+👨‍🦼‍➡️	1	man motorized wheelchair facing right homme fauteuil motorise vers droite accessibility accessibilite roulant handicap	-1
+👩‍🦼	1	woman motorized wheelchair femme fauteuil motorise accessibility accessibilite roulant handicap	-1
+👩‍🦼‍➡️	1	woman motorized wheelchair facing right femme fauteuil motorise vers droite accessibility accessibilite roulant handicap	-1
+🧑‍🦽	1	person manual wheelchair personne fauteuil roulant manuel accessibility accessibilite	-1
+🧑‍🦽‍➡️	1	person manual wheelchair facing right personne fauteuil roulant manuel vers droite accessibility accessibilite	-1
+👨‍🦽	1	man manual wheelchair homme fauteuil roulant manuel accessibility accessibilite handicap	-1
+👨‍🦽‍➡️	1	man manual wheelchair facing right homme fauteuil roulant manuel vers droite accessibility accessibilite handicap	-1
+👩‍🦽	1	woman manual wheelchair femme fauteuil roulant manuel accessibility accessibilite handicap	-1
+👩‍🦽‍➡️	1	woman manual wheelchair facing right femme fauteuil roulant manuel vers droite accessibility accessibilite handicap	-1
+🏃	1	person running personne qui court fast hurry marathon move quick race racing run rush speed arriver coureur courir course pied homme jogging marathonien presse rapide sportif vite	-1
+🏃‍♂️	1	man running homme qui court fast hurry marathon move quick race racing run rush speed course pied jogging	-1
+🏃‍♀️	1	woman running femme qui court fast hurry marathon move quick race racing run rush speed course pied joggeuse jogging se depecher vite vitesse	-1
+🏃‍➡️	1	person running facing right personne qui court vers droite fast hurry marathon move quick race racing run rush speed arriver coureur courir course pied homme jogging marathonien presse rapide sportif vite	-1
+🏃‍♀️‍➡️	1	woman running facing right femme qui court vers droite fast hurry marathon move quick race racing run rush speed course pied joggeuse jogging se depecher vite vitesse	-1
+🏃‍♂️‍➡️	1	man running facing right homme qui court vers droite fast hurry marathon move quick race racing run rush speed course pied jogging	-1
+🧑‍🩰	1	ballet dancer danseuse ballerine danse classique	-1
+💃	1	woman dancing danseuse dance dancer elegant festive flair flamenco groove let salsa tango danse femme qui fete rythme sortir danser	-1
+🕺	1	man dancing danseur dance dancer elegant festive flair flamenco groove let salsa tango danse femme fete homme qui rythme	-1
+🕴️	1	person suit levitating homme affaires levitation business costume	-1
+👯	1	people bunny ears personnes oreilles lapin bestie bff counterpart dancer double ear identical pair party partying soulmate twin twinsies amies danseuse deguisement femme femmes fille filles fete jumelles synchro	-1
+👯‍♂️	1	men bunny ears hommes oreilles lapin bestie bff counterpart dancer double ear identical pair party partying people soulmate twin twinsies amis danseur faire fete homme	-1
+👯‍♀️	1	women bunny ears femmes oreilles lapin bestie bff counterpart dancer double ear identical pair party partying people soulmate twin twinsies danseuse femme fete	-1
+🧖	1	person steamy room personne hammam day luxurious pamper relax sauna spa steam steambath unwind bien etre chaud detente dans relaxation vapeur	-1
+🧖‍♂️	1	man steamy room homme hammam day luxurious pamper relax sauna spa steam steambath unwind	-1
+🧖‍♀️	1	woman steamy room femme hammam day luxurious pamper relax sauna spa steam steambath unwind	-1
+🧗	1	person climbing personne qui grimpe climb climber mountain rock scale up alpiniste escalader grimper grimpeur montagne escalade sport	-1
+🧗‍♂️	1	man climbing homme qui grimpe climb climber mountain rock scale up alpiniste grimpeur	-1
+🧗‍♀️	1	woman climbing femme qui grimpe climb climber mountain rock scale up alpiniste grimpeuse	-1
+🤺	1	person fencing escrimeur fencer sword escrime escrimeuse personne sport epee	-1
+🏇	1	horse racing course hippique jockey racehorse riding sport cheval chevaux	-1
+⛷️	1	skier skieur ski snow neige sport	-1
+🏂	1	snowboarder snowboardeur ski snow snowboard sport homme neige	-1
+🏌️	1	person golfing joueur golf ball birdie caddy driving green pga putt range tee balle golfeur homme personne pitch sport	-1
+🏌️‍♂️	1	man golfing golfeur ball birdie caddy driving golf green pga putt range tee homme	-1
+🏌️‍♀️	1	woman golfing golfeuse ball birdie caddy driving golf green pga putt range tee femme practice sport	-1
+🏄	1	person surfing personne faisant surf beach ocean sport surfer swell waves glisse homme mer plage planche vagues	-1
+🏄‍♂️	1	man surfing surfeur beach ocean sport surf surfer swell waves homme	-1
+🏄‍♀️	1	woman surfing surfeuse beach ocean person sport surf surfer swell waves femme mer plage vagues	-1
+🚣	1	person rowing boat personne ramant dans barque canoe cruise fishing lake oar paddle raft river row rowboat bateau lac naviguer peche ramer rameur riviere sport	-1
+🚣‍♂️	1	man rowing boat rameur dans barque canoe cruise fishing lake oar paddle raft river row rowboat bateau homme	-1
+🚣‍♀️	1	woman rowing boat rameuse dans barque canoe cruise fishing lake oar paddle raft river row rowboat bateau femme lac navigation plaisance peche ramer riviere sport	-1
+🏊	1	person swimming personne nageant freestyle sport swim swimmer triathlon crawl eau exercice homme nage nageur natation piscine	-1
+🏊‍♂️	1	man swimming nageur freestyle sport swim swimmer triathlon homme nage	-1
+🏊‍♀️	1	woman swimming nageuse freestyle man sport swim swimmer triathlon femme nage natation	-1
+⛹️	1	person bouncing ball personne ballon athletic basketball championship dribble net player throw athletique basket basketteur joueur match rebond sport	-1
+⛹️‍♂️	1	man bouncing ball homme ballon athletic basketball championship dribble net player throw	-1
+⛹️‍♀️	1	woman bouncing ball femme ballon athletic basketball championship dribble net player throw basket basketteuse sport	-1
+🏋️	1	person lifting weights halterophile barbell bodybuilder deadlift lifter powerlifting weight weightlifter workout bodybuilding entrainement force halterophilie homme lever poids muscles personne sport	-1
+🏋️‍♂️	1	man lifting weights homme halterophile barbell bodybuilder deadlift lifter powerlifting weight weightlifter workout	-1
+🏋️‍♀️	1	woman lifting weights femme halterophile barbell bodybuilder deadlift lifter powerlifting weight weightlifter workout entrainement exercice sport	-1
+🚴	1	person biking cycliste bicycle bicyclist bike cycle cyclist riding sport course guidon homme personne pedaler rouler tour france velo	-1
+🚴‍♂️	1	man biking cycliste homme bicycle bicyclist bike cycle cyclist riding sport cyclisme velo	-1
+🚴‍♀️	1	woman biking cycliste femme bicycle bicyclist bike cycle cyclist riding sport cyclisme velo	-1
+🚵	1	person mountain biking personne vtt bicycle bicyclist bike cycle cyclist riding sport coureur cyclisme grimper homme montagne tour france velo	-1
+🚵‍♂️	1	man mountain biking homme vtt bicycle bicyclist bike cycle cyclist riding sport cycliste velo	-1
+🚵‍♀️	1	woman mountain biking femme vtt bicycle bicyclist bike cycle cyclist riding sport vttiste cycliste montagne velo	-1
+🤸	1	person cartwheeling personne faisant roue active cartwheel excited flip gymnastics happy somersault agilite athlete faire femme gymnaste gymnastique sport	-1
+🤸‍♂️	1	man cartwheeling homme faisant roue active cartwheel excited flip gymnastics happy somersault acrobatie content faire garcon gymnastique personne souple sport	-1
+🤸‍♀️	1	woman cartwheeling femme faisant roue active cartwheel excited flip gymnastics happy somersault acrobatie exercice faire gymnaste gymnastique personne sport	-1
+🤼	1	people wrestling personnes faisant lutte combat duel grapple ring tournament wrestle bataille lutteur lutteurs sport	-1
+🤼‍♂️	1	men wrestling lutteurs combat duel grapple ring tournament wrestle athletes bataille force hommes lutte personne personnes sport	-1
+🤼‍♀️	1	women wrestling lutteuses combat duel grapple ring tournament wrestle bataille femmes lutte lutteuse personne personnes sport	-1
+🤽	1	person playing water polo personne jouant sport swimming waterpolo ballon homme qui joue piscine	-1
+🤽‍♂️	1	man playing water polo joueur sport swimming waterpolo ballon eau homme jeu match personne piscine	-1
+🤽‍♀️	1	woman playing water polo joueuse sport swimming waterpolo ballon femme nager personne piscine	-1
+🤾	1	person playing handball personne jouant athletics ball catch chuck hurl lob pitch sport throw toss athlete ballon handballeur lancer	-1
+🤾‍♂️	1	man playing handball handballeur athletics ball catch chuck hurl lob pitch sport throw toss homme	-1
+🤾‍♀️	1	woman playing handball handballeuse athletics ball catch chuck hurl lob pitch sport throw toss athlete attaquante ballon femme personne tir	-1
+🤹	1	person juggling personne qui jongle act balance balancing handle juggle manage multitask skill artiste cirque gerer jongler jongleur multitache	-1
+🤹‍♂️	1	man juggling jongleur act balance balancing handle juggle manage multitask skill acrobatie artiste balles cirque homme jonglage multitache personne	-1
+🤹‍♀️	1	woman juggling jongleuse act balance balancing handle juggle manage multitask skill femme jonglage multitache	-1
+🧘	1	person lotus position personne dans posture cross legged legs meditation peace relax serenity yoga yogi zen detendu femme assise relaxation tailleur	-1
+🧘‍♂️	1	man lotus position homme dans posture cross legged legs meditation peace relax serenity yoga yogi zen	-1
+🧘‍♀️	1	woman lotus position femme dans posture cross legged legs meditation peace relax serenity yoga yogi zen	-1
+🛀	1	person taking bath personne prenant bain bathtub tub baignoire qui prend	-1
+🛌	1	person bed personne lit bedtime good goodnight hotel nap night sleep tired zzz auberge bonne nuit coucher dodo dormir fatigue sieste	-1
+🧑‍🤝‍🧑	1	people holding hands deux personnes se tenant main bae bestie bff couple dating flirt friends hand hold twins homosexuel gay personne poignee tenir	-1
+👭	1	women holding hands deux femmes se tenant main bae bestie bff couple dating flirt friends girls hand hold sisters twins lgbt lgbtq lgbtqia amies amitie amoureuses donnant filles gay homosexuelles jumelles lesbiennes dans meilleures petite amie rendez vous soeurs	-1
+👫	1	woman man holding hands femme homme se tenant main bae bestie bff couple dating flirt friends hand hold twins amis amoureux donnant dans petit ami petite amie rendez vous	-1
+👬	1	men holding hands deux hommes se tenant main bae bestie bff boys brothers couple dating flirt friends hand hold twins gemeaux lgbt amis amitie amoureux donnant fils freres gay homosexuels jumeaux dans meilleurs petit ami rendez vous zodiaque	-1
+💏	1	kiss bisou anniversary babe bae couple date dating heart love mwah person romance together xoxo amour anniversaire baiser femme homme	-1
+👩‍❤️‍💋‍👨	1	kiss woman man bisou femme homme anniversary babe bae couple date dating heart love mwah person romance together xoxo amour anniversaire baiser	-1
+👨‍❤️‍💋‍👨	1	kiss man bisou homme anniversary babe bae couple date dating heart love mwah person romance together xoxo amour anniversaire baiser femme	-1
+👩‍❤️‍💋‍👩	1	kiss woman bisou femme anniversary babe bae couple date dating heart love mwah person romance together xoxo amour anniversaire baiser homme	-1
+💑	1	couple heart coeur anniversary babe bae dating kiss love person relationship romance together you amour anniversaire femme homme rendez vous	-1
+👩‍❤️‍👨	1	couple heart woman man coeur femme homme anniversary babe bae dating kiss love person relationship romance together you amour anniversaire rendez vous	-1
+👨‍❤️‍👨	1	couple heart man coeur homme anniversary babe bae dating kiss love person relationship romance together you amour anniversaire femme rendez vous	-1
+👩‍❤️‍👩	1	couple heart woman coeur femme anniversary babe bae dating kiss love person relationship romance together you amour anniversaire homme rendez vous	-1
+👨‍👩‍👦	1	family man woman boy famille homme femme garcon child enfant pere mere fils	-1
+👨‍👩‍👧	1	family man woman girl famille homme femme fille child enfant pere mere fils garcon	-1
+👨‍👩‍👧‍👦	1	family man woman girl boy famille homme femme fille garcon child enfant pere mere fils	-1
+👨‍👩‍👦‍👦	1	family man woman boy famille homme femme garcon child enfant pere mere fils	-1
+👨‍👩‍👧‍👧	1	family man woman girl famille homme femme fille child enfant pere mere fils garcon	-1
+👨‍👨‍👦	1	family man boy famille homme garcon child enfant pere mere fils femme	-1
+👨‍👨‍👧	1	family man girl famille homme fille child enfant pere mere fils femme garcon	-1
+👨‍👨‍👧‍👦	1	family man girl boy famille homme fille garcon child enfant pere mere fils femme	-1
+👨‍👨‍👦‍👦	1	family man boy famille homme garcon child enfant pere mere fils femme	-1
+👨‍👨‍👧‍👧	1	family man girl famille homme fille child enfant pere mere fils femme garcon	-1
+👩‍👩‍👦	1	family woman boy famille femme garcon child enfant pere mere fils homme	-1
+👩‍👩‍👧	1	family woman girl famille femme fille child enfant pere mere fils garcon homme	-1
+👩‍👩‍👧‍👦	1	family woman girl boy famille femme fille garcon child enfant pere mere fils homme	-1
+👩‍👩‍👦‍👦	1	family woman boy famille femme garcon child enfant pere mere fils homme	-1
+👩‍👩‍👧‍👧	1	family woman girl famille femme fille child enfant pere mere fils garcon homme	-1
+👨‍👦	1	family man boy famille homme garcon child enfant pere mere fils femme	-1
+👨‍👦‍👦	1	family man boy famille homme garcon child enfant pere mere fils femme	-1
+👨‍👧	1	family man girl famille homme fille child enfant pere mere fils femme garcon	-1
+👨‍👧‍👦	1	family man girl boy famille homme fille garcon child enfant pere mere fils femme	-1
+👨‍👧‍👧	1	family man girl famille homme fille child enfant pere mere fils femme garcon	-1
+👩‍👦	1	family woman boy famille femme garcon child enfant pere mere fils homme	-1
+👩‍👦‍👦	1	family woman boy famille femme garcon child enfant pere mere fils homme	-1
+👩‍👧	1	family woman girl famille femme fille child enfant pere mere fils garcon homme	-1
+👩‍👧‍👦	1	family woman girl boy famille femme fille garcon child enfant pere mere fils homme	-1
+👩‍👧‍👧	1	family woman girl famille femme fille child enfant pere mere fils garcon homme	-1
+🗣️	1	speaking head tete qui parle face silhouette speak parler	-1
+👤	1	bust silhouette buste mysterious shadow mystere ombre	-1
+👥	1	busts silhouette silhouettes bustes bff bust everyone friend friends people amis gens meilleur ami meilleure amie meilleures amies meilleurs personnes tout monde	-1
+🫂	1	people hugging etreinte comfort embrace farewell friendship goodbye hello hug love thanks accolade amitie revoir bonjour calin embrassades gratitude merci personne	-1
+👪	1	family famille child enfant pere mere fils femme garcon homme	-1
+🧑‍🧑‍🧒	1	family adult child famille adulte enfant	-1
+🧑‍🧑‍🧒‍🧒	1	family adult child famille adulte enfant	-1
+🧑‍🧒	1	family adult child famille adulte enfant monoparentale	-1
+🧑‍🧒‍🧒	1	family adult child famille adulte enfant monoparentale	-1
+👣	1	footprints traces pas barefoot clothing footprint omw print walk empreintes pied pieds nus	-1
+🫆	1	fingerprint empreinte digitale clue crime detective forensics identity mystery print safety trace dermatoglyphe donnees biometriques identite securite	-1
+🐵	3	monkey face tete singe animal banana georges petit curieux sourire visage	-1
+🐒	3	monkey singe animal banana primate	-1
+🦍	3	gorilla gorille animal primate	-1
+🦧	3	orangutan orang outan animal ape monkey primate singe	-1
+🐶	3	dog face tete chien adorbs animal pet puppies puppy domestique chiot visage	-1
+🐕	3	dog chien animal animals dogs pet aboyer domestique	-1
+🦮	3	guide dog chien accessibility animal blind accessibilite aveugle malvoyant non voyant	-1
+🐕‍🦺	3	service dog chien assistance accessibility animal accessibilite aide guide handicap	-1
+🐩	3	poodle caniche animal dog fluffy chien	-1
+🐺	3	wolf loup animal face louve tete	-1
+🦊	3	fox renard animal face nature tete visage	-1
+🦝	3	raccoon raton laveur animal curious sly curieux sournois	-1
+🐱	3	cat face tete chat animal kitten kitty pet chaton miaou minou	-1
+🐈	3	cat chat animal animals cats kitten pet domestique chaton miaou miauler	-1
+🐈‍⬛	3	black cat chat noir animal feline halloween meow unlucky chaton felin malchanceux matou miaou superstition	-1
+🦁	3	lion tete leo alpha animal face mane order rawr roar safari strong zodiac astrologie criniere fort horoscope roi rugissement savane visage zodiaque	-1
+🐯	3	tiger face tete tigre animal big cat predator felin predateur visage	-1
+🐅	3	tiger tigre animal big cat predator zoo felin predateur tigresse	-1
+🐆	3	leopard animal big cat predator zoo felin predateur	-1
+🐴	3	horse face tete cheval animal dressage equine farm horses ferme jument equitation	-1
+🫎	3	moose elan alces animal antlers elk mammal bois cervide mammifere orignal ramure	-1
+🫏	3	donkey ane animal ass burro hinny mammal mule stubborn bourricot mammifere tetu	-1
+🐎	3	horse cheval animal equestrian farm racehorse racing course hippique hippodrome tierce	-1
+🦄	3	unicorn licorne face animal licrone tete	-1
+🦓	3	zebra zebre animal stripe noir blanc rayure rayures zebrure	-1
+🦌	3	deer cerf animal bois	-1
+🦬	3	bison animal buffalo herd wisent buffle cornes herbivore nature troupeau	-1
+🐮	3	cow face tete vache animal farm milk moo lait meuh visage	-1
+🐂	3	ox boeuf taurus animal animals bull farm zodiac astrologie ferme horoscope taureau zodiaque	-1
+🐃	3	water buffalo buffle animal zoo corne	-1
+🐄	3	cow vache animal animals farm milk moo ferme lait meuh	-1
+🐷	3	pig face tete cochon animal bacon farm pork ferme porc visage	-1
+🐖	3	pig cochon animal bacon farm pork sow ferme gros jambon porc truie	-1
+🐗	3	boar sanglier animal pig game thrones	-1
+🐽	3	pig nose groin animal face farm smell snout cochon ferme flair museau porc sentir tete	-1
+🐏	3	ram belier aries animal horns male sheep zodiac zoo astrologie corne ferme horoscope mouton zodiaque	-1
+🐑	3	ewe mouton 7awli hawli 3id animal baa farm female fluffy lamb sheep wool brebis beler doux ferme laine lait	-1
+🐐	3	goat chevre capricorn animal farm milk zodiac capricorne astrologie ferme fromage horoscope lait zodiaque	-1
+🐪	3	camel dromadaire animal desert dromedary hump one bosse	-1
+🐫	3	two hump camel chameau animal bactrian desert bosse deux bosses	-1
+🦙	3	llama lama alpaca animal guanaco vicuna wool alpaga laine perou vigogne	-1
+🦒	3	giraffe girafe animal spots cou taches	-1
+🐘	3	elephant animal pachyderme trompe	-1
+🦣	3	mammoth mammouth animal extinction large tusk wooly defenses grand geant laineux	-1
+🦏	3	rhinoceros animal corne	-1
+🦛	3	hippopotamus hippopotame animal hippo	-1
+🐭	3	mouse face tete souris animal visage	-1
+🐁	3	mouse souris animal animals	-1
+🐀	3	rat animal	-1
+🐹	3	hamster animal face pet domestique tete visage	-1
+🐰	3	rabbit face tete lapin animal bunny pet domestique dents	-1
+🐇	3	rabbit lapin animal bunny pet domestique	-1
+🐿️	3	chipmunk ecureuil animal squirrel noisettes	-1
+🦫	3	beaver castor animal dam teeth barrage dents rongeur	-1
+🦔	3	hedgehog herisson animal spiny piquant porc epic epines epineux	-1
+🦇	3	bat chauve souris animal vampire	-1
+🐻	3	bear ours animal face grizzly growl honey miel nounours brun teddy tete visage	-1
+🐻‍❄️	3	polar bear ours polaire animal arctic white arctique blanc	-1
+🐨	3	koala animal australia bear down face marsupial under australie	-1
+🐼	3	panda animal bamboo face tete visage	-1
+🦥	3	sloth paresseux lazy slow animal ai endormi lent	-1
+🦦	3	otter loutre animal fishing playful joueur mignon pecheur	-1
+🦨	3	skunk mouffette animal stink odeur puer putois	-1
+🦘	3	kangaroo kangourou animal joey jump marsupial austalie kangoo marsupiaux saut	-1
+🦡	3	badger blaireau animal honey pester ratel	-1
+🐾	3	paw prints empreintes animaux feet paws print pattes	-1
+🦃	3	turkey dindon bird gobble thanksgiving action graces animal dinde oiseau volaille	-1
+🐔	3	chicken poule animal bird ornithology coq ferme oiseau poulet volaille	-1
+🐓	3	rooster coq animal bird ornithology oiseau volaille	-1
+🐣	3	hatching chick poussin qui eclot animal baby bird egg bebe naissance naitre nouveau ne oiseau eclosion oeuf	-1
+🐤	3	baby chick poussin animal bird ornithology oiseau tete	-1
+🐥	3	front facing baby chick poussin face animal bird newborn ornithology bebe nouveau ne oiseau	-1
+🐦	3	bird oiseau animal ornithology ornithologie	-1
+🐧	3	penguin pingouin animal antarctica bird ornithology antarctique banquise manchot oiseau	-1
+🕊️	3	dove colombe bird fly ornithology peace animal oiseau paix rameau voler	-1
+🦅	3	eagle aigle animal bird ornithology oiseau rapace	-1
+🦆	3	duck canard animal bird ornithology coin oiseau	-1
+🦢	3	swan cygne animal bird cygnet duckling ornithology ugly jeune oiseau vilain petit canard	-1
+🦉	3	owl chouette animal bird ornithology wise hibou oiseau sage	-1
+🦤	3	dodo animal bird extinction large ornithology dronte maurice espece eteinte grand oiseau	-1
+🪶	3	feather plume bird flight light plumage leger oiseau voler ecrire ecrivain	-1
+🦩	3	flamingo flamant animal bird flamboyant ornithology tropical oiseau rose	-1
+🦚	3	peacock paon animal bird colorful ornithology ostentatious peahen pretty proud bel oiseau colore fier fiere paonne pretentieux	-1
+🦜	3	parrot perroquet animal bird ornithology pirate talk oiseau parle repete	-1
+🪽	3	wing aile angelic ascend aviation bird fly flying heavenly mythology soar angelique celeste mythologie oiseau envoler elever voler	-1
+🐦‍⬛	3	black bird oiseau noir animal beak caw corvid crow ornithology raven rook bec corbeau corneille corvide croasser merle	-1
+🪿	3	goose oie animal bird duck flock fowl gaggle gander geese honk ornithology silly bete cacarder canard jars oiseau troupeau volaille volee	-1
+🐦‍🔥	3	phoenix phenix ascend ascension emerge fantasy firebird glory immortal rebirth reincarnation reinvent renewal revival revive rise transform ailes cendres feu gloire immortel mythologie oiseau renaissance renaitre revivre transformation	-1
+🐸	3	frog grenouille animal face crapaud tete	-1
+🐊	3	crocodile animal zoo alligator caiman reptile	-1
+🐢	3	turtle tortue animal terrapin tortoise carapace lentement reptile	-1
+🦎	3	lizard lezard animal reptile	-1
+🐍	3	snake serpent ophiuchus animal bearer zodiac reptile sonnette venin	-1
+🐲	3	dragon face tete animal fairy fairytale tale mythe tradition	-1
+🐉	3	dragon animal fairy fairytale knights tale chine game thrones chinois mythe tradition	-1
+🦕	3	sauropod sauropode brachiosaurus brontosaurus dinosaur diplodocus animal brachiosaure brontosaure dinosaure	-1
+🦖	3	rex tyrannosaurus dinosaur animal dinosaure tyrannosaure	-1
+🐳	3	spouting whale baleine soufflant son event animal beach face ocean mer plage souffle	-1
+🐋	3	whale baleine animal beach ocean mer plage	-1
+🐬	3	dolphin dauphin animal beach flipper ocean mer plage	-1
+🫍	3	orca orque marine ocean whale baleine marin	-1
+🦭	3	seal phoque animal lion ocean sea mer otarie	-1
+🐟	3	fish poisson pisces animal dinner fishes fishing zodiac poissons alimentation astrologie horoscope manger nourriture repas zodiaque	-1
+🐠	3	tropical fish poisson animal fishes	-1
+🐡	3	blowfish poisson lune animal fish	-1
+🦈	3	shark requin animal fish dents mer poisson	-1
+🐙	3	octopus pieuvre animal creature ocean mer mollusque poulpe	-1
+🐚	3	spiral shell coquille spirale animal beach conch sea conque coquillage mer plage	-1
+🪸	3	coral corail change climate ocean reef sea rechauffement climatique recif	-1
+🪼	3	jellyfish meduse animal aquarium burn invertebrate jelly life marine ocean ouch plankton sea sting stinger tentacles aie brulure gelatineux invertebre marin mer mou piqure plancton tentacules vie	-1
+🦀	3	crab crabe cancer zodiac animal astrologie horoscope mer pinces plage zodiaque	-1
+🦞	3	lobster homard animal bisque claws seafood fruit mer fruits pinces	-1
+🦐	3	shrimp crevette food shellfish small aliment crustace fruits mer nourriture	-1
+🦑	3	squid calamar animal food mollusk aliment encornet mollusque nourriture	-1
+🦪	3	oyster huitre diving pearl coquillage coquille mollusque perle	-1
+🐌	3	snail escargot animal garden nature slug jardin lentement	-1
+🦋	3	butterfly papillon insect pretty animal insecte mignon printemps	-1
+🫌	3	monarch butterfly monarque caterpillar change fragile hope insect metamorphosis migration transformation chenille insecte metamorphose papillon	-1
+🐛	3	bug chenille animal garden insect insecte jardin	-1
+🐜	3	ant fourmi animal garden insect insecte jardin	-1
+🐝	3	honeybee abeille animal bee bumblebee honey insect nature spring bourdon guepe insecte miel printemps	-1
+🪲	3	beetle scarabee animal bug insect insecte	-1
+🐞	3	lady beetle coccinelle animal garden insect ladybird ladybug nature bete insecte jardin	-1
+🦗	3	cricket criquet orthoptera animal bug grasshopper insect insecte sauterelle	-1
+🪳	3	cockroach cafard animal insect pest roach blatte coquerelle insecte nuisible	-1
+🕷️	3	spider araignee animal insect insecte	-1
+🕸️	3	spider web toile araignee	-1
+🦂	3	scorpion scorpio scorpius zodiac animal astrologie desert horoscope zodiaque	-1
+🦟	3	mosquito moustique bite disease fever insect malaria pest virus fievre infection insecte maladie piqure	-1
+🪰	3	fly mouche animal disease insect maggot pest rotting asticot insecte maladie nuisible pourrissement puanteur putrefaction tse	-1
+🪱	3	worm lombric animal annelid earthworm parasite annelide insecte ver terre	-1
+🦠	3	microbe amoeba bacteria science virus amibe bacterie biologie microorganisme phagocytose pseudopode	-1
+💮	3	white flower fleur blanche	-1
+🪷	3	lotus buddhism hinduism beauty calm flower peace purity serenity beaute bouddhisme calme fleur hindouisme purete serenite	-1
+🏵️	3	rosette plant plante	-1
+🥀	3	wilted flower fleur fanee dying mort rose	-1
+🌺	3	hibiscus flower plant fleur plante	-1
+🌻	3	sunflower tournesol flower outdoors plant sun champs fleur plante soleil	-1
+🌼	3	blossom bourgeon buttercup dandelion flower plant bouton or dent lion fleur pissenlit plante printemps	-1
+🪻	3	hyacinth jacinthe bloom bluebonnet flower indigo lavender lilac lupine plant purple shrub snapdragon spring violet fleur fleurir lavande lilas lupin mauve muflier plante printemps	-1
+🌱	3	seedling jeune pousse plant sapling sprout young germe plante plantule pousser printemps semis	-1
+🪴	3	potted plant plante pot decor grow house nurturing decoration ennuyeux faire pousser interieur nature prendre soin	-1
+🌲	3	evergreen tree conifere christmas forest pine arbre feuilles persistantes foret pin plante sapin noel	-1
+🌳	3	deciduous tree arbre feuilles caduques forest green habitat shedding feuillu foret nature plante	-1
+🌴	3	palm tree palmier beach plant tropical arbre cocotier plage plante tropiques	-1
+🌵	3	cactus desert drought nature plant piquant plante secheresse epines	-1
+🌾	3	sheaf rice plant riz ear grain grains plante	-1
+🌿	3	herb feuille leaf plant arbre feuilles plante	-1
+☘️	3	shamrock trefle irish plant irlande plante	-1
+🍀	3	four leaf clover trefle quatre feuilles irish lucky plant irlande chance plante porte bonheur	-1
+🍁	3	maple leaf feuille erable falling automne morte tomber	-1
+🍂	3	fallen leaf feuille morte autumn fall falling automne feuilles mortes tomber	-1
+🍃	3	leaf fluttering wind feuille virevoltante blow flutter bourrasque souffle tourbillon feuilles vent virevolter	-1
+🪹	3	empty nest nid vide branch home nesting branches faire son maison	-1
+🪺	3	nest eggs nid oeufs bird branch egg nesting branches faire son oiseau	-1
+🍄	3	mushroom champignon fungus toadstool mario veneneux plante	-1
+🪾	3	leafless tree arbre sans feuille bare barren branches dead drought trunk winter wood aride hiver secheresse	-1
+🍇	4	grapes raisin dionysus fruit grape nourriture	-1
+🍈	4	melon cantaloupe fruit	-1
+🍉	4	watermelon pasteque fruit	-1
+🍊	4	tangerine mandarine citrus fruit nectarine orange vitamin agrume clementine nourriture vitamine	-1
+🍋	4	lemon citron citrus fruit sour acide agrume nourriture zeste	-1
+🍋‍🟩	4	lime citron vert acidity citrus cocktail fruit garnish key margarita mojito refreshing salsa sour tangy tequila tropical zest acide agrume zeste	-1
+🍌	4	banana banane fruit potassium nourriture	-1
+🍍	4	pineapple ananas colada fruit pina tropical nourriture	-1
+🥭	4	mango mangue food fruit tropical nourriture tropique	-1
+🍎	4	red apple pomme rouge diet food fruit health ripe nourriture	-1
+🍏	4	green apple pomme verte fruit nourriture	-1
+🍐	4	pear poire fruit nourriture	-1
+🍑	4	peach peche fruit nourriture	-1
+🍒	4	cherries cerises berries cherry fruit red cerise nourriture	-1
+🍓	4	strawberry fraise berry fruit nourriture	-1
+🫐	4	blueberries myrtilles berries berry bilberry blue blueberry food fruit airelles baies bleu bleuets nourriture violet	-1
+🥝	4	kiwi fruit food nourriture	-1
+🍅	4	tomato tomate food fruit vegetable legume nourriture plante	-1
+🫒	4	olive food aliment aperitif apero nourriture olivier rameau	-1
+🥥	4	coconut noix coco colada palm pina fruit nourriture palmier	-1
+🥑	4	avocado avocat food fruit nourriture	-1
+🍆	4	eggplant aubergine vegetable legume nourriture	-1
+🥔	4	potato pomme terre food vegetable legume nourriture patate puree	-1
+🥕	4	carrot carotte food vegetable legume nourriture	-1
+🌽	4	ear corn epi mais crops farm maize maze ferme nourriture	-1
+🌶️	4	hot pepper piment rouge nourriture piquant	-1
+🫑	4	bell pepper poivron capsicum food vegetable legume piment rouge vert	-1
+🥒	4	cucumber concombre food pickle vegetable cornichon legume nourriture	-1
+🫝	4	pickle cornichon brine condiment cucumber ferment gherkin relish trouble saumure vinaigre	-1
+🥬	4	leafy green legume feuilles vertes bok burgers cabbage choy kale lettuce salad chou chinois frise pomme laitue salade	-1
+🥦	4	broccoli brocoli cabbage wild chou sauvage legume	-1
+🧄	4	garlic ail flavoring aromate assaisonnement condiment legume vampire	-1
+🧅	4	onion oignon flavoring assaisonnement condiment legume ognon	-1
+🥜	4	peanuts cacahuetes food nut peanut vegetable arachide cacahuete noisette nourriture	-1
+🫘	4	beans haricots food kidney legume small haricot rouge legumineuse nourriture petit rognon	-1
+🌰	4	chestnut chataigne almond plant marron nourriture plante	-1
+🫚	4	ginger root racine gingembre beer health herb natural spice biere naturel sante epice	-1
+🫛	4	pea pod cosse petits pois beans beanstalk edamame legume soybean vegetable veggie feve haricot legumineuse soja	-1
+🍄‍🟫	4	brown mushroom champignon marron food fungi fungus nature pizza portobello shiitake shroom spore sprout toppings truffle vegetable vegetarian veggie automne brun cepe fongus nourriture	-1
+🫜	4	root vegetable legume racine beet food garden radish salad turnip vegetarian betterave jardin navet	-1
+🍞	4	bread pain khobz 5obz carbs food grain loaf restaurant toast wheat miche nourriture mie	-1
+🥐	4	croissant bread breakfast crescent food french roll nourriture pain petit dejeuner viennoiserie	-1
+🥖	4	baguette bread food french nourriture pain	-1
+🫓	4	flatbread galette arepa bread food gordita lavash naan pita nourriture pain plat	-1
+🥨	4	pretzel bretzel convoluted twisted nourriture torsade	-1
+🥯	4	bagel bakery bread breakfast schmear boulangerie petit dejeuner sandwich	-1
+🥞	4	pancakes breakfast crepe food hotcake pancake gouter nourriture petit dejeuner	-1
+🧇	4	waffle gaufre breakfast indecisive iron brunch gourmandise gouter moule petit dejeuner patisserie	-1
+🧀	4	cheese wedge part fromage nourriture	-1
+🍖	4	meat bone viande os nourriture	-1
+🍗	4	poultry leg cuisse poulet bone chicken drumstick hungry turkey dinde nourriture os volaille	-1
+🥩	4	cut meat morceau viande chop lambchop porkchop red steak cotelette porc agneau nourriture rouge	-1
+🥓	4	bacon lard breakfast food meat nourriture porc viande	-1
+🍔	4	hamburger burger eat fast food hungry cheeseburger nourriture	-1
+🍟	4	french fries frites fast food potatoes	-1
+🍕	4	pizza cheese food hungry pepperoni slice fromage nourriture part tranche	-1
+🌭	4	hot dog frankfurter hotdog sausage nourriture saucisse francfort	-1
+🥪	4	sandwich bread nourriture pain mie pique nique	-1
+🌮	4	taco mexican mexicain nourriture	-1
+🌯	4	burrito mexican wrap kebab mexicain	-1
+🫔	4	tamale tamal food mexican pamonha wrapped mexicain nourriture papillote	-1
+🥙	4	stuffed flatbread kebab falafel food gyro nourriture pain pita	-1
+🧆	4	falafel falafels chickpea meatball boulette boulettes pois chiches seitan soja viande	-1
+🥚	4	egg oeuf breakfast food nourriture	-1
+🍳	4	cooking oeuf plat breakfast easy egg fry frying over pan restaurant side sunny up cuisine friture nourriture petit dejeuner poele frire se faire cuire	-1
+🥘	4	shallow pan food plat mitonne casserole paella espagne poele riz	-1
+🍲	4	pot food marmite soup stew nourriture ragout	-1
+🫕	4	fondue cheese chocolate food melted pot ski suisse bourguignonne chocolat fromage plat poelon savoyarde	-1
+🥣	4	bowl spoon bol cuillere breakfast cereal congee oatmeal porridge cereales dejeuner petit soupe	-1
+🥗	4	green salad salade verte food nourriture	-1
+🍿	4	popcorn pop corn movie cinema nourriture	-1
+🧈	4	butter beurre dairy gras produit laitier	-1
+🧂	4	salt sel condiment flavor mad salty shaker taste upset saliere sale saveur	-1
+🥫	4	canned food aliments conserve can boite nourriture	-1
+🍱	4	bento box boite dejeuner food nourriture	-1
+🍘	4	rice cracker galette riz food nourriture	-1
+🍙	4	rice ball boulette riz japanese food japonais nourriture onigiri plat	-1
+🍚	4	cooked rice bol riz food nourriture	-1
+🍛	4	curry rice riz food nourriture	-1
+🍜	4	steaming bowl bol fumant chopsticks food noodle pho ramen soup nouilles nourriture vapeur	-1
+🍝	4	spaghetti food meatballs pasta restaurant italien nourriture pates sauce bolognaise	-1
+🍠	4	roasted sweet potato patate douce food nourriture four	-1
+🍢	4	oden brochette poisson food kebab restaurant seafood skewer stick fruits mer nourriture	-1
+🍣	4	sushi food japonais nourriture poisson riz	-1
+🍤	4	fried shrimp beignet crevette prawn tempura	-1
+🍥	4	fish cake swirl croquette poisson food pastry restaurant gateau narutomaki nourriture surimi	-1
+🥮	4	moon cake gateau lune autumn festival yuebing automne	-1
+🍡	4	dango brochette bonbons japanese dessert skewer stick sweet japonais nourriture	-1
+🥟	4	dumpling boulette pate empanada gyoza jiaozi pierogi potsticker ravioli	-1
+🥠	4	fortune cookie biscuit chinois prophecy nourriture prophetie	-1
+🥡	4	takeout box boite emporter chopsticks delivery food oyster pail baguettes carton chinois nourriture	-1
+🍦	4	soft ice cream glace italienne dessert food icecream restaurant serve sweet cornet nourriture sucre	-1
+🍧	4	shaved ice granite dessert restaurant sweet coupe glace creme glacee nourriture sucre	-1
+🍨	4	ice cream glace dessert food restaurant sweet coupe creme glacee nourriture sucre	-1
+🍩	4	doughnut breakfast dessert donut food sweet gouter nourriture sucrerie sucre	-1
+🍪	4	cookie chip chocolate dessert sweet biscuit gouter gateau nourriture pepites chocolat sucre	-1
+🍰	4	shortcake gateau sable cake dessert pastry slice sweet gouter nourriture patisserie sucre	-1
+🧁	4	cupcake bakery dessert sprinkles sugar sweet treat muffin patisserie sucre sucrerie	-1
+🥧	4	pie tarte apple filling fruit meat pastry pumpkin slice decoration garniture gateau nourriture pate patisserie fruits tourte	-1
+🍫	4	chocolate bar barre chocolatee candy dessert halloween sweet tooth chocolat gouter nourriture sucre	-1
+🍬	4	candy bonbon cavities dessert halloween restaurant sweet tooth wrapper gouter nourriture sucrerie sucre	-1
+🍭	4	lollipop sucette candy dessert food restaurant sweet gouter nourriture sucrerie sucre	-1
+🍮	4	custard creme renversee dessert pudding sweet flan nourriture sucre	-1
+🍯	4	honey pot miel barrel bear food honeypot jar sweet nourriture ours sucre	-1
+🍼	4	baby bottle biberon babies birth born drink infant milk newborn boisson bebe lait naissance nouveau ne tetine	-1
+🥛	4	glass milk verre lait drink boisson	-1
+🫖	4	teapot theiere brew drink food pot tea boisson chaude infusion	-1
+🍶	4	sake bar beverage bottle cup drink restaurant boisson bouteille verre	-1
+🍾	4	bottle popping cork bouteille champagne bar drink alcool boisson bouchon felicitations fete pop	-1
+🍷	4	wine glass verre vin alcohol bar beverage booze club drink drinking drinks restaurant alcool boisson	-1
+🍸	4	cocktail glass alcohol bar booze club drink drinking drinks mad martini men alcool boisson verre pied	-1
+🍹	4	tropical drink cocktail alcohol bar booze club drinking drinks drunk mai party tai tropics alcool boite fete tequila sunrise verre	-1
+🍺	4	beer mug chope alcohol ale bar booze drink drinking drinks octoberfest oktoberfest pint stein summer alcool biere boisson picoler pinte sante	-1
+🍻	4	clinking beer mugs chopes biere alcohol bar booze bottoms cheers clink drinking drinks alcool boisson sante tchin trinquer	-1
+🥂	4	clinking glasses trinquer celebrate clink drink glass alcool champagne celebrer feter sante tchin verre verres	-1
+🥃	4	tumbler glass verre liquor scotch shot whiskey whisky alcool liqueur	-1
+🫗	4	pouring liquid verser liquide accident drink empty glass oops spill water boisson eau oups renverser verre vider	-1
+🥤	4	cup straw gobelet paille drink juice malt soda soft water boisson eau jus fruit fruits verre	-1
+🧋	4	bubble tea perles boba food milk pearl boisson bulle lait paille perle bulles froid zenzou	-1
+🧃	4	beverage box briquette jus juice straw sweet boisson carton fruits paille	-1
+🧉	4	mate drink boisson	-1
+🧊	4	ice glacon cold cube iceberg froid glace	-1
+🥢	4	chopsticks baguettes hashi jeotgarak kuaizi	-1
+🍽️	4	fork knife plate fourchette couteau assiette cooking dinner eat couverts cuisine restaurant table	-1
+🍴	4	fork knife fourchette couteau breakfast breaky cooking cutlery delicious dinner eat feed food hungry lunch restaurant yum yummy couverts faim manger nourriture repas	-1
+🥄	4	spoon cuillere eat tableware couvert manger	-1
+🔪	4	kitchen knife couteau cuisine chef cooking hocho tool weapon arme outil	-1
+🫙	4	jar bocal condiment container empty nothing sauce store condiments conserver pot rien recipient vide	-1
+🏺	4	amphora amphore aquarius cooking drink jug tool weapon zodiac grece verseau astrologie cuisine grec horoscope vase zodiaque	-1
+🌍	5	globe showing europe africa tourne afrique earth world terre espace presentant monde planete	-1
+🌎	5	globe showing americas tourne ameriques earth world amerique terre espace presentant monde planete	-1
+🌏	5	globe showing asia australia tourne asie australie earth world terre espace presentant monde planete	-1
+🌐	5	globe meridians meridiens earth internet web world worldwide terrestre monde net toile	-1
+🗺️	5	world map carte monde planisphere voyage	-1
+🗾	5	map japan carte japon voyage	-1
+🧭	5	compass boussole direction magnetic navigation orienteering compas magnetique orientation	-1
+🏔️	5	snow capped mountain montagne enneigee cold froid neige sommet voyage	-1
+⛰️	5	mountain montagne nature sommet voyage	-1
+🛘	5	landslide eboulement avalanche danger disaster earthquake mountain mudslide rocks catastrophe coulee boue glissement terrain montagne rochers tremblement terre	-1
+🌋	5	volcano volcan eruption mountain nature lave	-1
+🗻	5	mount fuji mont mountain nature montagne sommet voyage	-1
+🏕️	5	camping nature tente sapin voyage	-1
+🏖️	5	beach umbrella plage parasol voyage	-1
+🏜️	5	desert voyage	-1
+🏝️	5	desert island ile deserte cocotier palmier voyage	-1
+🏞️	5	national park parc nature voyage	-1
+🏟️	5	stadium stade	-1
+🏛️	5	classical building monument classique colonnes voyage	-1
+🏗️	5	building construction batiment crane chantier grue	-1
+🧱	5	brick brique bricks clay mortar wall argile briques mortier mur voie	-1
+🪨	5	rock rocher boulder heavy solid stone tough caillou dur lourd pierre roc roche solide	-1
+🪵	5	wood bois log lumber timber arbre buche bucheron rondins tronc	-1
+🛖	5	hut hutte home house roundhouse shelter yurt abri case maison maisonnette yourte	-1
+🏘️	5	houses maisons house batiment batiments maison pavillons	-1
+🏚️	5	derelict house maison abandonnee home	-1
+🏠	5	house maison dar ddar building country heart home ranch settle simple suburban suburbia where batiment foyer pavillon residentiel	-1
+🏡	5	house garden maison jardin building country heart home ranch settle simple suburban suburbia where foyer pavillon residentiel	-1
+🏢	5	office building immeuble bureaux city cubical job ville	-1
+🏣	5	japanese post office bureau poste japonais building japon batiment japonaise voyage	-1
+🏤	5	post office bureau poste european building batiment europeen	-1
+🏥	5	hospital hopital building doctor medicine batiment docteur medecin urgences	-1
+🏦	5	bank banque building batiment	-1
+🏨	5	hotel building batiment voyage	-1
+🏩	5	love hotel building amour batiment coeur voyage	-1
+🏪	5	convenience store superette building hours 24h batiment magasin supermarche epicerie	-1
+🏫	5	school ecole building batiment	-1
+🏬	5	department store grand magasin building batiment centre commercial	-1
+🏭	5	factory usine building batiment	-1
+🏯	5	japanese castle chateau japonais building batiment voyage	-1
+🏰	5	castle chateau european building batiment europeen voyage	-1
+💒	5	wedding mariage chapel hitched nuptials romance amour chapelle coeur eglise	-1
+🗼	5	tokyo tower tour japon voyage	-1
+🗽	5	statue liberty liberte new ny nyc york voyage	-1
+⛪	5	church eglise christian bless chapel cross religion batiment chapelle chretien croix voyage	-1
+🕌	5	mosque mosquee muslim islam masjid religion musulman musulmane voyage	-1
+🛕	5	hindu temple hindou bouddhisme pagode religion stupa bouddhiste	-1
+🕍	5	synagogue jew jewish judaism religion temple judaisme juif juive voyage	-1
+⛩️	5	shinto shrine sanctuaire religion voyage	-1
+🕋	5	kaaba muslim hajj islam religion umrah musulman musulmane voyage	-1
+⛲	5	fountain fontaine eau	-1
+⛺	5	tent tente camping nature voyage	-1
+🌁	5	foggy brume fog brouillard voyage	-1
+🌃	5	night stars nuit etoilee star ville voyage etoiles	-1
+🏙️	5	cityscape ville city batiment voyage	-1
+🌄	5	sunrise over mountains soleil levant derriere montagnes morning sun lever matin nature voyage	-1
+🌅	5	sunrise soleil levant morning nature sun lever matin voyage	-1
+🌆	5	cityscape at dusk ville crepuscule building city evening landscape sun sunset coucher soleil immeubles soir tombee nuit voyage	-1
+🌇	5	sunset coucher soleil building dusk sun ville crepuscule soir tombee nuit voyage	-1
+🌉	5	bridge at night pont nuit	-1
+♨️	5	hot springs sources chaudes hotsprings steaming chaud source vapeur	-1
+🎠	5	carousel horse cheval manege entertainment	-1
+🛝	5	playground slide toboggan amusement park play playing sliding theme aire jeu glissade jouer	-1
+🎡	5	ferris wheel grande roue amusement park theme attractions parc	-1
+🎢	5	roller coaster montagnes russes amusement park theme attractions parc	-1
+💈	5	barber pole enseigne barbier cut fresh haircut shave coiffeur coiffure salon	-1
+🎪	5	circus tent chapiteau cirque	-1
+🚂	5	locomotive caboose engine railway steam train trains travel chemin fer machine vapeur moyen transport rail tchou voyage	-1
+🚃	5	railway car wagon electric train tram travel trolleybus chemin fer moyen transport rail tramway voiture voyage	-1
+🚄	5	high speed train tgv railway shinkansen chemin fer moyen transport rail rapide grande vitesse voyage	-1
+🚅	5	bullet train grande vitesse high speed nose railway shinkansen travel tgv chemin fer moyen transport rail rapide voyage	-1
+🚆	5	train arrived choo railway arrivee chemin fer moyen transport rail voyage	-1
+🚇	5	metro subway travel moyen transport	-1
+🚈	5	light rail metro leger arrived monorail railway rer moyen transport	-1
+🚉	5	station gare railway train rer chemin fer moyen transport rail	-1
+🚊	5	tram tramway trolleybus rer moyen transport trolley	-1
+🚝	5	monorail vehicle moyen transport vehicule	-1
+🚞	5	mountain railway train montagne car trip chemin fer moyen transport rail voyage wagon	-1
+🚋	5	tram car wagon tramway bus trolley trolleybus moyen transport voiture voyage	-1
+🚌	5	bus school vehicle moyen transport vehicule ecole	-1
+🚍	5	oncoming bus face cars qui arrive car moyen transport	-1
+🚎	5	trolleybus bus tram trolley moyen transport tramway	-1
+🚐	5	minibus bus drive van vehicle moyen transport navette vehicule	-1
+🚑	5	ambulance emergency vehicle urgences vehicule	-1
+🚒	5	fire engine camion pompier truck pin pon	-1
+🚓	5	police car voiture cops patrol flic patrouille vehicule	-1
+🚔	5	oncoming police car voiture face qui arrive vehicule	-1
+🚕	5	taxi cab cabbie car drive vehicle yellow moyen transport jaune uber vehicule	-1
+🚖	5	oncoming taxi face cab cabbie cars drove hail yellow joe new york jaune uber voiture	-1
+🚗	5	automobile voiture tomobil tonobil car driving vehicle conduire moyen transport voyage vehicule	-1
+🚘	5	oncoming automobile voiture face car cars drove vehicle conduire moyen transport qui arrive voyage vehicule	-1
+🚙	5	sport utility vehicle vehicule utilitaire car drive recreational sportutility automobile conduire loisirs moyen transport voiture voyage	-1
+🛻	5	pickup truck pick up automobile car flatbed transportation auto camion benne camionnette plateau poids lourd transports vehicule	-1
+🚚	5	delivery truck camion livraison car drive vehicle camionnette moyen transport vehicule	-1
+🚛	5	articulated lorry semi remorque car drive move truck vehicle camion moyen transport poids lourd vehicule	-1
+🚜	5	tractor tracteur vehicle moyen transport vehicule	-1
+🏎️	5	racing car voiture course zoom automobile formule	-1
+🏍️	5	motorcycle moto racing course	-1
+🛵	5	motor scooter	-1
+🦽	5	manual wheelchair fauteuil roulant manuel accessibility accessibilite handicap	-1
+🦼	5	motorized wheelchair fauteuil motorise accessibility accessibilite roulant handicap	-1
+🛺	5	auto rickshaw tuk taxi thai tricycle	-1
+🚲	5	bicycle velo bike class cycle cycling cyclist gang ride spin spinning bicyclette cyclisme moyen transport voyage	-1
+🛴	5	kick scooter trottinette	-1
+🛹	5	skateboard planche roulettes board skate skater wheels glisse longboard	-1
+🛼	5	roller skate patin roulettes blades skates sport derby roulette	-1
+🚏	5	bus stop arret busstop	-1
+🛣️	5	motorway autoroute highway road route voyage	-1
+🛤️	5	railway track voie ferree train chemin fer rail voyage	-1
+🛢️	5	oil drum baril petrole	-1
+⛽	5	fuel pump pompe essence diesel fuelpump gas gasoline station gazole	-1
+🛞	5	wheel roue car circle tire turn vehicle cercle pneu tourner voiture vehicule	-1
+🚨	5	police car light gyrophare alarm alert beacon emergency revolving siren alarme alerte lumiere sirene urgences voiture	-1
+🚥	5	horizontal traffic light feu tricolore intersection signal stop stoplight carrefour croisement circulation	-1
+🚦	5	vertical traffic light feu tricolore drove intersection signal stop stoplight carrefour croisement circulation	-1
+🛑	5	stop sign octagonal octogonal panneau signe	-1
+🚧	5	construction travaux barrier barriere	-1
+🛙	5	lighthouse phare beacon enlightenment guidance hope light maritime navigation sea signal lumiere mer repere tour	-1
+⚓	5	anchor ancre ship tool bateau outil voyage	-1
+🛟	5	ring buoy bouee sauvetage float life lifesaver preserver rescue safety save saver swim flotter sauver sauveteur secours securite	-1
+⛵	5	sailboat voilier boat resort sailing sea yacht bateau mer moyen transport plaisance voyage	-1
+🛶	5	canoe boat bateau rame ramer	-1
+🚤	5	speedboat hors bord billionaire boat lake luxury millionaire summer travel bateau luxe moyen transport vedette voyage ete	-1
+🛳️	5	passenger ship paquebot bateau croisiere voyage	-1
+⛴️	5	ferry boat passenger bateau moyen transport voyage	-1
+🛥️	5	motor boat bateau moteur motorboat	-1
+🚢	5	ship navire boat passenger travel titanic bateau croisiere moyen transport paquebot voyage	-1
+✈️	5	airplane avion aeroplane fly flying jet plane travel vol moyen transport voyage vehicule	-1
+🛩️	5	small airplane petit avion aeroplane plane moyen transport voyage	-1
+🛫	5	airplane departure avion decollage aeroplane check departures plane depart moyen transport voyage	-1
+🛬	5	airplane arrival avion atterrissage aeroplane arrivals arriving landing plane arrivee moyen transport voyage	-1
+🪂	5	parachute hang glide parasail skydive chute libre ascensionnel parapente sensations fortes	-1
+💺	5	seat siege chair chaise fauteuil place	-1
+🚁	5	helicopter helicoptere copter roflcopter travel vehicle helico moyen transport vehicule	-1
+🚟	5	suspension railway train suspendu moyen transport voyage	-1
+🚠	5	mountain cableway telepherique cable gondola lift ski montagne moyen transport telecabine	-1
+🚡	5	aerial tramway aerien cable car gondola ropeway moyen transport telecabine	-1
+🛰️	5	satellite space espace	-1
+🚀	5	rocket fusee launch rockets space travel decollage espace moyen transport voyage	-1
+🛸	5	flying saucer soucoupe volante ufo aliens extra terrestrial ovni alien extraterrestre	-1
+🛎️	5	bellhop bell cloche comptoir hotel clochette reception sonnette	-1
+🧳	5	luggage bagage bag packing roller suitcase travel valise voyage	-1
+⌛	5	hourglass done sablier sand time timer chronometre minuteur sable temps	-1
+⏳	5	hourglass not done sablier sable qui coule flowing hours sand timer waiting yolo attendre chronometre minuteur temps	-1
+⌚	5	watch montre clock time heure	-1
+⏰	5	alarm clock reveil hours hrs late time waiting alarme attendre dring heure matin retard sonnerie	-1
+⏱️	5	stopwatch chronometre clock time heure temps	-1
+⏲️	5	timer clock horloge heure minuteur temps	-1
+🕰️	5	mantelpiece clock pendule time horloge posee	-1
+🕛	5	twelve clock midi minuit time heure horloge pile	-1
+🕧	5	twelve thirty midi minuit demie clock time heure horloge demi	-1
+🕐	5	one clock heure time horloge treize heures	-1
+🕜	5	one thirty heure demie clock time horloge treize heures trente	-1
+🕑	5	two clock deux heures time heure horloge quatorze	-1
+🕝	5	two thirty deux heures demie clock time heure horloge quatorze trente	-1
+🕒	5	three clock trois heures time heure horloge quinze	-1
+🕞	5	three thirty trois heures demie clock time heure horloge quinze trente	-1
+🕓	5	four clock quatre heures time seize	-1
+🕟	5	four thirty quatre heures demie clock time heure horloge seize trente	-1
+🕔	5	five clock cinq heures time dix sept heure horloge	-1
+🕠	5	five thirty cinq heures demie clock time dix sept trente heure horloge	-1
+🕕	5	six clock heures time dix huit heure horloge	-1
+🕡	5	six thirty heures demie clock dix huit trente heure horloge	-1
+🕖	5	seven clock sept heures dix neuf heure horloge	-1
+🕢	5	seven thirty sept heures demie clock dix neuf trente heure horloge	-1
+🕗	5	eight clock huit heures time heure horloge vingt	-1
+🕣	5	eight thirty huit heures demie clock time heure horloge vingt trente	-1
+🕘	5	nine clock neuf heures time	-1
+🕤	5	nine thirty neuf heures demie clock time heure horloge vingt trente	-1
+🕙	5	ten clock dix heures heure horloge vingt deux	-1
+🕥	5	ten thirty dix heures demie clock time heure horloge vingt deux trente	-1
+🕚	5	eleven clock onze heures time heure horloge vingt trois	-1
+🕦	5	eleven thirty onze heures demie clock time heure horloge vingt trois trente	-1
+🌑	5	new moon nouvelle lune dark space espace sombre	-1
+🌒	5	waxing crescent moon lune croissante dreams space espace nuit	-1
+🌓	5	first quarter moon premier quartier lune space espace nuit	-1
+🌔	5	waxing gibbous moon lune gibbeuse croissante space croissant espace gibbeux nuit	-1
+🌕	5	full moon pleine lune space espace nuit	-1
+🌖	5	waning gibbous moon lune gibbeuse decroissante space decroissant espace gibbeux nuit	-1
+🌗	5	last quarter moon dernier quartier lune space espace	-1
+🌘	5	waning crescent moon lune decroissante space croissant espace descendante nuit	-1
+🌚	5	new moon face nouvelle lune visage space espace nuit	-1
+🌛	5	first quarter moon face premier quartier lune visage space croissant espace nuit	-1
+🌜	5	last quarter moon face dernier quartier lune visage dreams croissant nuit	-1
+🌡️	5	thermometer thermometre weather meteo	-1
+🌝	5	full moon face pleine lune visage bright nuit sourire	-1
+🪐	5	ringed planet planete anneaux saturn saturnine saturne saturnien saturnienne	-1
+⭐	5	star etoile astronomy medium stars white astronomie nuit	-1
+🌟	5	glowing star etoile brillante glittery glow night shining sparkle win nuit etoilee succes eclat etincelant etincelle	-1
+🌠	5	shooting star etoile filante falling night space espace nuit	-1
+🌌	5	milky way voie lactee space espace	-1
+☁️	5	cloud nuage weather gris meteo	-1
+⛅	5	sun behind cloud soleil derriere nuages cloudy weather cache meteo nuage nuageux	-1
+⛈️	5	cloud lightning rain nuage eclair pluie thunder thunderstorm meteo orage	-1
+🌤️	5	sun behind small cloud soleil derriere petit nuage weather cache meteo	-1
+🌥️	5	sun behind large cloud soleil derriere gros nuage weather cache meteo	-1
+🌦️	5	sun behind rain cloud soleil derriere nuage pluie weather cache gouttes meteo	-1
+🌧️	5	cloud rain nuage pluie chta weather averse gouttes mauvais temps meteo	-1
+🌨️	5	cloud snow nuage neige cold weather flocons froid hiver meteo	-1
+🌩️	5	cloud lightning nuage eclair weather orage orageux temps	-1
+🌪️	5	tornado tornade cloud weather whirlwind cyclone meteo nuage tourbillon	-1
+🌫️	5	fog brouillard cloud weather brume meteo nuage	-1
+🌬️	5	wind face vent visage blow cloud meteo nuage souffle	-1
+🌀	5	cyclone dizzy hurricane twister typhoon weather spirale tourbillon typhon vertige	-1
+🌈	5	rainbow arc ciel gay genderqueer glbt glbtq lesbian lgbt lgbtq lgbtqia nature pride queer rain trans transgender weather bisexuelle homosexuelle lesbienne meteo pluie transgenre	-1
+🌂	5	closed umbrella parapluie ferme clothing rain meteo pluie	-1
+☂️	5	umbrella parapluie ouvert clothing rain pluie	-1
+☔	5	umbrella rain drops parapluie gouttes pluie clothing drop weather meteo	-1
+⛱️	5	umbrella ground parasol sol rain sun meteo parapluie plage pluie soleil voyage	-1
+⚡	5	high voltage haute tension danger electric electricity lightning nature thunder thunderbolt zap courant orage symbole vitesse eclair electricite	-1
+❄️	5	snowflake flocon cold snow weather neige froid meteo	-1
+☃️	5	snowman bonhomme neige cold man snow flocons	-1
+⛄	5	snowman without snow bonhomme neige sans cold man flocons froid	-1
+☄️	5	comet comete space espace meteore	-1
+🪋	5	meteor meteorite apocalypse falling fireball gravity rock space star boule feu chute espace gravite roche etoile	-1
+💧	5	droplet goutte eau cold comic drop nature sad sweat tear water weather bd froid larme meteo pluie sueurs froides tristesse	-1
+🌊	5	water wave vague nature ocean surf surfer surfing kanagawa eau lame large maree mer remous rouleau	-1
+🎃	6	jack lantern citrouille celebration halloween pumpkin lanterne	-1
+🎄	6	christmas tree sapin noel celebration arbre fete fetes guirlandes	-1
+🎆	6	fireworks feu artifice boom celebration entertainment yolo juillet fete	-1
+🎇	6	sparkler cierge magique boom celebration fireworks sparkle juillet artifice feu fete etincelle etincelles	-1
+🧨	6	firecracker petard dynamite explosive fire fireworks light pop popping spark explosif feu artifice tnt etincelle	-1
+🎋	6	tanabata tree arbre voeux japanese banner celebration japon fete prieres	-1
+🎍	6	pine decoration bambou decoratif japanese bamboo celebration plant fete japonais plante	-1
+🎎	6	japanese dolls poupees japonaises celebration doll festival japon	-1
+🎏	6	carp streamer koinobori celebration carpe fete	-1
+🎐	6	wind chime carillon eolien bell celebration clochette fete vent	-1
+🎑	6	moon viewing ceremony ceremonie lune celebration	-1
+🧧	6	red envelope enveloppe rouge gift good hongbao lai luck money see argent bonne chance cadeau	-1
+🎀	6	ribbon ruban celebration fete noeud rose	-1
+🎗️	6	reminder ribbon ruban memoire celebration souvenir	-1
+🎟️	6	admission tickets billet entree ticket place spectacle	-1
+🎫	6	ticket billet admission stub place spectacle	-1
+🎖️	6	military medal medaille militaire award celebration	-1
+🏆	6	trophy trophee champion champs prize slay sport victory win winning championne coupe gagner prix victoire	-1
+🏅	6	sports medal medaille sportive award gold winner champion championne or sport vainqueur victoire	-1
+🥇	6	1st place medal medaille or first gold 1er premier	-1
+🥈	6	2nd place medal medaille argent second silver 2e deuxieme	-1
+🥉	6	3rd place medal medaille bronze third 3e troisieme	-1
+⚾	6	baseball ball sport balle	-1
+🥎	6	softball ball glove sports underarm balle gant	-1
+🏀	6	basketball basket ball hoop sport ballon panier	-1
+🏐	6	volleyball volley ball game ballon jeu match sport	-1
+🏈	6	american football americain ball bowl sport super ballon	-1
+🏉	6	rugby football ball sport ballon	-1
+🎾	6	tennis ball racquet sport balle	-1
+🥏	6	flying disc disque volant ultimate discoplane frisbee sport ultime passe	-1
+🎳	6	bowling ball game sport strike boule jeu partie quilles	-1
+🏏	6	cricket game ball bat balle batte jeu match sport	-1
+🏑	6	field hockey gazon ball game stick balle crosse sport	-1
+🏒	6	ice hockey glace game puck stick crosse palet sport	-1
+🥍	6	lacrosse crosse ball goal sports stick balle but raquette sport	-1
+🏓	6	ping pong ball bat game paddle pingpong table tennis balle jeu partie raquette sport	-1
+🏸	6	badminton birdie game racquet shuttlecock jeu match raquette sport volant	-1
+🥊	6	boxing glove gant boxe sport	-1
+🥋	6	martial arts uniform tenue martiaux judo karate taekwondo kimono sport	-1
+🥅	6	goal net cage but filet sport	-1
+⛳	6	flag hole drapeau golf sport trou	-1
+⛸️	6	ice skate patin glace skating patiner patinoire sport	-1
+🎣	6	fishing pole peche ligne entertainment fish sport canne	-1
+🤿	6	diving mask masque plongee scuba snorkeling apnee tuba plonger	-1
+🎽	6	running shirt maillot course athletics sash athletisme pied jogging sport tee	-1
+🎿	6	skis ski snow sport neige	-1
+🛷	6	sled luge sledge sleigh snow toboggan glisser neige traineau	-1
+🥌	6	curling stone pierre game rock granit jeu match partie sport	-1
+🎯	6	bullseye dans mille bull dart direct entertainment game hit target cible flechettes jeu	-1
+🪀	6	yo yoyo fluctuate toy descendre jouet monter osciller	-1
+🪁	6	kite cerf volant fly soar planer voler	-1
+🔫	6	water pistol pistolet eau gun handgun revolver tool weapon arme feu flingue	-1
+🎱	6	pool ball boule billard 8ball billiard eight game magique huit jeu	-1
+🔮	6	crystal ball boule cristal fairy fairytale fantasy fortune future magic tale tool avenir magie voyant voyante	-1
+🪄	6	magic wand baguette magique magician witch wizard abracadabra magicien magie sorcier sorciere sort tour	-1
+🎮	6	video game jeu controller entertainment joystick manette playstation xbox	-1
+🕹️	6	joystick manette jeu game video videogame	-1
+🎰	6	slot machine sous casino gamble gambling game slots jeu	-1
+🎲	6	game die dice entertainment hasard jeu	-1
+🧩	6	puzzle piece clue interlocking jigsaw assemblage indice interloque manquante enigme	-1
+🧸	6	teddy bear ours peluche plaything plush stuffed toy jeu jouet nounours	-1
+🪅	6	pinata candy celebrate celebration cinco festive mayo party pinada mai bonbons confiseries fete mexicain	-1
+🪩	6	mirror ball boule facettes dance disco glitter party briller danse fete soiree	-1
+🪆	6	nesting dolls poupees russes babooshka baboushka babushka doll matryoshka russia emboite empiler jouet matriochka poupee gigogne russe russie	-1
+♠️	6	spade suit pique card game carte couleur jeu	-1
+♦️	6	diamond suit carreau card game carreaux carte couleur jeu	-1
+♣️	6	club suit trefle cartes card clubs game jouer couleur jeu noir	-1
+♟️	6	chess pawn pion echec dupe expendable duper sacrifiable	-1
+🃏	6	joker carte card game wildcard cartes jouer jeu	-1
+🀄	6	mahjong red dragon rouge game jeu mah jong	-1
+🎴	6	flower playing cards jeu fleurs japanese card game carte jouer fleur japonais	-1
+🎭	6	performing arts spectacle vivant actor actress art entertainment mask theater theatre thespian acteur actrice masque	-1
+🖼️	6	framed picture cadre image art frame museum painting musee peinture tableau encadre	-1
+🎨	6	artist palette peinture art artsy arty colorful creative entertainment museum painter painting artiste couleurs musee peindre peintre	-1
+🧵	6	thread bobine fil needle sewing spool string aiguille coudre couture ficelle	-1
+🪡	6	sewing needle aiguille coudre embroidery sew stitches sutures tailoring thread broderie couture fil points suture tailleur	-1
+🧶	6	yarn fil ball crochet knit boule laine pelote tricot	-1
+🪢	6	knot noeud cord rope tangled tie twine twist attacher corde entrelacer lien noue tordre	-1
+👓	7	glasses lunettes vue clothing eye eyeglasses eyewear accessoire vetements yeux oeil	-1
+🕶️	7	sunglasses lunettes soleil dark eye eyewear glasses noires	-1
+🥽	7	goggles lunettes dive eye protection scuba swimming welding chimiste labo piscine soudage soudure masque natation yeux	-1
+🥼	7	lab coat blouse blanche clothes doctor dr experiment jacket scientist white docteur experience experimentation labo laboratoire manteau blanc medecin scientifique vetements	-1
+🦺	7	safety vest gilet securite emergency chantier fluo jaune orange surete visibilite	-1
+👔	7	necktie cravate clothing employed serious shirt tie chemise travail vetements	-1
+👕	7	shirt blue casual clothes clothing collar dressed shopping tshirt weekend bleu chemise courses decontracte polo tee vetements week end	-1
+👖	7	jeans jean blue casual clothes clothing denim dressed pants shopping trousers weekend bleu courses pantalon vetements week end	-1
+🧣	7	scarf foulard bundle cold neck up cou froid glagla vetements echarpe	-1
+🧤	7	gloves gants hand gant main vetements	-1
+🧥	7	coat manteau brr bundle cold jacket up froid glagla veste vetements	-1
+🧦	7	socks chaussettes stocking pieds vetements	-1
+👗	7	dress robe clothes clothing dressed fancy shopping courses jolie vetements elegante	-1
+👘	7	kimono clothing comfortable vetements	-1
+🥻	7	sari clothing dress inde mode robe traditionnel vetement	-1
+🩱	7	one piece swimsuit maillot bain bathing suit	-1
+🩲	7	briefs slip bathing one piece suit swimsuit underwear maillot bain sous vetement	-1
+🩳	7	shorts short bathing pants suit swimsuit underwear baignade calecon maillot bain piscine plage sous vetement	-1
+👙	7	bikini bathing beach clothing pool suit swim maillot bain nager piscine plage vetements	-1
+👚	7	woman clothes vetements femme blouse clothing collar dress dressed lady shirt shopping chemise chemisier courses	-1
+🪭	7	folding hand fan eventail clack clap cool cooling dance flirt flutter hot shy agiter chaleur charmer chaud danse danser rafraichir timide eventer	-1
+👛	7	purse porte monnaie clothes clothing coin dress fancy handbag shopping accessoire courses sac main vetements	-1
+👜	7	handbag sac main bag clothes clothing dress lady purse shopping accessoire courses vetements	-1
+👝	7	clutch bag pochette clothes clothing dress handbag pouch purse accessoire sac main trousse vetements	-1
+🛍️	7	shopping bags sacs bag hotel achats courses sac	-1
+🎒	7	backpack cartable backpacking bag bookbag education rucksack satchel school sac dos ecole	-1
+🩴	7	thong sandal tong beach flip flop sandals shoe thongs zori claquettes mer plage sandales tatanes tongs ete	-1
+👞	7	man shoe chaussure homme brown clothes clothing feet foot kick shoes shopping accessoire coup pied courses marron vetements	-1
+👟	7	running shoe chaussure sport athletic clothes clothing fast kick shoes shopping sneaker tennis accessoire athletisme basket coup pied courir courses vite vetements	-1
+🥾	7	hiking boot chaussure randonnee backpacking brown camping outdoors shoe marche chaussures chantier montagne securite marron rando timberland vetements	-1
+🥿	7	flat shoe chaussure plate ballet comfy flats slip slipper ballerine sans lacets chaussures plates mule vetements	-1
+👠	7	high heeled shoe chaussure talon haut clothes clothing dress fashion heel heels shoes shopping stiletto woman accessoire femme courses mode stilletto aiguille vetements	-1
+👡	7	woman sandal sandale femme clothing shoe chaussure talon haut vetements	-1
+🩰	7	ballet shoes chaussons danse dance ballerines chaussures classique	-1
+👢	7	woman boot botte femme clothes clothing dress shoe shoes shopping accessoire chaussure courses vetements	-1
+🪮	7	hair pick peigne afro comb groom cheveux demeler demeloir peigner	-1
+👒	7	woman hat chapeau femme clothes clothing garden hats party vetements	-1
+🎩	7	top hat haut forme clothes clothing fancy formal magic tophat accessoire chapeau magie vetements elegant	-1
+🎓	7	graduation cap toque universitaire celebration clothing education hat scholar accessoire chapeau diplome universite vetements etudiant	-1
+🧢	7	billed cap casquette americaine baseball bent dad hat chapeau vetements	-1
+🪖	7	military helmet casque militaire army soldier war warrior armee guerre guerrier protection soldat equipement	-1
+⛑️	7	rescue worker helmet casque secouriste aid cross face hat assistance croix blanche sauveteur secours	-1
+📿	7	prayer beads chapelet clothing necklace religion accessoire collier perles priere vetements	-1
+💄	7	lipstick rouge levres cosmetics date makeup cosmetiques maquillage rendez vous	-1
+💍	7	ring bague diamond engaged engagement married romance shiny sparkling wedding alliance amour brillant diamant fiancailles mariage solitaire etincelant	-1
+💎	7	gem stone pierre precieuse diamond engagement jewel money romance wedding argent bijou diamant fiancailles joyau mariage romantique	-1
+🔇	7	muted speaker muet mute quiet silent sound chut enceinte haut parleur barre silence son sourdine	-1
+🔈	7	speaker low volume enceintes faible soft sound enceinte haut parleur son bas	-1
+🔉	7	speaker medium volume enceintes moyen sound enceinte haut parleur son	-1
+🔊	7	speaker high volume enceintes eleve loud music sound enceinte fort haut parleur musique son	-1
+📢	7	loudspeaker haut parleur address communication loud public sound fort message megaphone son	-1
+📣	7	megaphone porte voix cheering sound encourager hourra manifestation	-1
+📯	7	postal horn cor post facteur poste	-1
+🔔	7	bell cloche break church sound clochette sonner	-1
+🔕	7	bell slash alarme desactivee forbidden mute no not prohibited quiet silent sound barree cloche silence	-1
+🎼	7	musical score partition music note musique	-1
+🎵	7	musical note musique music sound	-1
+🎙️	7	studio microphone micro mic music chant enregistrement musique	-1
+🎚️	7	level slider curseur niveau music musique	-1
+🎛️	7	control knobs boutons reglage music commande controle musique reglages	-1
+🎤	7	microphone micro karaoke mic music sing sound chanter musique	-1
+🎧	7	headphone casque earbud sound musique son ecouteur ecouteurs	-1
+📻	7	radio entertainment tbt video actualites communication loisirs musique	-1
+🎷	7	saxophone instrument music sax musique	-1
+🎺	7	trumpet trompette instrument music musique	-1
+🪊	7	trombone coulisse brass instrument jazz music sad slide cuivre musique	-1
+🪗	7	accordion accordeon box concertina instrument music squeeze squeezebox bandoneon concert musique melodie piano bretelles	-1
+🎸	7	guitar guitare instrument music strat electrique musique	-1
+🎹	7	musical keyboard piano instrument music clavier musique touches	-1
+🎻	7	violin violon instrument music musique	-1
+🪕	7	banjo music stringed cordes instrument musique	-1
+🥁	7	drum batterie drumsticks music baguette baguettes musique tambour	-1
+🪘	7	long drum djembe beat conga instrument rhythm battement musique percussions rythme tambour	-1
+🪇	7	maracas cha dance instrument music party percussion rattle shake shaker danse danser fete hochet musique secouer	-1
+🪈	7	flute band fife flautist instrument marching music orchestra piccolo pipe recorder woodwind bois fanfare fifre bec flutiste musique orchestre	-1
+🪉	7	harp harpe cupid instrument love music orchestra amour cupidon musique orchestre	-1
+📱	7	mobile phone telephone portable cell communication smartphone	-1
+📲	7	mobile phone arrow appel entrant build call cell communication receive telephone recevoir smartphone portable fleche	-1
+☎️	7	telephone phone rouge	-1
+📞	7	telephone receiver combine telephonique communication phone voip	-1
+📟	7	pager bipeur communication bip	-1
+📠	7	fax machine communication telecopieur	-1
+🔋	7	battery pile	-1
+🪫	7	low battery pile faible drained electronic energy power batterie decharge electronique energie	-1
+🔌	7	electric plug cable fiche electrique electricity branche prise electricite	-1
+💻	7	laptop ordinateur portable computer office pc personal bureau travail	-1
+🖥️	7	desktop computer ordinateur bureau monitor moniteur	-1
+🖨️	7	printer imprimante computer imprimer ordinateur	-1
+⌨️	7	keyboard clavier computer informatique ordinateur	-1
+🖱️	7	computer mouse souris ordinateur informatique	-1
+🖲️	7	trackball boule commande computer informatique ordinateur souris	-1
+💽	7	computer disk disque ordinateur minidisk optical minidisc	-1
+💾	7	floppy disk disquette computer disque informatique ordinateur	-1
+💿	7	optical disk cd blu ray computer dvd disque	-1
+📀	7	dvd blu ray cd computer disk optical disque	-1
+🧮	7	abacus abaque calculation calculator boulier calcul math mathematiques	-1
+🎥	7	movie camera bollywood cinema film hollywood record filmer realisateur realisatrice video	-1
+🎞️	7	film frames pellicule cinema movie bande	-1
+📽️	7	film projector projecteur cinematographique cinema movie video	-1
+🎬	7	clapper board clap action movie film ca tourne	-1
+📺	7	television televiseur tv video petit ecran tele	-1
+📷	7	camera appareil photo selfie snap tbt trip video	-1
+📸	7	camera flash appareil photo video	-1
+📹	7	video camera camescope camcorder tbt filmer	-1
+📼	7	videocassette cassette video old school tape vcr vhs magnetoscope vintage	-1
+🔍	7	magnifying glass tilted left loupe orientee gauche lab pointing science search tool agrandir chercher detective recherche	-1
+🔎	7	magnifying glass tilted right loupe orientee droite contact lab pointing science search tool agrandir chercher detective recherche	-1
+🕯️	7	candle bougie light chandelle lumiere	-1
+💡	7	light bulb ampoule comic electric idea bd allumer bande dessinee dessin idee lampe lumiere	-1
+🔦	7	flashlight torche electric light tool torch lampe electrique lumiere outil	-1
+🏮	7	red paper lantern lampion rouge bar light restaurant japonais lanterne lumiere	-1
+🪔	7	diya lamp light oil diwali fete inde huile lampe beurre arti	-1
+📔	7	notebook decorative cover carnet couverture book decorated education school writing cahier livre ecole ecrire	-1
+📕	7	closed book livre ferme education apprendre enseignement lire litterature rouge manuel scolaire savoir ecole	-1
+📖	7	open book livre ouvert education fantasy knowledge library novels reading apprendre bibliotheque enseignement lecture lire litterature manuel scolaire roman savoir ecole etudier	-1
+📗	7	green book livre vert education fantasy library reading apprendre bibliotheque enseignement lecture lire litterature manuel scolaire savoir ecole etudier	-1
+📘	7	blue book livre bleu education fantasy library reading apprendre lecture lire litterature manuel scolaire roman ecole	-1
+📙	7	orange book livre education fantasy library reading apprendre lecture lire litterature manuel scolaire roman ecole	-1
+📚	7	books livres book education fantasy knowledge library novels reading school study apprendre bibliotheque enseignement lecture lire litterature manuels scolaires roman savoir ecole etudier	-1
+📓	7	notebook carnet cahier ecrire	-1
+📒	7	ledger carnet compte notebook cahier classeur grand livre	-1
+📃	7	page curl enroulee document paper	-1
+📜	7	scroll parchemin paper papier	-1
+📄	7	page facing up document paper	-1
+📰	7	newspaper journal communication news paper actualites gros titres presse	-1
+🗞️	7	rolled up newspaper journal roule news paper actualites presse	-1
+📑	7	bookmark tabs signets mark marker marque marqueur onglets signet	-1
+🔖	7	bookmark marque page mark marqueur signet	-1
+🏷️	7	label etiquette tag	-1
+🪙	7	coin piece dollar euro gold metal money rich silver treasure argent fortune or monnaie riche sou tresor	-1
+🪎	7	treasure chest coffre tresor gem gold jewels loot money prize silver valuables wealth argent argenterie bijoux butin objets valeur or pierre precieuse richesse	-1
+💴	7	yen banknote billet yens bank bill currency money note argent banque payer	-1
+💵	7	dollar banknote billet dollars bank bill currency money note argent banque payer	-1
+💶	7	euro banknote billet euros bank bill currency money note rich argent banque payer	-1
+💷	7	pound banknote billet livres bank bill billion cash currency money note pounds argent banque payer	-1
+💸	7	money wings billet ailes bank banknote bill billion cash dollar fly million note pay argent banque dollars payer	-1
+💳	7	credit card carte bancaire bank cash charge money pay argent banque payer	-1
+🧾	7	receipt recu accounting bookkeeping evidence invoice proof compta comptabilite comptable facture faire comptes justificatif preuve ticket caisse	-1
+💹	7	chart increasing yen courbe hausse bank currency graph growth market money rise trend upward banque croissance devise graphique marche monnaie tendance	-1
+✉️	7	envelope enveloppe mail email letter courrier electronique lettre message	-1
+📧	7	mail email letter courriel courrier electronique lettre message	-1
+📨	7	incoming envelope message recu delivering mail email letter receive sent courriel courrier electronique enveloppe envoyer lettre recevoir	-1
+📩	7	envelope arrow enveloppe fleche communication down mail email letter outgoing send sent courriel courrier electronique envoi envoyer message envoye	-1
+📤	7	outbox tray boite envoi box email letter mail sent courriel courrier electronique envoyer fleche lettre message	-1
+📥	7	inbox tray boite reception box email letter mail receive zero courriel courrier electronique fleche lettre message recevoir	-1
+📦	7	package colis box communication delivery parcel shipping boite livraison paquet	-1
+📫	7	closed mailbox raised flag boite lettres fermee drapeau leve communication mail postbox courrier	-1
+📪	7	closed mailbox lowered flag boite lettres fermee drapeau baisse mail postbox courrier	-1
+📬	7	open mailbox raised flag boite lettres ouverte drapeau leve mail postbox courrier	-1
+📭	7	open mailbox lowered flag boite lettres ouverte drapeau baisse mail postbox courrier	-1
+📮	7	postbox boite lettres mail mailbox courrier poste	-1
+🗳️	7	ballot box urne electorale vote bulletin voter	-1
+✏️	7	pencil crayon papier gomme mine	-1
+✒️	7	black nib stylo plume noir pen ecrire	-1
+🖋️	7	fountain pen stylo plume ecrire	-1
+🖊️	7	pen stylo ballpoint bille ecrire	-1
+🖌️	7	paintbrush pinceau painting peinture	-1
+🖍️	7	crayon pastel rouge	-1
+📝	7	memo communication media notes pencil bloc crayon ecrire	-1
+🪌	7	eraser gomme correction delete drawing erase error mistake remove rub undo writing annuler dessin effacer erreur oups supprimer	-1
+💼	7	briefcase porte documents office accessoire bureau cartable	-1
+📁	7	file folder dossier fichier repertoire	-1
+📂	7	open file folder dossier ouvert ouvrir repertoire	-1
+🗂️	7	card index dividers intercalaires classement classeur intercalaire	-1
+📅	7	calendar calendrier date	-1
+📆	7	tear off calendar ephemeride agenda calendrier date planning	-1
+🗒️	7	spiral notepad bloc notes spirale note pad spirales cahier	-1
+🗓️	7	spiral calendar calendrier spirale pad bloc notes spirales	-1
+📇	7	card index carnet adresses old rolodex school carte fiche vintage	-1
+📈	7	chart increasing graphique hausse data graph growth right trend up upward croissance donnees haut tendance	-1
+📉	7	chart decreasing graphique baisse data down downward graph negative trend bas chute donnees negatif tendance	-1
+📊	7	bar chart graphiques barres data graph donnees graphique	-1
+📋	7	clipboard porte bloc do list notes fournitures liste presse papiers	-1
+📌	7	pushpin punaise collage pin fournitures	-1
+📍	7	round pushpin epingle location map pin carte emplacement fournitures punaise ronde	-1
+📎	7	paperclip trombone fournitures	-1
+🖇️	7	linked paperclips trombones link paperclip fournitures	-1
+📏	7	straight ruler regle angle edge math straightedge fournitures mathematiques plate	-1
+📐	7	triangular ruler equerre angle math rule set slide triangle fournitures mathematiques	-1
+✂️	7	scissors ciseaux cut cutting paper tool couper decouper fournitures papier	-1
+🗃️	7	card file box boite dossiers classeur dossier	-1
+🗄️	7	file cabinet meuble dossiers filing paper classement classer classeur dossier	-1
+🗑️	7	wastebasket corbeille papiers can garbage trash waste poubelle	-1
+🔒	7	locked cadenas ferme closed lock private prive verrouiller verrouille	-1
+🔓	7	unlocked cadenas ouvert cracked lock open unlock deverrouiller ouvrir	-1
+🔏	7	locked pen cadenas ferme stylo ink lock nib privacy plume confidentiel prive verrouille	-1
+🔐	7	locked key cadenas ferme cle bike closed lock secure prive securise verrouille	-1
+🔑	7	key cle keys lock major password unlock mot passe ouvrir serrure	-1
+🗝️	7	old key cle ancienne clue lock fermer indice serrure verrouiller	-1
+🪍	7	net handle filet manche catch collect mesh trap attraper capturer piege epuisette	-1
+🔨	7	hammer marteau home improvement repairs tool outil reparer travaux	-1
+🪓	7	axe hache ax chop hatchet split wood bois bucheron fendre hachette	-1
+⛏️	7	pick pioche hammer mining tool mine outil	-1
+⚒️	7	hammer pick marteau pioche tool burin outil outils	-1
+🛠️	7	hammer wrench marteau cle molette spanner tool outil outils	-1
+🗡️	7	dagger dague knife weapon arme couteau poignard	-1
+⚔️	7	crossed swords epees croisees weapon arme armes	-1
+💣	7	bomb bombe boom comic dangerous explosion hot bd bande dessinee boum danger dessin	-1
+🪃	7	boomerang rebound repercussion weapon aborigene australie jeu outil retour	-1
+🏹	7	bow arrow arc fleche sagittarius archer archery tool weapon zodiac sagittaire astrologie horoscope sport tir zodiaque	-1
+🛡️	7	shield bouclier weapon arme	-1
+🪚	7	carpentry saw scie carpenter cut lumber tool trim bois outil egoine scier	-1
+🔧	7	wrench cle molette home improvement spanner tool outil travaux	-1
+🪛	7	screwdriver tournevis flathead handy screw tool outil outillage vis	-1
+🔩	7	nut bolt vis ecrou home improvement tool boulon outil travaux	-1
+⚙️	7	gear roue dentee cog cogwheel tool engrenage outil	-1
+🗜️	7	clamp serre joint compress tool vice compresser comprimer outil joints	-1
+⚖️	7	balance scale poids libra justice scales tool weight zodiac astrologie horoscope zodiaque	-1
+🦯	7	white cane canne blanche accessibility blind probing accessibilite aveugle deficient visuel malvoyant	-1
+🔗	7	link chainons links chaine maillons mousqueton	-1
+⛓️‍💥	7	broken chain chaine brisee break breaking cuffs freedom cassee rompue liberte	-1
+⛓️	7	chains chaines chain chaine	-1
+🪝	7	hook crochet catch crook curve ensnare point selling accrocher appater attraper capitaine ferrer hamecon hameconner	-1
+🧰	7	toolbox boite outils box chest mechanic red tool caisse coffre mecanique mecano outil	-1
+🧲	7	magnet aimant attraction horseshoe magnetic negative positive shape aimanter attirer fer cheval magnetique positif negatif	-1
+🪜	7	ladder echelle climb rung step ascension barreau escabeau grimper monter echelon	-1
+🪏	7	shovel pelle bury dig garden hole plant scoop snow spade beche creuser trou	-1
+⚗️	7	alembic alambic chemistry tool chimie outil	-1
+🧪	7	test tube essai chemist chemistry experiment lab science chimie chimiste experience experimentation labo laboratoire reaction sciences	-1
+🧫	7	petri dish boite bacteria biologist biology culture lab bacterie bacteriologie biologie biologiste labo laboratoire micro organismes microbiologie science	-1
+🧬	7	dna adn biologist evolution gene genetics life biologie biologiste genetique science vie	-1
+🔬	7	microscope experiment lab science tool experience laboratoire outil	-1
+🔭	7	telescope contact extraterrestrial science tool astronomie espace outil planetes	-1
+📡	7	satellite antenna antenne aliens contact dish science parabolique parabole	-1
+💉	7	syringe seringue doctor flu medicine needle shot sick tool vaccination aiguille docteur malade medecine piqure vaccin	-1
+🩸	7	drop blood goutte sang bleed donation injury medicine menstruation don menstruations medecine regles	-1
+💊	7	pill pilule doctor drugs medicated medicine pills sick vitamin docteur gelule malade medecine medicament vitamines	-1
+🩹	7	adhesive bandage sparadrap bobo medecine pansement premiers secours	-1
+🩼	7	crutch bequille aid cane disability help hurt injured mobility stick accident aide blesse boiter canne handicap	-1
+🩺	7	stethoscope doctor heart medicine coeur diagnostic docteur medecin medecine poumons	-1
+🩻	7	ray radiographie bones doctor medical skeleton skull xray cage thoracique docteur os rayons squelette	-1
+🚪	7	door porte back closet front placard entree	-1
+🛗	7	elevator ascenseur accessibility hoist lift accessibilite descente monte charge personnes montee	-1
+🪞	7	mirror miroir makeup reflection reflector speculum beaute glace image maquillage psyche reflet	-1
+🪟	7	window fenetre air frame fresh opening transparent view frais cadre carreaux ouverture vitre vue	-1
+🛏️	7	bed lit hotel sleep dormir	-1
+🛋️	7	couch lamp canape lampe hotel	-1
+🪑	7	chair chaise seat sit assis siege	-1
+🚽	7	toilet toilettes bathroom wc cabinets	-1
+🪠	7	plunger ventouse cup force plumber poop suction toilet bouche deboucheur degorgement outil plombier succion toilettes	-1
+🚿	7	shower douche water eau pommeau	-1
+🛁	7	bathtub baignoire bath bain mousse	-1
+🪤	7	mouse trap tapette souris bait cheese lure mousetrap snare appat apat fromage leurre piege rat	-1
+🪒	7	razor rasoir sharp shave coupant lame raser tranchant	-1
+🧴	7	lotion bottle bouteille moisturizer shampoo sunscreen apres shampoing creme hydratante corps solaire flacon hydratant shampooing	-1
+🧷	7	safety pin epingle surete diaper punk rock couche imperdable lange nourrice	-1
+🧹	7	broom balai cleaning sweeping witch balais balayage menage nettoie nettoyage nettoyer nettoye sorciere	-1
+🧺	7	basket panier farming laundry picnic agriculture cueillette lessive linge pique nique	-1
+🧻	7	roll paper rouleau papier toilet towels essuie tout hygienique toilette pq	-1
+🪣	7	bucket seau cask pail vat conteneur plage	-1
+🧼	7	soap savon bar bathing clean cleaning lather soapdish bain bulles lavage laver me lave mousse pain porte se	-1
+🫧	7	bubbles bulles bubble burp clean floating pearl soap underwater bulle propre savon sous eau	-1
+🪥	7	toothbrush brosse dents bathroom brush clean dental hygiene teeth toiletry brosser dentaire laver salle bain	-1
+🧽	7	sponge eponge absorbing cleaning porous soak absorbante absorbe laver nettoyage nettoyer poreuse savonner	-1
+🧯	7	fire extinguisher extincteur extinguish quench chaud feu incendie eteindre	-1
+🛒	7	shopping cart chariot trolley caddie courses panier supermarche	-1
+🚬	7	cigarette smoking allumee fumer fumeur signe	-1
+⚰️	7	coffin cercueil dead death vampire enterrement mort obseques	-1
+🪦	7	headstone pierre tombale cemetery dead grave graveyard memorial rip tomb tombstone cimetiere enterrement funerailles mort stele sepulture tombe	-1
+⚱️	7	funeral urn urne funeraire ashes death cendres mort obseques	-1
+🧿	7	nazar amulet mauvais oeil bead blue charm evil eye talisman amulette bleu boncuk nazarboncuk perle superstition turc	-1
+🪬	7	hamsa main fatma fatima mary miriam amulet fortune guide hand palm protect protection myriam amulette chance khamsa	-1
+🗿	7	moai face moyai statue stoneface travel monolithe voyage ile paques	-1
+🪧	7	placard pancarte card demonstration notice picket plaque protest sign affiche greve manifestation panneau protestation signe ecriteau	-1
+🪪	7	identification card carte identite id credentials document license security justificatif papiers permis conduire piece securite	-1
+🏧	8	atm sign distributeur billets automated bank cash money teller argent banque dab automatiques guichet automatique retrait	-1
+🚮	8	litter bin sign icone poubelle litterbin corbeille dechets jeter	-1
+🚰	8	potable water eau drinking robinet	-1
+♿	8	wheelchair symbol symbole acces handicapes access handicap fauteuil roulant mobilite reduite	-1
+🚹	8	men room symbole toilettes hommes wc bathroom lavatory man restroom toilet homme	-1
+🚺	8	women room symbole toilettes femmes wc bathroom lavatory restroom toilet woman femme	-1
+🚻	8	restroom panneau toilettes wc bathroom lavatory toilet	-1
+🚼	8	baby symbol symbole bebe changing espace change	-1
+🚾	8	water closet wc bathroom lavatory restroom toilet toilettes	-1
+🛂	8	passport control controle passeports passeport	-1
+🛃	8	customs douane packing douanes	-1
+🛄	8	baggage claim retrait bagages arrived bags case checked journey packing plane ready travel trip arrivee avion aeroport valise voyage	-1
+🛅	8	left luggage consigne baggage case locker bagages casier cle valise	-1
+⚠️	8	warning symbole avertissement caution attention	-1
+🚸	8	children crossing traversee enfants child pedestrian traffic circulation pietons ecole	-1
+⛔	8	no entry sens interdit do fail forbidden not pass prohibited traffic circulation entree interdite interdiction non panneau	-1
+🚫	8	prohibited symbole interdiction entry forbidden no not smoke entree interdite interdit	-1
+🚳	8	no bicycles velos interdits bicycle bike forbidden not prohibited bicyclette interdiction interdit velo	-1
+🚭	8	no smoking interdiction fumer forbidden not prohibited smoke cigarette barree interdit	-1
+🚯	8	no littering depot ordures interdit forbidden litter not prohibited dechets interdiction ne pas jeter	-1
+🚱	8	non potable water eau dry drinking prohibited imbuvable interdiction interdit ne pas boire	-1
+🚷	8	no pedestrians interdit pietons forbidden not pedestrian prohibited interdiction	-1
+📵	8	no mobile phones telephones portables interdits cell forbidden not phone prohibited telephone interdiction interdit portable	-1
+🔞	8	no one under eighteen ans plus age forbidden not prohibited restriction underage dix huit interdiction interdit mineurs moins limite majorite mineur	-1
+☢️	8	radioactive radioactif sign radioactivite symbole	-1
+☣️	8	biohazard danger biologique sign symbole	-1
+⬆️	8	up arrow fleche haut cardinal direction north nord sens	-1
+↗️	8	up right arrow fleche haut droite direction intercardinal northeast nord est sens	-1
+➡️	8	right arrow fleche droite cardinal direction east est sens	-1
+↘️	8	down right arrow fleche bas droite direction intercardinal southeast sens sud est	-1
+⬇️	8	down arrow fleche bas cardinal direction south sens sud	-1
+↙️	8	down left arrow fleche bas gauche direction intercardinal southwest sens sud ouest	-1
+⬅️	8	left arrow fleche gauche cardinal direction west ouest sens	-1
+↖️	8	up left arrow fleche haut gauche direction intercardinal northwest nord ouest sens	-1
+↕️	8	up down arrow fleche haut bas dans deux sens	-1
+↔️	8	left right arrow fleche gauche droite	-1
+↩️	8	right arrow curving left fleche courbe gauche	-1
+↪️	8	left arrow curving right fleche courbe droite	-1
+⤴️	8	right arrow curving up fleche courbe haut vers droite	-1
+⤵️	8	right arrow curving down fleche courbe bas	-1
+🔃	8	clockwise vertical arrows fleches dans sens horaire arrow refresh reload actualiser fleche aiguilles montre symbole recharger	-1
+🔄	8	counterclockwise arrows button fleches dans sens antihoraire again anticlockwise arrow deja refresh rewindershins vu actualiser fleche retour contraire aiguilles montre horaire inverse	-1
+🔙	8	back arrow fleche retour vers gauche	-1
+🔚	8	end arrow fleche fin vers gauche	-1
+🔛	8	arrow fleche active mark droite gauche dans deux sens	-1
+🔜	8	soon arrow fleche bientot brb omw	-1
+🔝	8	top arrow fleche haut homie up vers	-1
+🛐	8	place worship lieu culte pray religion prier	-1
+⚛️	8	atom symbol symbole atome atheist athee	-1
+🕉️	8	om hindu religion hindou	-1
+✡️	8	star david etoile jew jewish judaism religion juif judaisme juive	-1
+☸️	8	wheel dharma roue buddhist religion bouddhisme bouddhiste	-1
+☯️	8	yin yang difficult lives religion tao taoist total yinyang complementaire taoisme	-1
+✝️	8	latin cross croix latine christian christ religion chretien chretienne	-1
+☦️	8	orthodox cross croix orthodoxe christian religion chretien chretienne	-1
+☪️	8	star crescent lune etoile muslim islam ramadan religion musulman musulmane	-1
+☮️	8	peace symbol symbole paix healing peaceful amour love	-1
+🕎	8	menorah chandelier sept branches candelabrum candlestick hanukkah jewish judaism religion hanoucca hanoukka candelabre judaisme juif juive menora	-1
+🔯	8	dotted six pointed star etoile branches fortune jewish judaism chance judaisme juif juive	-1
+🪯	8	khanda deg fateh khalsa sikh sikhism tegh religion foi sikhisme	-1
+♈	8	aries belier zodiaque horoscope ram zodiac astrologie	-1
+♉	8	taurus taureau bull horoscope ox zodiac astrologie zodiaque	-1
+♊	8	gemini gemeaux horoscope twins zodiac astrologie zodiaque	-1
+♋	8	cancer crab horoscope zodiac astrologie crabe zodiaque	-1
+♌	8	leo lion horoscope zodiac astrologie zodiaque	-1
+♍	8	virgo vierge horoscope zodiac astrologie zodiaque	-1
+♎	8	libra balance horoscope justice scales zodiac astrologie zodiaque	-1
+♏	8	scorpio scorpion zodiaque scorpius horoscope zodiac astrologie	-1
+♐	8	sagittarius sagittaire archer horoscope zodiac astrologie zodiaque	-1
+♑	8	capricorn capricorne goat horoscope zodiac astrologie chevre zodiaque	-1
+♒	8	aquarius verseau bearer horoscope water zodiac astrologie eau zodiaque	-1
+♓	8	pisces poissons fish horoscope zodiac astrologie zodiaque	-1
+⛎	8	ophiuchus serpentaire bearer serpent snake zodiac zodiaque	-1
+🔀	8	shuffle tracks button bouton lecture aleatoire arrow crossed fleche fleches croisees	-1
+🔁	8	repeat button bouton repetition arrow clockwise repeter fleche fleches cercle sens aiguilles montre horaire	-1
+🔂	8	repeat single button bouton repetition piste arrow clockwise once fleche fleches cercle repeter fois sens aiguilles montre horaire	-1
+▶️	8	play button bouton lecture arrow right triangle droite fleche lire	-1
+⏩	8	fast forward button bouton avance rapide arrow double fleche	-1
+⏭️	8	next track button bouton piste suivante arrow scene triangle suivant double fleche	-1
+⏯️	8	play or pause button bouton lecture arrow right triangle fleche	-1
+◀️	8	reverse button bouton retour arrow left triangle fleche gauche	-1
+⏪	8	fast reverse button bouton retour rapide arrow double rewind fleche	-1
+⏮️	8	last track button bouton piste precedente arrow previous scene triangle precedent fleche	-1
+🔼	8	upwards button petit triangle haut arrow red up bouton fleche	-1
+⏫	8	fast up button double fleche vers haut arrow rapide	-1
+🔽	8	downwards button petit triangle bas arrow down red bouton fleche	-1
+⏬	8	fast down button double fleche vers bas arrow rapide	-1
+⏸️	8	pause button bouton bar double vertical	-1
+⏹️	8	stop button bouton square carre	-1
+⏺️	8	record button bouton enregistrer circle cercle enregistrement point blanc	-1
+⏏️	8	eject button bouton ejecter	-1
+🎦	8	cinema camera film movie	-1
+🔅	8	dim button luminosite faible brightness low brillance lumiere soleil	-1
+🔆	8	bright button luminosite elevee brightness light brillance lumiere soleil	-1
+📶	8	antenna bars barres reseau bar cell communication mobile phone signal telephone couverture portable reception	-1
+🛜	8	wireless sans fil broadband computer connectivity hotspot internet network router smartphone wi fi wifi wlan connexion haut debit ordinateur routeur reseau	-1
+📳	8	vibration mode vibreur cell communication mobile phone telephone portable	-1
+📴	8	mobile phone off telephone eteint cell portable eteindre	-1
+♀️	8	female sign symbole femme woman	-1
+♂️	8	male sign symbole homme man	-1
+⚧️	8	transgender symbol symbole communaute transgenre	-1
+✖️	8	multiply signe multiplier cancel multiplication sign annuler croix noire non	-1
+➕	8	plus addition ajouter arithmetique mathematiques signe somme	-1
+➖	8	minus moins heavy math sign arithmetique mathematiques signe soustraction soustraire	-1
+➗	8	divide signe diviser division heavy math sign algebre mathematique mathematiques	-1
+🟰	8	heavy equals sign signe egal gras answer equal equality math mathematiques reponse egalite	-1
+♾️	8	infinity infini forever unbounded universal illimite universel eternite	-1
+‼️	8	double exclamation mark point bangbang punctuation ponctuation surprise	-1
+⁉️	8	exclamation question mark points interrogation interrobang punctuation point ponctuation surprise	-1
+❓	8	red question mark point interrogation rouge punctuation ponctuation	-1
+❔	8	white question mark point interrogation blanc outlined punctuation ponctuation	-1
+❕	8	white exclamation mark point blanc bang outlined punctuation ponctuation surprise	-1
+❗	8	red exclamation mark point rouge bang punctuation ponctuation	-1
+〰️	8	wavy dash ligne ondulee punctuation ponctuation tiret trait union ondule vague	-1
+💱	8	currency exchange conversion devise bank money argent banque change	-1
+💲	8	heavy dollar sign symbole billion cash charge currency million money pay argent devise especes payer	-1
+⚕️	8	medical symbol caducee aesculapius medicine staff esculape docteur medecine personnel	-1
+♻️	8	recycling symbol symbole recyclage recycle	-1
+⚜️	8	fleur lis lys knights blason reine roi royaute francaise	-1
+🔱	8	trident emblem anchor poseidon ship tool ancre bateau fourche mer	-1
+📛	8	name badge nominatif nom	-1
+🔰	8	japanese symbol beginner symbole japonais debutant chevron green leaf tool yellow jaune vert	-1
+⭕	8	hollow red circle cercle rouge heavy large anneau gros	-1
+☑️	8	check box case cochee ballot checked done off tick ok bouton carre coche oui selection termine voila	-1
+✔️	8	check mark coche checked checkmark done heavy tick ok noire oui selection termine voila	-1
+❌	8	cross mark croix cancel multiplication multiply annuler rouge multiplier	-1
+❎	8	cross mark button bouton croix multiplication multiply square multiplier vert	-1
+➰	8	curly loop boucle curl bouclette	-1
+➿	8	double curly loop boucle curl	-1
+〽️	8	part alternation mark alternance symbole	-1
+✳️	8	eight spoked asterisk asterisque huit branches asterique etoile	-1
+✴️	8	eight pointed star etoile huit branches asterisque	-1
+❇️	8	sparkle eclat briller scintiller etinceler etincelle	-1
+©️	8	copyright symbole droits auteur propriete intellectuelle	-1
+®️	8	registered marque deposee commerciale	-1
+™️	8	trade mark marque commerciale deposee tm trademark	-1
+🫟	8	splatter eclaboussure drip holi ink liquid mess paint spill stain peinture tache	-1
+#️⃣	8	keycap touches	-1
+*️⃣	8	keycap touches	-1
+0️⃣	8	keycap touches zero	-1
+1️⃣	8	keycap touches one	-1
+2️⃣	8	keycap touches two deux	-1
+3️⃣	8	keycap touches three trois	-1
+4️⃣	8	keycap touches four quatre	-1
+5️⃣	8	keycap touches five cinq	-1
+6️⃣	8	keycap touches six	-1
+7️⃣	8	keycap touches seven sept	-1
+8️⃣	8	keycap touches eight huit	-1
+9️⃣	8	keycap touches nine neuf	-1
+🔟	8	keycap touches	-1
+🔠	8	input latin uppercase majuscules abcd letters alphabet lettres latines saisie	-1
+🔡	8	input latin lowercase minuscules abcd letters alphabet lettre lettres latines saisie	-1
+🔢	8	input numbers saisie chiffres	-1
+🔣	8	input symbols saisie symboles	-1
+🔤	8	input latin letters alphabet abc lettres saisie	-1
+🅰️	8	button blood type groupe sanguin	-1
+🆎	8	ab button blood type groupe sanguin	-1
+🅱️	8	button blood type groupe sanguin	-1
+🆑	8	cl button bouton effacer icone	-1
+🆒	8	cool button bouton icone	-1
+🆓	8	free button bouton gratuit icone	-1
+ℹ️	8	information source informations guichet	-1
+🆔	8	id button bouton identifiant identity icone	-1
+Ⓜ️	8	circled encercle circle cercle	-1
+🆕	8	new button bouton nouveau icone nouveaute	-1
+🆖	8	ng button bouton pas bien interdit mauvais	-1
+🅾️	8	button blood type groupe sanguin	-1
+🆗	8	ok button bouton okay icone	-1
+🅿️	8	button bouton parking panneau	-1
+🆘	8	sos button bouton help secours icone aide	-1
+🆙	8	up button bouton vers haut mark icone nouveaute nouveau	-1
+🆚	8	vs button bouton versus contre icone	-1
+🈁	8	japanese here button bouton ici japonais katakana ideogramme	-1
+🈂️	8	japanese service charge button bouton frais japonais katakana ideogramme	-1
+🈷️	8	japanese monthly amount button bouton montant mensuel japonais ideograph ideogramme	-1
+🈶	8	japanese not free charge button bouton pas gratuit japonais ideograph ideogramme payant	-1
+🈯	8	japanese reserved button bouton reserve japonais ideograph ideogramme	-1
+🉐	8	japanese bargain button bouton bonne affaire japonais ideograph ideogramme avantage	-1
+🈹	8	japanese discount button bouton reduction japonais ideograph ideogramme rabais	-1
+🈚	8	japanese free charge button bouton gratuit japonais ideograph ideogramme	-1
+🈲	8	japanese prohibited button bouton interdit japonais ideograph ideogramme	-1
+🉑	8	japanese acceptable button bouton accepter japonais ideograph ideogramme	-1
+🈸	8	japanese application button bouton japonais ideograph ideogramme appliquer	-1
+🈴	8	japanese passing grade button bouton note reussir japonais ideograph ideogramme passage	-1
+🈳	8	japanese vacancy button bouton chambres disponibles japonais ideograph ideogramme vide	-1
+㊗️	8	japanese congratulations button bouton felicitations japonais ideograph ideogramme	-1
+㊙️	8	japanese secret button bouton japonais ideograph ideogramme	-1
+🈺	8	japanese open business button bouton ouvert affaires japonais ideograph ideogramme	-1
+🈵	8	japanese no vacancy button bouton complet japonais ideograph ideogramme plenitude	-1
+🔴	8	red circle disque rouge geometric cercle forme geometrique geometrie rond	-1
+🟠	8	orange circle disque cercle forme geometrique geometrie rond	-1
+🟡	8	yellow circle disque jaune cercle forme geometrique geometrie rond	-1
+🟢	8	green circle disque vert cercle forme geometrique geometrie rond	-1
+🔵	8	blue circle disque bleu geometric cercle forme geometrique geometrie rond	-1
+🟣	8	purple circle disque violet cercle forme geometrique geometrie rond	-1
+🟤	8	brown circle disque marron brun cercle forme geometrique geometrie rond	-1
+⚫	8	black circle disque noir geometric cercle forme geometrique geometrie rond	-1
+⚪	8	white circle disque blanc geometric cercle forme geometrique geometrie rond	-1
+🟥	8	red square carre rouge card penalty forme geometrique geometrie	-1
+🟧	8	orange square carre forme geometrique geometrie	-1
+🟨	8	yellow square carre jaune card penalty forme geometrique geometrie	-1
+🟩	8	green square carre vert forme geometrique geometrie	-1
+🟦	8	blue square carre bleu forme geometrique geometrie	-1
+🟪	8	purple square carre violet forme geometrique geometrie	-1
+🟫	8	brown square carre marron brun forme geometrique geometrie	-1
+⬛	8	black large square grand carre noir geometric forme geometrique geometrie	-1
+⬜	8	white large square grand carre blanc geometric forme geometrie	-1
+◼️	8	black medium square carre moyen noir geometric forme geometrique geometrie	-1
+◻️	8	white medium square carre moyen blanc geometric forme geometrique geometrie	-1
+◾	8	black medium small square carre petit moyen noir geometric forme geometrie	-1
+◽	8	white medium small square carre petit moyen blanc geometric forme geometrie	-1
+▪️	8	black small square petit carre noir geometric forme geometrique geometrie	-1
+▫️	8	white small square petit carre blanc geometric forme geometrique geometrie	-1
+🔶	8	large orange diamond grand losange geometric forme geometrique geometrie	-1
+🔷	8	large blue diamond grand losange bleu geometric forme geometrique orange geometrie	-1
+🔸	8	small orange diamond petit losange geometric forme geometrique geometrie	-1
+🔹	8	small blue diamond petit losange bleu geometric forme geometrique geometrie	-1
+🔺	8	red triangle pointed up rouge pointant vers haut geometric fleche forme geometrique geometrie pointe	-1
+🔻	8	red triangle pointed down rouge pointant vers bas geometric fleche forme geometrie pointe	-1
+💠	8	diamond dot diamant point comic geometric bd bande dessinee dessin geometrie geometrique interieur	-1
+🔘	8	radio button bouton geometric forme geometrie geometrique rond	-1
+🔳	8	white square button carre blanc geometric outlined bouton forme geometrie	-1
+🔲	8	black square button carre noir geometric bouton forme geometrie	-1
+🏁	9	chequered flag drapeau damier checkered finish flags game race racing sport win course automobile formule ligne arrivee vainqueur	-1
+🚩	9	triangular flag drapeau triangulaire construction golf post rouge fanion	-1
+🎌	9	crossed flags drapeaux croises japanese celebration cross japonais	-1
+🏴	9	black flag drapeau noir waving qui flotte vent	-1
+🏳️	9	white flag drapeau blanc waving qui flotte vent	-1
+🏳️‍🌈	9	rainbow flag drapeau arc ciel bisexual gay genderqueer glbt glbtq lesbian lgbt lgbtq lgbtqia pride queer trans transgender	-1
+🏳️‍⚧️	9	transgender flag drapeau transgenre blue light pink white blanc bleu clair rose	-1
+🏴‍☠️	9	pirate flag drapeau jolly roger plunder treasure pillage piller tresor	-1
+🇦🇨	9	flag ascension island drapeau ile ac	-1
+🇦🇩	9	flag andorra drapeau andorre ad	-1
+🇦🇪	9	flag united arab emirates drapeau emirats arabes unis ae	-1
+🇦🇫	9	flag afghanistan drapeau af	-1
+🇦🇬	9	flag antigua barbuda drapeau ag	-1
+🇦🇮	9	flag anguilla drapeau ai	-1
+🇦🇱	9	flag albania drapeau albanie al	-1
+🇦🇲	9	flag armenia drapeau armenie am	-1
+🇦🇴	9	flag angola drapeau ao	-1
+🇦🇶	9	flag antarctica drapeau antarctique aq	-1
+🇦🇷	9	flag argentina drapeau argentine ar	-1
+🇦🇸	9	flag american samoa drapeau americaines as	-1
+🇦🇹	9	flag austria drapeau autriche at	-1
+🇦🇺	9	flag australia drapeau australie	-1
+🇦🇼	9	flag aruba drapeau aw	-1
+🇦🇽	9	flag aland islands drapeau iles ax	-1
+🇦🇿	9	flag azerbaijan drapeau azerbaidjan az	-1
+🇧🇦	9	flag bosnia herzegovina drapeau bosnie herzegovine ba	-1
+🇧🇧	9	flag barbados drapeau barbade bb	-1
+🇧🇩	9	flag bangladesh drapeau bd	-1
+🇧🇪	9	flag belgium drapeau belgique be	-1
+🇧🇫	9	flag burkina faso drapeau bf	-1
+🇧🇬	9	flag bulgaria drapeau bulgarie bg	-1
+🇧🇭	9	flag bahrain drapeau bahrein bh	-1
+🇧🇮	9	flag burundi drapeau bi	-1
+🇧🇯	9	flag benin drapeau bj	-1
+🇧🇱	9	flag st barthelemy drapeau saint bl	-1
+🇧🇲	9	flag bermuda drapeau bermudes bm	-1
+🇧🇳	9	flag brunei drapeau bn	-1
+🇧🇴	9	flag bolivia drapeau bolivie bo	-1
+🇧🇶	9	flag caribbean netherlands drapeau pays bas caribeens bq	-1
+🇧🇷	9	flag brazil drapeau bresil br	-1
+🇧🇸	9	flag bahamas drapeau bs	-1
+🇧🇹	9	flag bhutan drapeau bhoutan bt	-1
+🇧🇻	9	flag bouvet island drapeau ile bv	-1
+🇧🇼	9	flag botswana drapeau bw	-1
+🇧🇾	9	flag belarus drapeau bielorussie by	-1
+🇧🇿	9	flag belize drapeau bz	-1
+🇨🇦	9	flag canada drapeau ca	-1
+🇨🇨	9	flag cocos keeling islands drapeau iles cc	-1
+🇨🇩	9	flag congo kinshasa drapeau cd	-1
+🇨🇫	9	flag central african republic drapeau republique centrafricaine cf	-1
+🇨🇬	9	flag congo brazzaville drapeau cg	-1
+🇨🇭	9	flag switzerland drapeau suisse ch	-1
+🇨🇮	9	flag cote ivoire drapeau ci	-1
+🇨🇰	9	flag cook islands drapeau iles ck	-1
+🇨🇱	9	flag chile drapeau chili cl	-1
+🇨🇲	9	flag cameroon drapeau cameroun cm	-1
+🇨🇳	9	flag china drapeau chine cn	-1
+🇨🇴	9	flag colombia drapeau colombie co	-1
+🇨🇵	9	flag clipperton island drapeau ile cp	-1
+🇨🇶	9	flag sark drapeau sercq cq	-1
+🇨🇷	9	flag costa rica drapeau cr	-1
+🇨🇺	9	flag cuba drapeau cu	-1
+🇨🇻	9	flag cape verde drapeau cap vert cv	-1
+🇨🇼	9	flag curacao drapeau cw	-1
+🇨🇽	9	flag christmas island drapeau ile cx	-1
+🇨🇾	9	flag cyprus drapeau chypre cy	-1
+🇨🇿	9	flag czechia drapeau tchequie cz	-1
+🇩🇪	9	flag germany drapeau allemagne	-1
+🇩🇬	9	flag diego garcia drapeau dg	-1
+🇩🇯	9	flag djibouti drapeau dj	-1
+🇩🇰	9	flag denmark drapeau danemark dk	-1
+🇩🇲	9	flag dominica drapeau dominique dm	-1
+🇩🇴	9	flag dominican republic drapeau republique dominicaine do	-1
+🇩🇿	9	flag algeria drapeau algerie dz	-1
+🇪🇦	9	flag ceuta melilla drapeau ea	-1
+🇪🇨	9	flag ecuador drapeau equateur ec	-1
+🇪🇪	9	flag estonia drapeau estonie ee	-1
+🇪🇬	9	flag egypt drapeau egypte eg	-1
+🇪🇭	9	flag western sahara drapeau occidental eh	-1
+🇪🇷	9	flag eritrea drapeau erythree er	-1
+🇪🇸	9	flag spain drapeau espagne es	-1
+🇪🇹	9	flag ethiopia drapeau ethiopie	-1
+🇪🇺	9	flag european union drapeau europeenne eu	-1
+🇫🇮	9	flag finland drapeau finlande fi	-1
+🇫🇯	9	flag fiji drapeau fidji fj	-1
+🇫🇰	9	flag falkland islands drapeau iles malouines fk	-1
+🇫🇲	9	flag micronesia drapeau micronesie fm	-1
+🇫🇴	9	flag faroe islands drapeau iles feroe fo	-1
+🇫🇷	9	flag france drapeau fr	-1
+🇬🇦	9	flag gabon drapeau ga	-1
+🇬🇧	9	flag united kingdom drapeau royaume uni gb	-1
+🇬🇩	9	flag grenada drapeau grenade gd	-1
+🇬🇪	9	flag georgia drapeau georgie ge	-1
+🇬🇫	9	flag french guiana drapeau guyane francaise gf	-1
+🇬🇬	9	flag guernsey drapeau guernesey gg	-1
+🇬🇭	9	flag ghana drapeau gh	-1
+🇬🇮	9	flag gibraltar drapeau gi	-1
+🇬🇱	9	flag greenland drapeau groenland gl	-1
+🇬🇲	9	flag gambia drapeau gambie gm	-1
+🇬🇳	9	flag guinea drapeau guinee gn	-1
+🇬🇵	9	flag guadeloupe drapeau gp	-1
+🇬🇶	9	flag equatorial guinea drapeau guinee equatoriale gq	-1
+🇬🇷	9	flag greece drapeau grece gr	-1
+🇬🇸	9	flag south georgia sandwich islands drapeau georgie sud iles gs	-1
+🇬🇹	9	flag guatemala drapeau gt	-1
+🇬🇺	9	flag guam drapeau gu	-1
+🇬🇼	9	flag guinea bissau drapeau guinee gw	-1
+🇬🇾	9	flag guyana drapeau gy	-1
+🇭🇰	9	flag hong kong sar china drapeau chinoise hk	-1
+🇭🇲	9	flag heard island mcdonald islands drapeau iles macdonald hm	-1
+🇭🇳	9	flag honduras drapeau hn	-1
+🇭🇷	9	flag croatia drapeau croatie hr	-1
+🇭🇹	9	flag haiti drapeau ht	-1
+🇭🇺	9	flag hungary drapeau hongrie hu	-1
+🇮🇨	9	flag canary islands drapeau iles canaries ic	-1
+🇮🇩	9	flag indonesia drapeau indonesie id	-1
+🇮🇪	9	flag ireland drapeau irlande ie	-1
+🇮🇱	9	flag israel drapeau il	-1
+🇮🇲	9	flag isle man drapeau ile im	-1
+🇮🇳	9	flag india drapeau inde	-1
+🇮🇴	9	flag british indian ocean territory drapeau territoire britannique indien io	-1
+🇮🇶	9	flag iraq drapeau irak iq	-1
+🇮🇷	9	flag iran drapeau ir	-1
+🇮🇸	9	flag iceland drapeau islande is	-1
+🇮🇹	9	flag italy drapeau italie it	-1
+🇯🇪	9	flag jersey drapeau je	-1
+🇯🇲	9	flag jamaica drapeau jamaique jm	-1
+🇯🇴	9	flag jordan drapeau jordanie jo	-1
+🇯🇵	9	flag japan drapeau japon jp	-1
+🇰🇪	9	flag kenya drapeau ke	-1
+🇰🇬	9	flag kyrgyzstan drapeau kirghizstan kg	-1
+🇰🇭	9	flag cambodia drapeau cambodge kh	-1
+🇰🇮	9	flag kiribati drapeau ki	-1
+🇰🇲	9	flag comoros drapeau comores km	-1
+🇰🇳	9	flag st kitts nevis drapeau saint christophe nieves kn	-1
+🇰🇵	9	flag north korea drapeau coree nord kp	-1
+🇰🇷	9	flag south korea drapeau coree sud kr	-1
+🇰🇼	9	flag kuwait drapeau koweit kw	-1
+🇰🇾	9	flag cayman islands drapeau iles caimans ky	-1
+🇰🇿	9	flag kazakhstan drapeau kz	-1
+🇱🇦	9	flag laos drapeau	-1
+🇱🇧	9	flag lebanon drapeau liban lb	-1
+🇱🇨	9	flag st lucia drapeau sainte lucie lc	-1
+🇱🇮	9	flag liechtenstein drapeau li	-1
+🇱🇰	9	flag sri lanka drapeau lk	-1
+🇱🇷	9	flag liberia drapeau lr	-1
+🇱🇸	9	flag lesotho drapeau ls	-1
+🇱🇹	9	flag lithuania drapeau lituanie lt	-1
+🇱🇺	9	flag luxembourg drapeau lu	-1
+🇱🇻	9	flag latvia drapeau lettonie lv	-1
+🇱🇾	9	flag libya drapeau libye ly	-1
+🇲🇨	9	flag monaco drapeau mc	-1
+🇲🇩	9	flag moldova drapeau moldavie md	-1
+🇲🇪	9	flag montenegro drapeau me	-1
+🇲🇫	9	flag st martin drapeau saint mf	-1
+🇲🇬	9	flag madagascar drapeau mg	-1
+🇲🇭	9	flag marshall islands drapeau iles mh	-1
+🇲🇰	9	flag north macedonia drapeau macedoine nord mk	-1
+🇲🇱	9	flag mali drapeau ml	-1
+🇲🇲	9	flag myanmar burma drapeau birmanie mm	-1
+🇲🇳	9	flag mongolia drapeau mongolie mn	-1
+🇲🇴	9	flag macao sar china drapeau chinoise mo	-1
+🇲🇵	9	flag northern mariana islands drapeau iles mariannes nord mp	-1
+🇲🇶	9	flag martinique drapeau mq	-1
+🇲🇷	9	flag mauritania drapeau mauritanie mr	-1
+🇲🇸	9	flag montserrat drapeau ms	-1
+🇲🇹	9	flag malta drapeau malte mt	-1
+🇲🇺	9	flag mauritius drapeau maurice mu	-1
+🇲🇻	9	flag maldives drapeau mv	-1
+🇲🇼	9	flag malawi drapeau mw	-1
+🇲🇽	9	flag mexico drapeau mexique mx	-1
+🇲🇾	9	flag malaysia drapeau malaisie my	-1
+🇲🇿	9	flag mozambique drapeau mz	-1
+🇳🇦	9	flag namibia drapeau namibie na	-1
+🇳🇨	9	flag new caledonia drapeau nouvelle caledonie nc	-1
+🇳🇪	9	flag niger drapeau ne	-1
+🇳🇫	9	flag norfolk island drapeau ile nf	-1
+🇳🇬	9	flag nigeria drapeau ng	-1
+🇳🇮	9	flag nicaragua drapeau ni	-1
+🇳🇱	9	flag netherlands drapeau pays bas nl	-1
+🇳🇴	9	flag norway drapeau norvege no	-1
+🇳🇵	9	flag nepal drapeau np	-1
+🇳🇷	9	flag nauru drapeau nr	-1
+🇳🇺	9	flag niue drapeau nu	-1
+🇳🇿	9	flag new zealand drapeau nouvelle zelande nz	-1
+🇴🇲	9	flag oman drapeau om	-1
+🇵🇦	9	flag panama drapeau pa	-1
+🇵🇪	9	flag peru drapeau perou pe	-1
+🇵🇫	9	flag french polynesia drapeau polynesie francaise pf	-1
+🇵🇬	9	flag papua new guinea drapeau papouasie nouvelle guinee pg	-1
+🇵🇭	9	flag philippines drapeau ph	-1
+🇵🇰	9	flag pakistan drapeau pk	-1
+🇵🇱	9	flag poland drapeau pologne pl	-1
+🇵🇲	9	flag st pierre miquelon drapeau saint pm	-1
+🇵🇳	9	flag pitcairn islands drapeau iles pn	-1
+🇵🇷	9	flag puerto rico drapeau porto pr	-1
+🇵🇸	9	flag palestinian territories drapeau territoires palestiniens ps	-1
+🇵🇹	9	flag portugal drapeau pt	-1
+🇵🇼	9	flag palau drapeau palaos pw	-1
+🇵🇾	9	flag paraguay drapeau py	-1
+🇶🇦	9	flag qatar drapeau qa	-1
+🇷🇪	9	flag reunion drapeau re	-1
+🇷🇴	9	flag romania drapeau roumanie ro	-1
+🇷🇸	9	flag serbia drapeau serbie rs	-1
+🇷🇺	9	flag russia drapeau russie ru	-1
+🇷🇼	9	flag rwanda drapeau rw	-1
+🇸🇦	9	flag saudi arabia drapeau arabie saoudite sa	-1
+🇸🇧	9	flag solomon islands drapeau iles salomon sb	-1
+🇸🇨	9	flag seychelles drapeau sc	-1
+🇸🇩	9	flag sudan drapeau soudan sd	-1
+🇸🇪	9	flag sweden drapeau suede se	-1
+🇸🇬	9	flag singapore drapeau singapour sg	-1
+🇸🇭	9	flag st helena ascension tristan da cunha drapeau sainte helene sh	-1
+🇸🇮	9	flag slovenia drapeau slovenie si	-1
+🇸🇯	9	flag svalbard jan mayen drapeau sj	-1
+🇸🇰	9	flag slovakia drapeau slovaquie sk	-1
+🇸🇱	9	flag sierra leone drapeau sl	-1
+🇸🇲	9	flag san marino drapeau saint marin sm	-1
+🇸🇳	9	flag senegal drapeau sn	-1
+🇸🇴	9	flag somalia drapeau somalie so	-1
+🇸🇷	9	flag suriname drapeau sr	-1
+🇸🇸	9	flag south sudan drapeau soudan sud ss	-1
+🇸🇹	9	flag sao tome principe drapeau st	-1
+🇸🇻	9	flag el salvador drapeau sv	-1
+🇸🇽	9	flag sint maarten drapeau saint martin partie neerlandaise sx	-1
+🇸🇾	9	flag syria drapeau syrie sy	-1
+🇸🇿	9	flag eswatini drapeau sz	-1
+🇹🇦	9	flag tristan da cunha drapeau ta	-1
+🇹🇨	9	flag turks caicos islands drapeau iles turques caiques tc	-1
+🇹🇩	9	flag chad drapeau tchad td	-1
+🇹🇫	9	flag french southern antarctic lands drapeau terres australes francaises tf	-1
+🇹🇬	9	flag togo drapeau tg	-1
+🇹🇭	9	flag thailand drapeau thailande th	-1
+🇹🇯	9	flag tajikistan drapeau tadjikistan tj	-1
+🇹🇰	9	flag tokelau drapeau tk	-1
+🇹🇱	9	flag timor leste drapeau oriental tl	-1
+🇹🇲	9	flag turkmenistan drapeau tm	-1
+🇹🇳	9	flag tunisia drapeau tunisie tn	-1
+🇹🇴	9	flag tonga drapeau to	-1
+🇹🇷	9	flag turkiye drapeau turquie tr	-1
+🇹🇹	9	flag trinidad tobago drapeau trinite tt	-1
+🇹🇻	9	flag tuvalu drapeau tv	-1
+🇹🇼	9	flag taiwan drapeau tw	-1
+🇹🇿	9	flag tanzania drapeau tanzanie tz	-1
+🇺🇦	9	flag ukraine drapeau ua	-1
+🇺🇬	9	flag uganda drapeau ouganda ug	-1
+🇺🇲	9	flag outlying islands drapeau iles mineures eloignees etats unis um	-1
+🇺🇳	9	flag united nations drapeau unies	-1
+🇺🇸	9	flag united states drapeau etats unis us	-1
+🇺🇾	9	flag uruguay drapeau uy	-1
+🇺🇿	9	flag uzbekistan drapeau ouzbekistan uz	-1
+🇻🇦	9	flag vatican city drapeau etat cite va	-1
+🇻🇨	9	flag st vincent grenadines drapeau saint vc	-1
+🇻🇪	9	flag venezuela drapeau ve	-1
+🇻🇬	9	flag british virgin islands drapeau iles vierges britanniques vg	-1
+🇻🇮	9	flag virgin islands drapeau iles vierges etats unis vi	-1
+🇻🇳	9	flag vietnam drapeau viet nam vn	-1
+🇻🇺	9	flag vanuatu drapeau vu	-1
+🇼🇫	9	flag wallis futuna drapeau wf	-1
+🇼🇸	9	flag samoa drapeau ws	-1
+🇽🇰	9	flag kosovo drapeau xk	-1
+🇾🇪	9	flag yemen drapeau ye	-1
+🇾🇹	9	flag mayotte drapeau yt	-1
+🇿🇦	9	flag south africa drapeau afrique sud za	-1
+🇿🇲	9	flag zambia drapeau zambie zm	-1
+🇿🇼	9	flag zimbabwe drapeau zw	-1
+🏴󠁧󠁢󠁥󠁮󠁧󠁿	9	flag england drapeau angleterre gbeng	-1
+🏴󠁧󠁢󠁳󠁣󠁴󠁿	9	flag scotland drapeau ecosse gbsct	-1
+🏴󠁧󠁢󠁷󠁬󠁳󠁿	9	flag wales drapeau pays galles gbwls	-1

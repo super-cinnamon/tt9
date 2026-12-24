@@ -121,6 +121,8 @@
 	<string name="function_reassign">Réattribuer</string>
 	<string name="function_add_word">Ajouter un mot</string>
 	<string name="function_show_emojis">Afficher les emojis</string>
+	<string name="function_emoji_search">Rechercher un emoji</string>
+	<string name="emoji_search_not_available">La recherche d’emojis n’est pas disponible.</string>
 	<string name="function_show_settings">Afficher les paramètres</string>
 	<string name="function_redo">Restaurer (Redo)</string>
 	<string name="function_voice_input">Saisie vocale</string>

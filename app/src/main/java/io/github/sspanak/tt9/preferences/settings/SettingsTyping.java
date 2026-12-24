@@ -95,6 +95,40 @@ class SettingsTyping extends SettingsMindReading {
 		return prefs.getBoolean("pref_predict_top_words", true);
 	}
 
+	private static final String RECENT_EMOJIS = "pref_recent_emojis";
+	private static final int RECENT_EMOJIS_MAX = 30;
+
+	@NonNull
+	public java.util.ArrayList<String> getRecentEmojis() {
+		java.util.ArrayList<String> recent = new java.util.ArrayList<>();
+		String saved = prefs.getString(RECENT_EMOJIS, "");
+		if (saved == null || saved.isEmpty()) {
+			return recent;
+		}
+
+		for (String emoji : saved.split(" ")) {
+			if (!emoji.isEmpty()) {
+				recent.add(emoji);
+			}
+		}
+		return recent;
+	}
+
+	public void addRecentEmoji(@Nullable String emoji) {
+		if (emoji == null || emoji.trim().isEmpty() || emoji.contains(" ")) {
+			return;
+		}
+
+		java.util.ArrayList<String> recent = getRecentEmojis();
+		recent.remove(emoji);
+		recent.add(0, emoji);
+		while (recent.size() > RECENT_EMOJIS_MAX) {
+			recent.remove(recent.size() - 1);
+		}
+
+		getPrefsEditor().putString(RECENT_EMOJIS, String.join(" ", recent)).apply();
+	}
+
 	public boolean getAutoCorrectPredictive() {
 		return getPredictiveMode() && prefs.getBoolean("pref_autocorrect_predictive", true);
 	}

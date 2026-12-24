@@ -37,6 +37,10 @@ public class InputModeKind {
 		);
 	}
 
+	public static boolean isEmojiSearch(InputMode mode) {
+		return mode instanceof ModeEmojiSearch;
+	}
+
 	public static boolean isRecomposing(InputMode mode) {
 		return mode instanceof ModeRecomposing;
 	}

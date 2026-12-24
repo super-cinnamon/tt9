@@ -286,6 +286,8 @@
 	<string name="function_next_mode">Next Input Mode</string>
 	<string name="function_select_keyboard">Select Keyboard</string>
 	<string name="function_show_emojis">Show Emojis</string>
+	<string name="function_emoji_search">Emoji Search</string>
+	<string name="emoji_search_not_available">Emoji Search is not available.</string>
 	<string name="function_show_settings">Show Settings</string>
 	<string name="function_toggle_predictive_mode">Toggle predictive mode</string>
 	<string name="function_txt_select_all">Select all</string>

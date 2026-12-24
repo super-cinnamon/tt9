@@ -27,6 +27,7 @@ import io.github.sspanak.tt9.ime.helpers.TextSelection;
 import io.github.sspanak.tt9.ime.mindreader.MindReader;
 import io.github.sspanak.tt9.ime.modes.InputMode;
 import io.github.sspanak.tt9.ime.modes.InputModeKind;
+import io.github.sspanak.tt9.ime.modes.ModeEmojiSearch;
 import io.github.sspanak.tt9.languages.Language;
 import io.github.sspanak.tt9.languages.LanguageCollection;
 import io.github.sspanak.tt9.languages.LanguageKind;
@@ -190,6 +191,11 @@ public abstract class TypingHandler extends KeyPadHandler {
 		suggestionOps.cancelDelayedAccept();
 		resetKeyRepeat();
 
+		if (InputModeKind.isEmojiSearch(mInputMode)) {
+			onBackspaceEmojiSearch(repeat);
+			return true;
+		}
+
 		if (repeat == 0 && undoAutoCorrection()) {
 			return true;
 		}
@@ -259,6 +265,11 @@ public abstract class TypingHandler extends KeyPadHandler {
 		if (!mInputMode.onNumber(key, hold, repeat, surroundingChars)) {
 			forceShowWindow();
 			return false;
+		}
+
+		if (InputModeKind.isEmojiSearch(mInputMode)) {
+			statusBar.setText(mInputMode);
+			statusBar.setAccessibilityText(mInputMode);
 		}
 
 		if (mInputMode.shouldSelectNextSuggestion() && !mInputMode.noSuggestions()) {
@@ -494,6 +505,27 @@ public abstract class TypingHandler extends KeyPadHandler {
 		rejectedAutoCorrections.add(original.toLowerCase(mLanguage.getLocale()));
 		updateShiftStateDebounced(null, true, false);
 		return true;
+	}
+
+
+	/**
+	 * In Emoji Search, Backspace deletes the last key of the search. When there is nothing to
+	 * delete, it closes the search without typing anything.
+	 */
+	private void onBackspaceEmojiSearch(int repeat) {
+		if (repeat > 0) {
+			return; // do not close the search accidentally when holding Backspace
+		}
+
+		if (mInputMode.onBackspace()) {
+			statusBar.setText(mInputMode);
+			statusBar.setAccessibilityText(mInputMode);
+			getSuggestions(0, null, null);
+			return;
+		}
+
+		suggestionOps.clear(); // remove the emoji preview from the text field
+		((ModeEmojiSearch) mInputMode).finish();
 	}
 
 

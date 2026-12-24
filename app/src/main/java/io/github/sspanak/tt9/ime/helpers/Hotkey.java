@@ -17,6 +17,7 @@ import io.github.sspanak.tt9.commands.CmdBackspace;
 import io.github.sspanak.tt9.commands.CmdCommandPalette;
 import io.github.sspanak.tt9.commands.CmdEditText;
 import io.github.sspanak.tt9.commands.CmdEditWord;
+import io.github.sspanak.tt9.commands.CmdEmojiSearch;
 import io.github.sspanak.tt9.commands.CmdFilterClear;
 import io.github.sspanak.tt9.commands.CmdFilterSuggestions;
 import io.github.sspanak.tt9.commands.CmdHideKeyboard;
@@ -55,6 +56,7 @@ public class Hotkey {
 		defaults.put(CmdSelectKeyboard.ID, R.integer.hotkey_select_keyboard);
 		defaults.put(CmdShift.ID, R.integer.hotkey_shift);
 		defaults.put(CmdShowEmojis.ID, R.integer.hotkey_show_emojis);
+		defaults.put(CmdEmojiSearch.ID, R.integer.hotkey_emoji_search);
 		defaults.put(CmdShowSettings.ID, R.integer.hotkey_show_settings);
 		defaults.put(CmdSpaceKorean.ID, R.integer.hotkey_space_korean);
 		defaults.put(CmdSuggestionNext.ID, R.integer.hotkey_next_suggestion);
