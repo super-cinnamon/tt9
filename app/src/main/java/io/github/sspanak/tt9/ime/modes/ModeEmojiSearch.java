@@ -16,7 +16,7 @@ import io.github.sspanak.tt9.util.chars.EmojiIndex;
 
 /**
  * A temporary mode for finding any emoji, started with the "Emoji Search" command.
- * - 2-9: type a keyword, like in Predictive mode (43278 = "heart", 9252 = "9alb", 26687 = "amour").
+ * - 2-9: type a keyword, like in Predictive mode (43278 = "heart", 925244 = "9albi", 26687 = "amour").
  * - 1: browse the categories (Recent, Smileys, People, Animals...).
  * - Left/Right: choose an emoji.
  * - OK: type it. 0: type it and a space.

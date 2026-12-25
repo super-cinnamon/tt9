@@ -16,7 +16,7 @@ import java.util.function.Predicate;
 
 /**
  * All Unicode emoji with English, French and Darija keywords, searchable with T9 key sequences.
- * For example, "43278" finds ❤️ (heart), "9252" finds ❤️ (9alb) and "2867" finds 😍 (amour).
+ * For example, "43278" finds ❤️ (heart), "925244" finds ❤️ (9albi) and "2867" finds 😍 (amour).
  * The data comes from res/raw/emoji_index.txt. Each line is: emoji TAB group TAB keywords.
  * <p>
  * This class has no Android dependencies, so it can be tested without a device. Checking whether
@@ -119,7 +119,7 @@ public class EmojiIndex {
 
 	/**
 	 * Converts a keyword to the keys one would press on a phone keypad: "heart" -> "43278".
-	 * Digits stay as they are, so Arabizi keywords work too: "9alb" -> "9252".
+	 * Digits stay as they are, so Arabizi keywords work too: "9albi" -> "925244".
 	 */
 	@NonNull
 	public static String toSequence(@NonNull String word) {

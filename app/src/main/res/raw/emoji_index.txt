@@ -1,36 +1,36 @@
 # emoji	group	keywords	popularity. Source: emojibase-data 18 (MIT), CLDR annotations (Unicode License) + Darija keywords
-😂	0	face tears joy visage riant larmes dhk dahk mdhk hhh hhhh crying feels funny haha happy hehe hilarious laugh lmao lol rofl roflmao tear content heureux joie mdr pleurer rire sourire emoticone	0
-❤️	0	red heart coeur rouge 9alb qalb hob 7ob kanbghik habibi 7bibi emotion love amour sentiment	1
-🤣	0	rolling floor laughing se rouler terre rire dhk dahk hhh hhhh crying face funny haha happy hehe hilarious joy laugh lmao lol rofl roflmao tear content drole hilare joyeux larmes mdr pleurer tordre visage qui rit emoticone	2
-👍	1	thumbs up pouce vers haut wakha wa5a mzyan safi good hand like thumb yes ok bien compris accord genial oui super	3
-😭	0	loudly crying face visage qui pleure chaudes larmes kanbki bka 7zin bawling cry sad sob tear tears unhappy larme malheureux pleurer pleurs sangloter triste emoticone	4
-🙏	1	folded hands mains priere chokran choukran 3afak inchallah appreciate ask beg blessed bow cmon five gesture hand high please pray thanks thx demander felicitations contre autre merci prier salut se taper dans main il te plait vous tope	5
-😘	0	face blowing kiss visage envoyant bisou bousa bosa adorbs bae flirt heart ily love lover miss muah romantic smooch xoxo you amour baiser bise coeur bonjour bonne nuit embrasser je aime qui fait emoticone	6
-🥰	0	smiling face hearts visage souriant coeurs kanbghik adore crush heart ily love romance smile you je aime adorer aimer amour beguin coeur smiley sourire	7
-😍	0	smiling face heart eyes visage souriant yeux forme coeur zwin zwina kanbghik 3jbni bae eye feels hearts ily kisses love romance romantic smile xoxo amour amoureux romantique sourire emoticone oeil	8
+😂	0	face tears joy visage riant larmes dhk mdhk nedhak hhh hhhh crying feels funny haha happy hehe hilarious laugh lmao lol rofl roflmao tear content heureux joie mdr pleurer rire sourire emoticone	0
+❤️	0	red heart coeur rouge 9albi qalbi hob 7ob nhabek n7abek habibi 7bibi emotion love amour sentiment	1
+🤣	0	rolling floor laughing se rouler terre rire dhk mdhk hhh hhhh crying face funny haha happy hehe hilarious joy laugh lmao lol rofl roflmao tear content drole hilare joyeux larmes mdr pleurer tordre visage qui rit emoticone	2
+👍	1	thumbs up pouce vers haut saha mlih wah good hand like thumb yes ok bien compris accord genial oui super	3
+😭	0	loudly crying face visage qui pleure chaudes larmes nbki 7zin bawling cry sad sob tear tears unhappy larme malheureux pleurer pleurs sangloter triste emoticone	4
+🙏	1	folded hands mains priere saha sahit ya3tik nchallah inchallah appreciate ask beg blessed bow cmon five gesture hand high please pray thanks thx demander felicitations contre autre merci prier salut se taper dans main il te plait vous tope	5
+😘	0	face blowing kiss visage envoyant bisou bousa adorbs bae flirt heart ily love lover miss muah romantic smooch xoxo you amour baiser bise coeur bonjour bonne nuit embrasser je aime qui fait emoticone	6
+🥰	0	smiling face hearts visage souriant coeurs nhabek n7abek adore crush heart ily love romance smile you je aime adorer aimer amour beguin coeur smiley sourire	7
+😍	0	smiling face heart eyes visage souriant yeux forme coeur zina chaba nhabek n7abek bae eye feels hearts ily kisses love romance romantic smile xoxo amour amoureux romantique sourire emoticone oeil	8
 😊	0	smiling face eyes visage souriant yeux rieurs farhan fer7an blush eye glad satisfied smile content heureux rougir satisfait sourire qui rougit souriants emoticone oeil	9
-🎉	6	party popper cotillons mbrok mabrouk awesome birthday celebrate celebration excited hooray tada woohoo anniversaire fete super	10
+🎉	6	party popper cotillons mabrouk mbrouk awesome birthday celebrate celebration excited hooray tada woohoo anniversaire fete super	10
 😁	0	beaming face smiling eyes visage souriant yeux rieurs eye grin grinning happy nice smile teeth content dents grand sourire heureux toutes ses super souriants emoticone	11
 💕	0	two hearts deux coeurs anniversary date dating emotion heart ily kisses love loving xoxo amour anniversaire roses petits rendez vous sentiment	12
 🥺	0	pleading face visage implorant begging big eyes mercy not please pretty puppy sad why embarrasse excuse gros yeux pardon pitie supplication supplie il te plait chiens battus	13
 😅	0	grinning face sweat visage souriant goutte sueur hhh cold dejected excited mouth nervous open smile smiling stress stressed excite froid sourire nerveux stresse sueurs froides emoticone	14
-🔥	5	fire feu nari nar wa3r wa3er af burn flame hot lit litaf tool allumer bruler chaud flamme fournaise incendie	15
+🔥	5	fire feu nar af burn flame hot lit litaf tool allumer bruler chaud flamme fournaise incendie	15
 ☺️	0	smiling face visage souriant happy outlined relaxed smile content decontracte detendu heureux sourire yeux fermes emoticone	16
-🤦	1	person facepalming personne paume visage yarbi again bewilder disbelief exasperation facepalm no not oh omg shock smh drame femme geste incroyable incredulite peux plus main pas possible	17
+🤦	1	person facepalming personne paume visage yarabi again bewilder disbelief exasperation facepalm no not oh omg shock smh drame femme geste incroyable incredulite peux plus main pas possible	17
 ♥️	6	heart suit coeur cartes card emotion game hearts jouer couleur jeu rouge	18
 🤷	1	person shrugging personne qui hausse epaules doubt dunno guess idk ignorance indifference knows maybe shrug whatever who aucune idee est comme ca doute femme haussement je ne sais pas peut etre que faire sait	19
-🙄	0	face rolling eyes visage roulant yeux safi eyeroll shade ugh whatever agace excede incredulite roulement qui leve ciel roule emoticone	20
+🙄	0	face rolling eyes visage roulant yeux yezzi barka berk eyeroll shade ugh whatever agace excede incredulite roulement qui leve ciel roule emoticone	20
 😆	0	grinning squinting face visage souriant yeux plisses closed eyes haha hahaha happy laugh lol mouth open rofl smile smiling ahah bouche content mdr rire sourire ouverte fermes emoticone	21
-🤗	0	smiling face open hands visage qui fait calin 3n9a 3naq hug hugging gentil mains emoticone	22
+🤗	0	smiling face open hands visage qui fait calin 3ne9 hug hugging gentil mains emoticone	22
 😉	0	winking face visage faisant clin oeil flirt heartbreaker sexy slide tease wink winks blague flirter plaisanter emoticone	23
 🎂	4	birthday cake gateau anniversaire bday celebration dessert happy pastry sweet bougies fete gouter joyeux nourriture patisserie	24
-🤔	0	thinking face visage pleine reflexion kanfker fkr chin consider hmm ponder pondering wondering hum mediter penser reflechir emoticone	25
+🤔	0	thinking face visage pleine reflexion nkhamem chin consider hmm ponder pondering wondering hum mediter penser reflechir emoticone	25
 👏	1	clapping hands applaudissements applause approval awesome clap congrats congratulations excited good great hand homie job nice prayed well yay bien joue bon travail bravo formidable felicitations geste mains qui applaudissent super	26
-🙂	0	slightly smiling face visage leger sourire mzyan happy smile content heureux souriant emoticone	27
-😳	0	flushed face visage qui rougit 7chma amazed awkward crazy dazed dead disbelief embarrassed geez heat hot impressed jeez what wow chaud comment gene impressionne incroyable incredule quoi rouge ebahi emoticone etonne	28
-🥳	0	partying face visage festif mbrok 3id bday birthday celebrate celebration excited happy hat hooray horn party anniversaire chapeau pointu fete heureux hourra joyeux sifflet youpi emoticone	29
-😎	0	smiling face sunglasses visage lunettes soleil wa3r awesome beach bright bro chilling cool rad relaxed shades slay smile style swag win pose tranquille	30
-👌	1	ok hand safi mzyan nadi awesome bet dope fleek fosho got gotcha legit okay pinch rad sure sweet three compris accord geste main nickel parfait super tout va bien	31
+🙂	0	slightly smiling face visage leger sourire mlih happy smile content heureux souriant emoticone	27
+😳	0	flushed face visage qui rougit 7echma hechma amazed awkward crazy dazed dead disbelief embarrassed geez heat hot impressed jeez what wow chaud comment gene impressionne incroyable incredule quoi rouge ebahi emoticone etonne	28
+🥳	0	partying face visage festif mabrouk 3id bday birthday celebrate celebration excited happy hat hooray horn party anniversaire chapeau pointu fete heureux hourra joyeux sifflet youpi emoticone	29
+😎	0	smiling face sunglasses visage lunettes soleil chaba awesome beach bright bro chilling cool rad relaxed shades slay smile style swag win pose tranquille	30
+👌	1	ok hand mlih nichan awesome bet dope fleek fosho got gotcha legit okay pinch rad sure sweet three compris accord geste main nickel parfait super tout va bien	31
 💜	0	purple heart coeur violet bestest emotion ily love amour sentiment	32
 😔	0	pensive face visage pensif awful bored dejected died disappointed losing lost sad sucks abattu decu horrible mort perdu triste emoticone	33
 💪	1	flexed biceps contracte 9wi qwi arm beast bench bodybuilder bro curls flex gains gym jacked muscle press ripped strong weightlift bd bande dessinee bodybuilding corps culturisme entrainement exercice force halterophilie muscles soulever	34
@@ -39,20 +39,20 @@
 👀	1	eyes yeux body eye face googly look looking omg peep see seeing chercher corps coup oeil regarder visage voir	37
 😋	0	face savoring food miam bnin bnina delicious eat full hungry savor smile smiling tasty um yum yummy bon content delicieux faim heureux langue manger savourer sourire visage souriant qui tire emoticone	38
 😏	0	smirking face visage sourire malin boss dapper flirt homie kidding leer shade slick sly smirk smug snicker suave suspicious swag arrogant charmeur ricaner ruse suffisant suspicieux seducteur emoticone	39
-😢	0	crying face visage qui pleure 7zin hzin bka awful cry feels miss sad tear triste unhappy horrible larme larmes malheureux pleurer emoticone	40
+😢	0	crying face visage qui pleure 7zin hzin nbki awful cry feels miss sad tear triste unhappy horrible larme larmes malheureux pleurer emoticone	40
 👉	1	backhand index pointing right main pointant droite finger hand point doigt pointe vers	41
 💗	0	growing heart coeur grandissant emotion excited heartpulse ily kisses muah nervous pulse xoxo amour battant qui bat pulsations sentiment	42
 😩	0	weary face visage epuise crying fail feels hungry mad nooo sad sleepy tired unhappy faim fatigue mecontent non pleurer sommeil triste las echec emoticone	43
-💯	0	hundred points cent mzyan true agree clearly definitely faithful fleek full keep perfect point score truth yup	44
+💯	0	hundred points cent mlih true agree clearly definitely faithful fleek full keep perfect point score truth yup	44
 🌹	3	rose beauty elegant flower love plant red valentine saint valentin amour beaute fleur plante rouge	45
 💞	0	revolving hearts coeurs qui tournent adorbs anniversary emotion heart amour anniversaire deux sentiment tourbillon	46
 🎈	6	balloon ballon gonflable birthday celebrate celebration anniversaire baudruche fete	47
 💙	0	blue heart coeur bleu emotion ily love romance amour sentiment	48
 😃	0	grinning face big eyes visage souriant grands yeux awesome grin happy mouth open smile smiling teeth yay content dents formidable grand sourire heureux super tres bouche ouverte emoticone	49
-😡	0	enraged face visage boudeur m9l9 mqlq ghadab anger angry feels mad maddening pouting rage red shade unhappy upset colere exaspere furieux fache mecontent rageur rouge sourcils fronces emoticone enerve	50
+😡	0	enraged face visage boudeur za3fan m9ele9 mqalaq anger angry feels mad maddening pouting rage red shade unhappy upset colere exaspere furieux fache mecontent rageur rouge sourcils fronces emoticone enerve	50
 💐	3	bouquet anniversary birthday date flower love plant romance amoureux anniversaire fleur fleurs plante rendez vous roses	51
 😜	0	winking face tongue visage qui tire langue fait clin oeil crazy epic eye funny joke loopy nutty party stuck out wacky weirdo wink yolo amusant blague fou loufoque marrant rigolo emoticone	52
-🙈	0	see no evil monkey singe ne rien voir 7chma 7chouma embarrassed face forbidden forgot gesture hide omg prohibited scared secret smh watch animal cache effraye embarras geste gene interdit pas non omd oubli peur vu entendu visage yeux	53
+🙈	0	see no evil monkey singe ne rien voir 7echma hechma embarrassed face forbidden forgot gesture hide omg prohibited scared secret smh watch animal cache effraye embarras geste gene interdit pas non omd oubli peur vu entendu visage yeux	53
 🤞	1	crossed fingers doigts croises cross finger hand luck bonne chance main	54
 😄	0	grinning face smiling eyes visage tres souriant yeux rieurs eye grin happy laugh lol mouth open smile content grand sourire heureux joyeux mdr rire mignon bouche ouverte souriants emoticone	55
 🤤	0	drooling face visage qui bave baver delicieux mmh emoticone	56
@@ -63,14 +63,14 @@
 💋	0	kiss mark trace rouge levres dating emotion heart kissing lips romance sexy baiser bise bisou bouche embrasser rendez vous	61
 💀	0	skull crane body dead death face fairy fairytale lmao monster tale yolo corps fantastique je suis mort squelette tete visage	62
 👇	1	backhand index pointing down main pointant vers bas finger hand point doigt montrer	63
-💔	0	broken heart coeur brise 9alb mjrouh 7zin break crushed emotion heartbroken lonely sad amour malheureux sentiment separe triste	64
+💔	0	broken heart coeur brise 9albi mjrouh 7zin break crushed emotion heartbroken lonely sad amour malheureux sentiment separe triste	64
 😌	0	relieved face visage soulage calm peace relief zen calme soulagement serenite emoticone	65
 💓	0	beating heart coeur battant cardio emotion heartbeat ily love pulsating pulse amour qui bat pulsations sentiment	66
 🤩	0	star struck visage etoiles place yeux excited eyes face grinning smile starry eyed wow grand sourire heureux presse surexcite tete etoile dans	67
 🙃	0	upside down face tete envers hehe smile incroyable renversee visage emoticone	68
 😬	0	grimacing face visage grimacant awk awkward dentist grimace grinning smile smiling dents gene rien sourire emoticone	69
-😱	0	face screaming fear visage qui hurle peur nari 5ayf khayf epic fearful munch scared scream screamer shocked surprised woah choque cri effraye omd surpris terreur	70
-😴	0	sleeping face visage somnolent n3as n3ass bed bedtime good goodnight nap night sleep tired whatever yawn zzz bonne nuit coucher dormir endormi fatigue sieste sommeil emoticone	71
+😱	0	face screaming fear visage qui hurle peur khle3t khalt epic fearful munch scared scream screamer shocked surprised woah choque cri effraye omd surpris terreur	70
+😴	0	sleeping face visage somnolent n3ass r9od ragued bed bedtime good goodnight nap night sleep tired whatever yawn zzz bonne nuit coucher dormir endormi fatigue sieste sommeil emoticone	71
 🤭	0	face hand over mouth visage main bouche giggle giggling oops realization secret shock sudden surprise whoops malin oups rigole devant	72
 😐	0	neutral face visage neutre awkward blank deadpan expressionless fine jealous meh oh shade straight unamused unhappy unimpressed whatever gene ni chaud froid pas drole peu importe rester marbre sans commentaires rire expression emoticone	73
 🌞	5	sun face soleil visage beach bright day heat shine sunny sunshine weather chaleur chaud ensoleille jour lumiere meteo plage rayon eclatant	74
@@ -84,9 +84,9 @@
 🥵	0	hot face visage rouge chaud dying feverish heat panting red faced stroke sweating tongue chaleur coup fievre sue suer toute transpiration trop tout	82
 😞	0	disappointed face visage decu awful blame dejected fail losing sad unhappy abattu affreux decourage malheureux tort triste emoticone	83
 💚	0	green heart coeur vert emotion ily love romantic amour sentiment	84
-☀️	5	sun soleil chms chams bright rays space sunny weather beau temps brillant espace grand meteo rayons	85
+☀️	5	sun soleil chems bright rays space sunny weather beau temps brillant espace grand meteo rayons	85
 🖤	0	black heart coeur noir evil wicked	86
-💰	7	money bag sac plein argent flous flouss bank bet billion cash cost dollar gold million moneybag paid paying pot rich win avare banque parier payer	87
+💰	7	money bag sac plein argent drahem dra7em bank bet billion cash cost dollar gold million moneybag paid paying pot rich win avare banque parier payer	87
 😚	0	kissing face closed eyes visage faisant bisou yeux fermes bae blush date dating eye flirt ily kisses smooches xoxo baiser bise embrasser rougir qui fait rougissant emoticone	88
 👑	7	crown couronne clothing family king medieval queen royal royalty win accessoire famille royale monarchie monarque reine roi royaute succes vetements	89
 🎁	6	wrapped gift cadeau birthday bow box celebration christmas present surprise noel anniversaire emballe fete noeud	90
@@ -97,20 +97,20 @@
 🥴	0	woozy face visage emeche dizzy drunk eyes intoxicated mouth tipsy uneven wavy bouche ondulee bourre bourree dans vapes hebete pas clair pompette rond saoul souler tete qui tourne	95
 👈	1	backhand index pointing left main pointant gauche finger hand point doigt pointe vers	96
 💩	0	pile poo tas crotte bs comic doo dung face fml monster poop smelly smh stink stinks stinky turd bd bande dessinee caca dessin excrement odeur popo puer sentir mauvais visage	97
-✅	8	check mark button bouton coche checked checkmark complete completed done fixed tick ok carre blanche marque oui selection termine voila	98
-👋	1	waving hand signe main salam slm bslama beslama bye cya g2g greetings gtg hello hey hi later outtie ttfn ttyl wave yo you revoir bonjour coucou il quelqu qui salue salut bientot plus tard	99
+✅	8	check mark button bouton coche saha checked checkmark complete completed done fixed tick ok carre blanche marque oui selection termine voila	98
+👋	1	waving hand signe main salam slm bslama besslama bye cya g2g greetings gtg hello hey hi later outtie ttfn ttyl wave yo you revoir bonjour coucou il quelqu qui salue salut bientot plus tard	99
 🌷	3	tulip tulipe blossom flower growth plant bourgeon fleur plante printemps	100
-😤	0	face steam from nose visage fumee sortant narines m9l9 anger angry feels fume fuming furious fury mad triumph unhappy won colere fache mecontent triomphe victoire emoticone enerve	101
-🤍	0	white heart coeur blanc 9alb	102
+😤	0	face steam from nose visage fumee sortant narines za3fan anger angry feels fume fuming furious fury mad triumph unhappy won colere fache mecontent triomphe victoire emoticone enerve	101
+🤍	0	white heart coeur blanc	102
 🤝	1	handshake poignee main agreement deal hand meeting shake accord mains marche conclu presentation rencontre serrer	103
 😥	0	sad but relieved face visage triste mais soulage anxious call close complicated disappointed not sweat time whew decu ouf pfiou sueur emoticone	104
 😓	0	downcast face sweat visage demoralise goutte sueur close cold feels headache nervous sad scared yikes froide mal tete migraine mince ouf peur triste sueurs froides emoticone	105
-🌙	5	crescent moon croissant lune ramadan ramdan 3id space espace nuit	106
-🍵	4	teacup without handle tasse atay ataye kas beverage cup drink oolong tea boisson sans anse	107
-☕	4	hot beverage boisson chaude 9ahwa qahwa kahwa cafe caffeine chai coffee drink morning steaming tea cafeine matin	108
-🇲🇦	9	flag morocco drapeau maroc lmghrib maghrib mghrib ma	109
-🤲	1	palms up together paume contre doigts vers haut du3a dua cupped hands pray prayer wish esperer mains paumes ensemble prier priere	110
-⚽	6	soccer ball ballon football kora futbol sport balle	111
+🌙	5	crescent moon croissant lune ramdan ramadan 3id space espace nuit	106
+🍵	4	teacup without handle tasse atay tay kas beverage cup drink oolong tea boisson sans anse	107
+☕	4	hot beverage boisson chaude kahwa 9ahwa qahwa cafe caffeine chai coffee drink morning steaming tea cafeine matin	108
+🇩🇿	9	flag algeria drapeau algerie dzayer djazair dzair bled lbled khadra lkhadra dz	109
+🤲	1	palms up together paume contre doigts vers haut du3a cupped dua hands pray prayer wish esperer mains paumes ensemble prier priere	110
+⚽	6	soccer ball ballon football koura match khadra lkhadra futbol sport balle	111
 😪	0	sleepy face visage endormi crying good night sad sleep sleeping tired fatigue larme pleurer sommeil triste emoticone	112
 😮	0	face open mouth visage bouche ouverte believe forgot omg shocked surprised sympathy unbelievable unreal whoa wow you bee choque incroyable omd oubli surpris etonne emoticone epate	113
 😛	0	face tongue visage qui tire langue awesome cool nice party stuck out sweet genial super emoticone	114
@@ -620,7 +620,7 @@
 🐗	3	boar sanglier animal pig game thrones	-1
 🐽	3	pig nose groin animal face farm smell snout cochon ferme flair museau porc sentir tete	-1
 🐏	3	ram belier aries animal horns male sheep zodiac zoo astrologie corne ferme horoscope mouton zodiaque	-1
-🐑	3	ewe mouton 7awli hawli 3id animal baa farm female fluffy lamb sheep wool brebis beler doux ferme laine lait	-1
+🐑	3	ewe mouton kebch 3id animal baa farm female fluffy lamb sheep wool brebis beler doux ferme laine lait	-1
 🐐	3	goat chevre capricorn animal farm milk zodiac capricorne astrologie ferme fromage horoscope lait zodiaque	-1
 🐪	3	camel dromadaire animal desert dromedary hump one bosse	-1
 🐫	3	two hump camel chameau animal bactrian desert bosse deux bosses	-1
@@ -781,7 +781,7 @@
 🫛	4	pea pod cosse petits pois beans beanstalk edamame legume soybean vegetable veggie feve haricot legumineuse soja	-1
 🍄‍🟫	4	brown mushroom champignon marron food fungi fungus nature pizza portobello shiitake shroom spore sprout toppings truffle vegetable vegetarian veggie automne brun cepe fongus nourriture	-1
 🫜	4	root vegetable legume racine beet food garden radish salad turnip vegetarian betterave jardin navet	-1
-🍞	4	bread pain khobz 5obz carbs food grain loaf restaurant toast wheat miche nourriture mie	-1
+🍞	4	bread pain khobz kesra carbs food grain loaf restaurant toast wheat miche nourriture mie	-1
 🥐	4	croissant bread breakfast crescent food french roll nourriture pain petit dejeuner viennoiserie	-1
 🥖	4	baguette bread food french nourriture pain	-1
 🫓	4	flatbread galette arepa bread food gordita lavash naan pita nourriture pain plat	-1
@@ -959,7 +959,7 @@
 🚔	5	oncoming police car voiture face qui arrive vehicule	-1
 🚕	5	taxi cab cabbie car drive vehicle yellow moyen transport jaune uber vehicule	-1
 🚖	5	oncoming taxi face cab cabbie cars drove hail yellow joe new york jaune uber voiture	-1
-🚗	5	automobile voiture tomobil tonobil car driving vehicle conduire moyen transport voyage vehicule	-1
+🚗	5	automobile voiture tonobil tomobil loto car driving vehicle conduire moyen transport voyage vehicule	-1
 🚘	5	oncoming automobile voiture face car cars drove vehicle conduire moyen transport qui arrive voyage vehicule	-1
 🚙	5	sport utility vehicle vehicule utilitaire car drive recreational sportutility automobile conduire loisirs moyen transport voiture voyage	-1
 🛻	5	pickup truck pick up automobile car flatbed transportation auto camion benne camionnette plateau poids lourd transports vehicule	-1
@@ -1726,7 +1726,6 @@
 🇩🇰	9	flag denmark drapeau danemark dk	-1
 🇩🇲	9	flag dominica drapeau dominique dm	-1
 🇩🇴	9	flag dominican republic drapeau republique dominicaine do	-1
-🇩🇿	9	flag algeria drapeau algerie dz	-1
 🇪🇦	9	flag ceuta melilla drapeau ea	-1
 🇪🇨	9	flag ecuador drapeau equateur ec	-1
 🇪🇪	9	flag estonia drapeau estonie ee	-1
@@ -1804,6 +1803,7 @@
 🇱🇺	9	flag luxembourg drapeau lu	-1
 🇱🇻	9	flag latvia drapeau lettonie lv	-1
 🇱🇾	9	flag libya drapeau libye ly	-1
+🇲🇦	9	flag morocco drapeau maroc ma	-1
 🇲🇨	9	flag monaco drapeau mc	-1
 🇲🇩	9	flag moldova drapeau moldavie md	-1
 🇲🇪	9	flag montenegro drapeau me	-1

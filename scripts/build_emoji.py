@@ -5,16 +5,16 @@ fr = {e["hexcode"]: e for e in json.load(open(os.path.join(src, "fr/compact.json
 
 # Darija (Arabizi) keywords, written for this keyboard
 DARIJA = {
- "😂": "dhk dahk mdhk hhh hhhh", "🤣": "dhk dahk hhh hhhh", "😅": "hhh", "😊": "farhan fer7an", "🙂": "mzyan",
- "😍": "zwin zwina kanbghik 3jbni", "😘": "bousa bosa", "❤️": "9alb qalb hob 7ob kanbghik habibi 7bibi",
- "💔": "9alb mjrouh 7zin", "😢": "7zin hzin bka", "😭": "kanbki bka 7zin", "😡": "m9l9 mqlq ghadab", "😤": "m9l9",
- "😴": "n3as n3ass", "👍": "wakha wa5a mzyan safi", "👌": "safi mzyan nadi", "🙏": "chokran choukran 3afak inchallah",
- "👋": "salam slm bslama beslama", "🎉": "mbrok mabrouk", "🥳": "mbrok 3id", "🌙": "ramadan ramdan 3id",
- "🍵": "atay ataye kas", "☕": "9ahwa qahwa kahwa", "🔥": "nari nar wa3r wa3er", "😱": "nari 5ayf khayf",
- "🤔": "kanfker fkr", "😎": "wa3r", "💪": "9wi qwi", "🐑": "7awli hawli 3id", "🇲🇦": "lmghrib maghrib mghrib",
- "⚽": "kora", "🤲": "du3a dua", "🍞": "khobz 5obz", "☀️": "chms chams", "🌧️": "chta", "🏠": "dar ddar",
- "🚗": "tomobil tonobil", "💰": "flous flouss", "😋": "bnin bnina", "🙈": "7chma 7chouma", "🤗": "3n9a 3naq",
- "🤦": "yarbi", "😳": "7chma", "🥰": "kanbghik", "🤍": "9alb", "💯": "mzyan", "🙄": "safi",
+ "😂": "dhk mdhk nedhak hhh hhhh", "🤣": "dhk mdhk hhh hhhh", "😅": "hhh", "😊": "farhan fer7an", "🙂": "mlih",
+ "😍": "zina chaba nhabek n7abek", "😘": "bousa", "❤️": "9albi qalbi hob 7ob nhabek n7abek habibi 7bibi",
+ "💔": "9albi mjrouh 7zin", "😢": "7zin hzin nbki", "😭": "nbki 7zin", "😡": "za3fan m9ele9 mqalaq", "😤": "za3fan",
+ "😴": "n3ass r9od ragued", "👍": "saha mlih wah", "👌": "mlih nichan", "🙏": "saha sahit ya3tik nchallah inchallah",
+ "👋": "salam slm bslama besslama", "🎉": "mabrouk mbrouk", "🥳": "mabrouk 3id", "🌙": "ramdan ramadan 3id",
+ "🍵": "atay tay kas", "☕": "kahwa 9ahwa qahwa", "🔥": "nar", "😱": "khle3t khalt", "🤔": "nkhamem",
+ "😎": "chaba", "💪": "9wi qwi", "🐑": "kebch 3id", "🇩🇿": "dzayer djazair dzair bled lbled khadra lkhadra",
+ "⚽": "koura match khadra lkhadra", "🤲": "du3a", "🍞": "khobz kesra", "☀️": "chems", "🌧️": "chta", "🏠": "dar ddar",
+ "🚗": "tonobil tomobil loto", "💰": "drahem dra7em", "😋": "bnin bnina", "🙈": "7echma hechma", "🤗": "3ne9",
+ "🤦": "yarabi", "😳": "7echma hechma", "🥰": "nhabek n7abek", "💯": "mlih", "🙄": "yezzi barka berk", "✅": "saha",
 }
 
 def fold(s):
@@ -34,7 +34,7 @@ def norm(u):  # compare emoji without variation selectors
 POPULAR = """😂 ❤️ 🤣 👍 😭 🙏 😘 🥰 😍 😊 🎉 😁 💕 🥺 😅 🔥 ☺️ 🤦 ♥️ 🤷 🙄 😆 🤗 😉 🎂 🤔 👏 🙂 😳 🥳 😎 👌
 💜 😔 💪 ✨ 💖 👀 😋 😏 😢 👉 💗 😩 💯 🌹 💞 🎈 💙 😃 😡 💐 😜 🙈 🤞 😄 🤤 🙌 🤪 ❣️ 😀 💋 💀 👇 💔 😌 💓 🤩 🙃
 😬 😱 😴 🤭 😐 🌞 😒 😇 🌸 😈 🎶 ✌️ 🎊 🥵 😞 💚 ☀️ 🖤 💰 😚 👑 🎁 💥 🙋 ☹️ 😑 🥴 👈 💩 ✅ 👋 🌷 😤 🤍 🤝 😥 😓
-🌙 🍵 ☕ 🇲🇦 🤲 ⚽ 😪 😮 😛 😝 🤑 🤐 😶 😷 🤒 🤕 🤢 🤮 🥶 😵 🤯 🤠 😕 😟 😲 😖 😣 😫 🥱 😠 🤬 👿 👻 👽 🤖 😺""".split()
+🌙 🍵 ☕ 🇩🇿 🤲 ⚽ 😪 😮 😛 😝 🤑 🤐 😶 😷 🤒 🤕 🤢 🤮 🥶 😵 🤯 🤠 😕 😟 😲 😖 😣 😫 🥱 😠 🤬 👿 👻 👽 🤖 😺""".split()
 pop_rank = {}
 for i, u in enumerate(POPULAR):
     pop_rank.setdefault(norm(u), i)

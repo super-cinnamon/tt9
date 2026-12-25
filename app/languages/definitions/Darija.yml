@@ -1,6 +1,6 @@
-locale: ary-MA # ary = Moroccan Arabic (Darija), written in Latin letters (Arabizi)
-name: Darija
-dictionaryFile: ary-latn-utf8.csv # source: Darija Open Dataset (DODa), CC BY-NC 4.0
+locale: arq-DZ # arq = Algerian Arabic (Darija / Dziri), written in Latin letters (Arabizi)
+name: Darija (DZ)
+dictionaryFile: arq-latn-utf8.csv # see: docs/dictionaries/arqLatnWordlistReadme.txt
 iconABC: ic_lang_latin
 iconT9: ic_lang_da
 layout:
