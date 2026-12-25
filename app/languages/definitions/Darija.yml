@@ -2,7 +2,7 @@ locale: arq-DZ # arq = Algerian Arabic (Darija / Dziri), written in Latin letter
 name: Darija (DZ)
 dictionaryFile: arq-latn-utf8.csv # see: docs/dictionaries/arqLatnWordlistReadme.txt
 iconABC: ic_lang_latin
-iconT9: ic_lang_da
+iconT9: ic_lang_dz
 layout:
   - [SPECIAL] # 0
   - [PUNCTUATION] # 1

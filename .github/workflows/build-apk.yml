@@ -31,8 +31,18 @@ jobs:
       run: ./gradlew buildDefinition buildDictionaryDownloads
     - name: Copy Downloads
       run: ./gradlew copyDownloadsToAssets
-    - name: Build the 'Full' APK (debug-signed, installable)
-      run: ./gradlew assembleFullDebug
+    - name: Build the 'Full' APK (installable, with updates from this repository)
+      id: build
+      env:
+        DARIJA_KEYSTORE_PASSWORD: ${{ secrets.DARIJA_KEYSTORE_PASSWORD }}
+      run: |
+        if [ -z "$DARIJA_KEYSTORE_PASSWORD" ]; then
+          echo "::warning::The DARIJA_KEYSTORE_PASSWORD secret is missing. This build is signed with a temporary key, so it can not be installed as an update. It will not be published."
+          echo "signed=false" >> "$GITHUB_OUTPUT"
+        else
+          echo "signed=true" >> "$GITHUB_OUTPUT"
+        fi
+        ./gradlew assembleFullDebug -PdarijaBuild=${{ github.run_number }} -PupdateRepo=${{ github.repository }}
 
     - name: Rename the APK
       run: |
@@ -47,11 +57,13 @@ jobs:
         path: out/*.apk
 
     - name: Publish the APK as a release (direct download link)
+      if: steps.build.outputs.signed == 'true'
       uses: softprops/action-gh-release@v2
       with:
         tag_name: darija-${{ github.run_number }}
         name: TT9 Darija build ${{ github.run_number }}
         body: |
-          Traditional T9 with autocorrect and Darija (Arabizi).
+          Traditional T9 with autocorrect, Emoji Search, Darija (DZ) and Darija Mix (DZ/FR/EN).
           Install the .apk below. It installs next to the official TT9, as "TT9 Darija".
+          Build ${{ github.run_number }}. Commit: ${{ github.sha }}
         files: out/*.apk

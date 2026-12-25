@@ -38,6 +38,7 @@ import io.github.sspanak.tt9.preferences.screens.modePredictive.ModePredictiveSc
 import io.github.sspanak.tt9.preferences.screens.setup.SetupScreen;
 import io.github.sspanak.tt9.ui.PremiumPreferencesActivity;
 import io.github.sspanak.tt9.util.Logger;
+import io.github.sspanak.tt9.util.sys.DarijaUpdater;
 import io.github.sspanak.tt9.util.sys.SystemSettings;
 
 public class PreferencesActivity extends PremiumPreferencesActivity implements PreferenceFragmentCompat.OnPreferenceStartFragmentCallback {
@@ -52,6 +53,7 @@ public class PreferencesActivity extends PremiumPreferencesActivity implements P
 
 		buildLayout();
 		displayScreen(getPreviousScreen(savedInstanceState), false);
+		DarijaUpdater.check(this, false);
 	}
 
 

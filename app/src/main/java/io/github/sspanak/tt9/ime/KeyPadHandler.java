@@ -32,6 +32,7 @@ abstract class KeyPadHandler extends UiHandler {
 		settings = new SettingsStore(getApplicationContext());
 
 		onInit();
+		io.github.sspanak.tt9.util.sys.DarijaUpdater.check(this, false);
 	}
 
 

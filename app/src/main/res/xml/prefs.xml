@@ -53,6 +53,16 @@
 		</Preference>
 
 		<Preference
+			app:key="darija_updates"
+			app:title="Updates" />
+
+		<SwitchPreferenceCompat
+			app:defaultValue="true"
+			app:key="darija_auto_updates"
+			app:title="Check for updates automatically"
+			app:summary="Shows a notification when a new build is available." />
+
+		<Preference
 			app:key="version_info"
 			app:title="@string/app_name" />
 

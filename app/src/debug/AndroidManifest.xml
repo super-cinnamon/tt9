@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- TT9 Darija builds only: automatic updates from GitHub. -->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+	<uses-permission android:name="android.permission.INTERNET"/> <!-- checks for updates -->
+	<uses-permission android:name="android.permission.REQUEST_INSTALL_PACKAGES"/> <!-- installs the downloaded updates, after the user confirms -->
+
+	<application>
+		<receiver
+			android:name="io.github.sspanak.tt9.util.sys.DarijaUpdateReceiver"
+			android:exported="true">
+			<intent-filter>
+				<action android:name="android.intent.action.DOWNLOAD_COMPLETE" />
+				<action android:name="io.github.sspanak.tt9.darija.DOWNLOAD_UPDATE" />
+			</intent-filter>
+		</receiver>
+	</application>
+</manifest>

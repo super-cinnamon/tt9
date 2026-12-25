@@ -10,6 +10,7 @@ import io.github.sspanak.tt9.R;
 import io.github.sspanak.tt9.preferences.HelpFile;
 import io.github.sspanak.tt9.preferences.PreferencesActivity;
 import io.github.sspanak.tt9.preferences.screens.BaseScreenFragment;
+import io.github.sspanak.tt9.util.sys.DarijaUpdater;
 import io.github.sspanak.tt9.util.sys.SystemSettings;
 
 public class MainSettingsScreen extends BaseScreenFragment {
@@ -44,7 +45,35 @@ public class MainSettingsScreen extends BaseScreenFragment {
 	}
 
 
+	private void createUpdatesSection() {
+		Preference updates = findPreference("darija_updates");
+		androidx.preference.SwitchPreferenceCompat autoUpdates = findPreference("darija_auto_updates");
+		if (updates == null || autoUpdates == null || activity == null) {
+			return;
+		}
+
+		if (!DarijaUpdater.isEnabled()) {
+			updates.setVisible(false);
+			autoUpdates.setVisible(false);
+			return;
+		}
+
+		updates.setSummary("Build " + DarijaUpdater.getCurrentBuild() + ". Tap to check for a new one.");
+		updates.setOnPreferenceClickListener(p -> {
+			DarijaUpdater.check(activity, true);
+			return true;
+		});
+
+		autoUpdates.setChecked(DarijaUpdater.isAutoCheckEnabled(activity));
+		autoUpdates.setOnPreferenceChangeListener((p, value) -> {
+			DarijaUpdater.setAutoCheckEnabled(activity, (boolean) value);
+			return true;
+		});
+	}
+
+
 	private void createAboutSection(boolean isTT9On) {
+		createUpdatesSection();
 		(new ItemVersionInfo(findPreference(ItemVersionInfo.NAME), activity)).populate().enableClickHandler();
 		ProfitPreference profPref = findPreference(ProfitPreference.NAME);
 		if (profPref != null && activity != null) {
